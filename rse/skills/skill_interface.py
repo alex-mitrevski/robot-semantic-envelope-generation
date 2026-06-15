@@ -258,15 +258,15 @@ class SkillInterface(object):
                 self.logger.error(f'Too many unsuccessful server calls for {episode_name}; skipping episode')
         self.logger.info('Done processing')
 
-    def get_skill_envelopes(self, episode_summaries_file_path: str,
-                            vocabulary_type: str,
-                            summary_type: str,
-                            llm_client,
-                            output_fn,
-                            model_name: str,
-                            model_specs: str,
-                            skill_envelopes_file_path: str):
-        """Generates a skill execution summary of the given summary type,
+    def get_skill_envelope(self, episode_summaries_file_path: str,
+                           vocabulary_type: str,
+                           summary_type: str,
+                           llm_client,
+                           output_fn,
+                           model_name: str,
+                           model_specs: str,
+                           skill_envelopes_file_path: str):
+        """Generates a skill execution envelope of the given summary type,
         using the episode descriptions in the episodes summaries file.
         The summary is generated with the given model and saved to a YAML file
         at the given result path. In the file, all summaries are saved as nested
@@ -356,8 +356,10 @@ class SkillInterface(object):
 
         if successful_call:
             self.logger.info('Done processing')
+            return skill_envelopes[self.skill_name][model_name][summary_type]
         else:
             self.logger.error(f'Too many unsuccessful server calls; the envelope could not be generated successfully')
+            return None
 
     def get_monitoring_graph(self, skill_envelope_file_path: str,
                              model_name: str,

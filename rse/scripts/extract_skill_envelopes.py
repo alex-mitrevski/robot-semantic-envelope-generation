@@ -19,7 +19,8 @@ if __name__ == '__main__':
     for skill_name, skill_description in SKILL_NAMES_AND_DESCRIPTIONS:
         print(f'Processing skill "{skill_name}" with description "{skill_description}"')
         skill_interface = SkillInterface(skill_name=skill_name,
-                                        skill_description=skill_description)
+                                        skill_description=skill_description,
+                                        observation_keys={'image': 'head_camera_image'})
 
         for model_name in MODELS.keys():
             llm_client, output_fn, model_specs = LMInterface.get_model_params(model_name)

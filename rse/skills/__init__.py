@@ -4,6 +4,9 @@ SKILL_NAMES_AND_DESCRIPTIONS = [('pickup-cup', 'pick the cup'),
                                 ('place-cup', 'place the cup you are holding'),
                                 ('place-spoon-in-sink', 'place the spoon you are holding in the sink')]
 
+# names of skills that could be generalisable and whose envelopes should thus be lifted
+SKILLS_TO_GENERALISE = ['pickup-cup', 'move-cup', 'place-cup', 'place-spoon-in-sink']
+
 GT_DESCRIPTIONS = {'pickup-cup': 'The robot should be in front of the cup and move towards it, and should eventually hold the cup.',
                    'move-cup': 'The robot should hold and push the cup, and should eventually release the cup.',
                    'pickup-spoon': 'The robot should be above and in front of the cup with the spoon, moving towards it, and should eventually hold the spoon.',

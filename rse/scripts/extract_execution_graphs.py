@@ -1,6 +1,6 @@
 import argparse
 
-from rse.skills import SKILL_NAMES_AND_DESCRIPTIONS, SUMMARY_TYPES
+from rse.skills import SKILL_NAMES_AND_DESCRIPTIONS, SUMMARY_TYPES, SKILLS_TO_GENERALISE
 from rse.lm_utils import MODELS
 from rse.skills.skill_interface import SkillInterface
 
@@ -26,7 +26,10 @@ if __name__ == '__main__':
                                                      graphs_file_path=args.result_file)
 
                 print('Created lifted versions of the envelope and execution graph')
-                skill_interface.lift_envelope_and_monitoring_graph(skill_envelope_file_path=args.skill_envelopes_file,
-                                                                   graphs_file_path=args.result_file,
-                                                                   model_name=model_name,
-                                                                   summary_type=summary_type)
+                if skill_name in SKILLS_TO_GENERALISE:
+                    skill_interface.lift_envelope_and_monitoring_graph(skill_envelope_file_path=args.skill_envelopes_file,
+                                                                    graphs_file_path=args.result_file,
+                                                                    model_name=model_name,
+                                                                    summary_type=summary_type)
+                else:
+                    print(f'{skill_name} will not be lifted because it is not indicated to be generalisable')

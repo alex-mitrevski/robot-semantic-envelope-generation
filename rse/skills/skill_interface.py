@@ -505,43 +505,10 @@ class SkillInterface(object):
         if summary_type not in execution_graphs[self.skill_name][model_name]:
             raise ValueError(f'No execution graphs given for skill {self.skill_name}, model {model_name}, and summary type {summary_type}')
 
-        # we read the existing lifted envelopes
-        envelopes_file_path, envelopes_file_name = os.path.split(skill_envelope_file_path)
-        lifted_envelopes_file_name = f'{envelopes_file_name[0:envelopes_file_name.find('.yaml')]}-lifted.yaml'
-        lifted_envelopes_file_path = os.path.join(envelopes_file_path, lifted_envelopes_file_name)
-        lifted_envelopes = {}
-        if os.path.isfile(lifted_envelopes_file_path):
-            self.logger.info(f'Loading lifted envelopes from {lifted_envelopes_file_path}')
-            with open(lifted_envelopes_file_path, 'r') as yaml_file:
-                lifted_envelopes = yaml.safe_load(yaml_file)
-        if self.skill_name not in lifted_envelopes:
-            lifted_envelopes[self.skill_name] = {}
-        if model_name not in lifted_envelopes[self.skill_name]:
-            lifted_envelopes[self.skill_name][model_name] = {}
-
-        # we read the existing lifted graphs
-        execution_graphs_file_path, execution_graphs_file_name = os.path.split(graphs_file_path)
-        lifted_graphs_file_name = f'{execution_graphs_file_name[0:execution_graphs_file_name.find('.yaml')]}-lifted.yaml'
-        lifted_graphs_file_path = os.path.join(execution_graphs_file_path, lifted_graphs_file_name)
-        lifted_graphs = {}
-        if os.path.isfile(lifted_graphs_file_path):
-            self.logger.info(f'Loading lifted graphs from {lifted_graphs_file_path}')
-            with open(lifted_graphs_file_path, 'r') as yaml_file:
-                lifted_graphs = yaml.safe_load(yaml_file)
-        if self.skill_name not in lifted_graphs:
-            lifted_graphs[self.skill_name] = {}
-        if model_name not in lifted_graphs[self.skill_name]:
-            lifted_graphs[self.skill_name][model_name] = {}
-
-        # we skip the request if a lifted version of the graph has already been created
-        if summary_type in lifted_graphs[self.skill_name][model_name]:
-            self.logger.info(f'A lifted version of the graph for skill {self.skill_name} for model {model_name} and summary type {summary_type} has already been created; skipping request')
-            return
-
         prompt = f'Extract named entities from the following command: "{self.skill_description}". ' +\
-                'Your output should be in the form of a dictionary {"X1": entity_1, ..., "Xn": entity_n}..., where X1, ..., Xn are variables, ' +\
-                'and entity_1, ..., entity_n are grounded to real-world objects named in the sentence. ' +\
-                'Leave the variables unchanged in the output dictionary. The entities should only name objects. The dictionary should be your only output.'
+                 'Your output should be in the form of a dictionary {"X1": entity_1, ..., "Xn": entity_n}..., where X1, ..., Xn are variables, ' +\
+                 'and entity_1, ..., entity_n are grounded to real-world objects named in the sentence. ' +\
+                 'Leave the variables unchanged in the output dictionary. The entities should only name objects. The dictionary should be your only output.'
 
         llm_client, output_fn, model_specs = LMInterface.get_model_params('claude')
         successful_call = False
@@ -579,20 +546,46 @@ class SkillInterface(object):
 
         envelope = skill_envelopes[self.skill_name][model_name][summary_type]
         graph = execution_graphs[self.skill_name][model_name][summary_type]
+        lifted_skill_name = self.skill_name
 
         # we replace all instances of the concrete objects in the skill description with variables
         for var, val in grounding_dict.items():
             envelope = envelope.replace(val, var)
             graph = graph.replace(val, var)
+            lifted_skill_name = lifted_skill_name.replace(val, var)
 
         # we store the lifted envelope
-        lifted_envelopes[self.skill_name][model_name][summary_type] = envelope
+        envelopes_file_path, envelopes_file_name = os.path.split(skill_envelope_file_path)
+        lifted_envelopes_file_name = f'{envelopes_file_name[0:envelopes_file_name.find('.yaml')]}-lifted.yaml'
+        lifted_envelopes_file_path = os.path.join(envelopes_file_path, lifted_envelopes_file_name)
+        lifted_envelopes = {}
+        if os.path.isfile(lifted_envelopes_file_path):
+            self.logger.info(f'Loading lifted envelopes from {lifted_envelopes_file_path}')
+            with open(lifted_envelopes_file_path, 'r') as yaml_file:
+                lifted_envelopes = yaml.safe_load(yaml_file)
+        if lifted_skill_name not in lifted_envelopes:
+            lifted_envelopes[lifted_skill_name] = {}
+        if model_name not in lifted_envelopes[lifted_skill_name]:
+            lifted_envelopes[lifted_skill_name][model_name] = {}
+        lifted_envelopes[lifted_skill_name][model_name][summary_type] = envelope
         with open(lifted_envelopes_file_path, 'w') as f:
             self.logger.info(f'Saving lifted envelope to {lifted_envelopes_file_path}')
             yaml.dump(lifted_envelopes, f)
 
         # we store the lifted execution graph
-        lifted_graphs[self.skill_name][model_name][summary_type] = graph
+        execution_graphs_file_path, execution_graphs_file_name = os.path.split(graphs_file_path)
+        lifted_graphs_file_name = f'{execution_graphs_file_name[0:execution_graphs_file_name.find('.yaml')]}-lifted.yaml'
+        lifted_graphs_file_path = os.path.join(execution_graphs_file_path, lifted_graphs_file_name)
+        lifted_graphs = {}
+        if os.path.isfile(lifted_graphs_file_path):
+            self.logger.info(f'Loading lifted graphs from {lifted_graphs_file_path}')
+            with open(lifted_graphs_file_path, 'r') as yaml_file:
+                lifted_graphs = yaml.safe_load(yaml_file)
+        if lifted_skill_name not in lifted_graphs:
+            lifted_graphs[lifted_skill_name] = {}
+        if model_name not in lifted_graphs[lifted_skill_name]:
+            lifted_graphs[lifted_skill_name][model_name] = {}
+        lifted_graphs[lifted_skill_name][model_name][summary_type] = graph
         with open(lifted_graphs_file_path, 'w') as f:
             self.logger.info(f'Saving lifted graph to {lifted_envelopes_file_path}')
             yaml.dump(lifted_graphs, f)

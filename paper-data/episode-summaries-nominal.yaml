@@ -1,0 +1,982 @@
+move-cup:
+  claude:
+    episode_ltl:
+      move-cup-ep0: G(pushing(robot, cup))
+      move-cup-ep1: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep10: "(pushing(robot, cup) \u2228 holding(robot, cup)) U (holding(robot,\
+        \ cup) \u2227 inFrontOf(robot, cup))"
+      move-cup-ep11: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep2: "F(inFrontOf(robot, cup) \u2227 pushing(robot, cup)) \u2227 F(pushing(robot,\
+        \ cup) \u2227 leftOf(cup, robot)) \u2227 F(G(pushing(robot, cup))) \u2227\
+        \ F(holding(robot, cup) \u2227 pushing(robot, cup))"
+      move-cup-ep3: G(pushing(robot, cup))
+      move-cup-ep4: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep5: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep6: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep7: G(pushing(robot, cup))
+      move-cup-ep8: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep9: G(pushing(robot, cup))
+    episode_summary:
+      move-cup-ep0: During the execution of 'move the cup', the robot should be pushing(robot,
+        cup) or holding(robot, cup).
+      move-cup-ep1: During the execution of 'move the cup', the robot should be pushing(robot,
+        cup) or holding(robot, cup).
+      move-cup-ep10: During the execution of 'move the cup', the robot should be either
+        holding(robot, cup) or pushing(robot, cup).
+      move-cup-ep11: During the execution of 'move the cup', the robot should be pushing(robot,
+        cup) or holding(robot, cup).
+      move-cup-ep2: During the execution of 'move the cup', the robot should be holding(robot,
+        cup) or pushing(robot, cup).
+      move-cup-ep3: During the execution of 'move the cup', the robot should be pushing(robot,
+        cup).
+      move-cup-ep4: During the execution of 'move the cup', the robot should be holding(robot,
+        cup) or pushing(robot, cup).
+      move-cup-ep5: During the execution of 'move the cup', the robot should be either
+        pushing(robot, cup) or holding(robot, cup).
+      move-cup-ep6: During the execution of 'move the cup', the condition pushing(robot,
+        cup) should hold.
+      move-cup-ep7: During the execution of 'move the cup', the robot should be pushing(robot,
+        cup).
+      move-cup-ep8: During the execution of 'move the cup', the robot should be pushing(robot,
+        cup).
+      move-cup-ep9: During the execution of 'move the cup', the robot should be pushing(robot,
+        cup).
+    formula_conversion:
+      move-cup-ep0: The robot is always continuously pushing the cup throughout the
+        entire execution.
+      move-cup-ep1: At all times during the execution, the robot must always be either
+        pushing or holding the cup.
+      move-cup-ep10: The robot must be either pushing or holding the cup until it
+        reaches a state where it is holding the cup while standing in front of it.
+      move-cup-ep11: At all times, the robot must always be either pushing or holding
+        the cup.
+      move-cup-ep2: The robot will eventually get in front of the cup and begin pushing
+        it, then push it to its left, and at some point will simultaneously hold and
+        push the cup, ultimately pushing the cup continuously forever.
+      move-cup-ep3: The robot must always be pushing the cup continuously throughout
+        the entire execution.
+      move-cup-ep4: At all times during execution, the robot must either be pushing
+        the cup or holding the cup.
+      move-cup-ep5: At all times, the robot must always be either pushing or holding
+        the cup.
+      move-cup-ep6: At all times, the robot must always be either pushing or holding
+        the cup.
+      move-cup-ep7: The robot must be continuously and always pushing the cup throughout
+        the entire execution.
+      move-cup-ep8: At all times, the robot must always be either pushing or holding
+        the cup.
+      move-cup-ep9: The robot must be continuously and always pushing the cup throughout
+        the entire execution without ever stopping.
+  deepseek:
+    episode_ltl:
+      move-cup-ep0: (pushing(robot, cup) U holding(robot, cup))
+      move-cup-ep1: "(pushing(robot, cup) U (holding(robot, cup) \u2227 X((pushing(robot,\
+        \ cup) U (holding(robot, cup) \u2227 X(pushing(robot, cup))))))"
+      move-cup-ep10: "G( pushing(robot, cup) \u2228 holding(robot, cup) )"
+      move-cup-ep11: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep2: "((inFrontOf(robot, cup) \u2227 (pushing(robot, cup) \u2228 pulling(robot,\
+        \ cup))) U (G(pushing(robot, cup)))) \u2227 F(holding(robot, cup))"
+      move-cup-ep3: "(pushing(robot, cup) U (holding(robot, cup) \u2227 X(pushing(robot,\
+        \ cup))))"
+      move-cup-ep4: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep5: "(pushing(robot, cup) U (holding(robot, cup) \u2227 X(pushing(robot,\
+        \ cup) U (holding(robot, cup) \u2227 X(holding(robot, cup))))))"
+      move-cup-ep6: "G (pushing(robot, cup) \u2192 F holding(robot, cup))"
+      move-cup-ep7: G(holding(robot, cup) -> X(pushing(robot, cup)))
+      move-cup-ep8: "G (pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep9: "G (pushing(robot, cup) \u2228 holding(robot, cup))"
+    episode_summary:
+      move-cup-ep0: The robot is pushing or holding the cup.
+      move-cup-ep1: The robot is pushing the cup.
+      move-cup-ep10: The robot is pushing the cup and holding the cup.
+      move-cup-ep11: The robot is pushing the cup.
+      move-cup-ep2: The robot is in front of the cup and pushes it, sometimes holding
+        it.
+      move-cup-ep3: The robot is pushing the cup.
+      move-cup-ep4: The robot is pushing the cup.
+      move-cup-ep5: The robot is pushing the cup or holding the cup.
+      move-cup-ep6: The robot is holding the cup and pushing the cup forward.
+      move-cup-ep7: The robot is pushing the cup.
+      move-cup-ep8: The robot is pushing the cup.
+      move-cup-ep9: The robot is pushing the cup.
+    formula_conversion:
+      move-cup-ep0: The robot pushes the cup until it holds it.
+      move-cup-ep1: The robot pushes the cup until it holds it, then pushes it again
+        until it holds it again, and then pushes it one more time.
+      move-cup-ep10: The robot is always either pushing or holding the cup.
+      move-cup-ep11: The robot is always either pushing or holding the cup.
+      move-cup-ep2: The robot must eventually hold the cup, and until it begins pushing
+        the cup indefinitely, it must be in front of the cup and either pushing or
+        pulling it.
+      move-cup-ep3: The robot pushes the cup until it holds it, and then immediately
+        pushes it again.
+      move-cup-ep4: The robot is always either pushing or holding the cup.
+      move-cup-ep5: The robot pushes the cup until it holds it, then pushes it again
+        until it holds it, and then holds it again immediately after.
+      move-cup-ep6: Whenever the robot pushes the cup, it will eventually hold the
+        cup.
+      move-cup-ep7: Whenever the robot holds the cup, it will push it in the next
+        step.
+      move-cup-ep8: The robot is always either pushing or holding the cup.
+      move-cup-ep9: The robot is always either pushing or holding the cup.
+  gemma:
+    episode_ltl:
+      move-cup-ep0: "F(pushing(robot, cup) \u2227 F(holding(robot, cup)))"
+      move-cup-ep1: F (pushing(robot, cup))
+      move-cup-ep10: "F (pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep11: "F(pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep2: "F (pushing(robot, cup) \u2228 holding(robot, cup))"
+      move-cup-ep3: F(pushing(robot, cup))
+      move-cup-ep4: (pushing(robot, cup) || holding(robot, cup))
+      move-cup-ep5: F (pushing(robot, cup) || holding(robot, cup))
+      move-cup-ep6: F(pushing(robot, cup) || holding(robot, cup))
+      move-cup-ep7: F(pushing(robot, cup))
+      move-cup-ep8: (pushing(robot, cup)) OR (holding(robot, cup))
+      move-cup-ep9: F (pushing(robot, cup))
+    episode_summary:
+      move-cup-ep0: The robot is pushing(robot, cup) or holding(robot, cup).
+      move-cup-ep1: pushing(robot, cup)
+      move-cup-ep10: The robot is pushing(robot, cup) or holding(robot, cup).
+      move-cup-ep11: The robot is pushing(robot, cup) or holding(robot, cup).
+      move-cup-ep2: The robot should be pushing(robot, cup) or holding(robot, cup).
+      move-cup-ep3: pushing(robot, cup)
+      move-cup-ep4: The robot is pushing(robot, cup) or holding(robot, cup).
+      move-cup-ep5: The robot is pushing(robot, cup) or holding(robot, cup).
+      move-cup-ep6: pushing(robot, cup) or holding(robot, cup)
+      move-cup-ep7: pushing(robot, cup)
+      move-cup-ep8: The robot should be pushing(robot, cup) or holding(robot, cup).
+      move-cup-ep9: The robot should be pushing(robot, cup) or holding(robot, cup).
+    formula_conversion:
+      move-cup-ep0: The robot must eventually push the cup and, at some point after
+        that, eventually hold the cup.
+      move-cup-ep1: Eventually, the robot will push the cup.
+      move-cup-ep10: The robot must eventually either push or hold the cup.
+      move-cup-ep11: The robot must eventually either push or hold the cup.
+      move-cup-ep2: Eventually, the robot will either push or hold the cup.
+      move-cup-ep3: The robot will eventually push the cup.
+      move-cup-ep4: The robot must either push or hold the cup.
+      move-cup-ep5: The robot must eventually either push or hold the cup.
+      move-cup-ep6: The robot must eventually either push or hold the cup.
+      move-cup-ep7: Eventually, the robot will push the cup.
+      move-cup-ep8: The robot must either push or hold the cup.
+      move-cup-ep9: The robot will eventually push the cup.
+pickup-cup:
+  claude:
+    episode_ltl:
+      pickup-cup-ep0: "F(inFrontOf(robot, cup) \u2227 F(holding(robot, cup)))"
+      pickup-cup-ep1: inFrontOf(robot, cup) U holding(robot, cup)
+      pickup-cup-ep10: G(inFrontOf(robot, cup)) U (holding(robot, cup))
+      pickup-cup-ep11: F(inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep12: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep13: F(inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep14: F(inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep2: F(inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep3: inFrontOf(robot, cup) U holding(robot, cup)
+      pickup-cup-ep4: F(inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep5: F(inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep6: inFrontOf(robot, cup) U holding(robot, cup)
+      pickup-cup-ep7: G(inFrontOf(robot, cup)) U holding(robot, cup)
+      pickup-cup-ep8: F(inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep9: "F(inFrontOf(robot, cup) \u2227 F(above(robot, cup) \u2227 F(holding(robot,\
+        \ cup))))"
+    episode_summary:
+      pickup-cup-ep0: During the execution of 'pick the cup', the robot is inFrontOf
+        the cup and transitions to holding the cup.
+      pickup-cup-ep1: During the execution of 'pick the cup', the robot should be
+        inFrontOf(robot, cup) and eventually holding(robot, cup).
+      pickup-cup-ep10: During the execution of 'pick the cup', the robot must be inFrontOf(robot,
+        cup) and ultimately holding(robot, cup).
+      pickup-cup-ep11: During the execution of 'pick the cup', the robot should be
+        inFrontOf(robot, cup) and eventually holding(robot, cup).
+      pickup-cup-ep12: During the execution of 'pick the cup', the robot should be
+        inFrontOf(robot, cup) and ultimately holding(robot, cup).
+      pickup-cup-ep13: During the execution of 'pick the cup', the robot is inFrontOf(robot,
+        cup) and transitions to holding(robot, cup).
+      pickup-cup-ep14: During the execution of 'pick the cup', the robot must be inFrontOf(robot,
+        cup) and will transition to holding(robot, cup).
+      pickup-cup-ep2: During the execution of 'pick the cup', the robot is in front
+        of the cup and holding it.
+      pickup-cup-ep3: During the execution of 'pick the cup', the robot must be in
+        front of the cup (inFrontOf(robot, cup)) and ultimately holding it (holding(robot,
+        cup)).
+      pickup-cup-ep4: During the execution of 'pick the cup', the robot must be inFrontOf(robot,
+        cup) and holding(robot, cup).
+      pickup-cup-ep5: During the execution of 'pick the cup', the robot should be
+        inFrontOf(robot, cup) and holding(robot, cup).
+      pickup-cup-ep6: During the execution of 'pick the cup', the robot is inFrontOf(robot,
+        cup) and transitions to holding(robot, cup).
+      pickup-cup-ep7: During the execution of 'pick the cup', the robot must be inFrontOf(robot,
+        cup) and ultimately holding(robot, cup).
+      pickup-cup-ep8: During the execution of 'pick the cup', the robot should be
+        inFrontOf(robot, cup) and ultimately holding(robot, cup).
+      pickup-cup-ep9: During the execution of 'pick the cup', the robot should be
+        inFrontOf(robot, cup) and ultimately holding(robot, cup).
+    formula_conversion:
+      pickup-cup-ep0: Eventually, the robot will be in front of the cup, and after
+        that, it will eventually be holding the cup.
+      pickup-cup-ep1: The robot must remain in front of the cup continuously until
+        it is holding the cup.
+      pickup-cup-ep10: The robot must remain in front of the cup at all times until
+        it is holding the cup.
+      pickup-cup-ep11: Eventually, the robot will be in front of the cup and will
+        remain so until it is holding the cup.
+      pickup-cup-ep12: The robot must remain in front of the cup continuously until
+        it is holding the cup.
+      pickup-cup-ep13: Eventually, the robot will be in front of the cup and will
+        remain so until it is holding the cup.
+      pickup-cup-ep14: Eventually, the robot will be in front of the cup and will
+        remain so until it is holding the cup.
+      pickup-cup-ep2: Eventually, the robot will be in front of the cup and will remain
+        so until it is holding the cup.
+      pickup-cup-ep3: The robot must remain in front of the cup continuously until
+        it is holding the cup.
+      pickup-cup-ep4: Eventually, the robot will be in front of the cup and will remain
+        so until it is holding the cup.
+      pickup-cup-ep5: Eventually, the robot will be in front of the cup and will remain
+        so until it is holding the cup.
+      pickup-cup-ep6: The robot must remain in front of the cup continuously until
+        it is holding the cup.
+      pickup-cup-ep7: The robot must remain in front of the cup at all times until
+        it is holding the cup.
+      pickup-cup-ep8: Eventually, the robot will be in front of the cup and will remain
+        so until it is holding the cup.
+      pickup-cup-ep9: Eventually, the robot will be in front of the cup, after which
+        it will move above the cup, and finally it will end up holding the cup.
+  deepseek:
+    episode_ltl:
+      pickup-cup-ep0: F holding(robot, cup)
+      pickup-cup-ep1: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep10: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep11: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep12: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep13: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep14: (inFrontOf(robot, cup) U (above(robot, cup) U holding(robot,
+        cup)))
+      pickup-cup-ep2: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep3: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep4: F holding(robot, cup)
+      pickup-cup-ep5: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep6: "(inFrontOf(robot, cup) \u2227 \xACholding(robot, cup)) U holding(robot,\
+        \ cup)"
+      pickup-cup-ep7: (inFrontOf(robot, cup) U holding(robot, cup))
+      pickup-cup-ep8: inFrontOf(robot, cup) U holding(robot, cup)
+      pickup-cup-ep9: (inFrontOf(robot, cup) U holding(robot, cup))
+    episode_summary:
+      pickup-cup-ep0: The robot is in front of the cup and holding the cup.
+      pickup-cup-ep1: The robot should be in front of the cup.
+      pickup-cup-ep10: inFrontOf(robot, cup)
+      pickup-cup-ep11: inFrontOf(robot, cup) and holding(robot, cup)
+      pickup-cup-ep12: The robot is in front of the cup and holding the cup.
+      pickup-cup-ep13: The robot is in front of the cup.
+      pickup-cup-ep14: The robot is inFrontOf the cup.
+      pickup-cup-ep2: The robot is in front of the cup.
+      pickup-cup-ep3: The robot is in front of the cup.
+      pickup-cup-ep4: inFrontOf(robot, cup) and holding(robot, cup)
+      pickup-cup-ep5: The robot is in front of the cup and is holding the cup.
+      pickup-cup-ep6: The robot is in front of the cup and is holding the cup.
+      pickup-cup-ep7: The robot is inFrontOf the cup and is holding the cup.
+      pickup-cup-ep8: The robot is in front of the cup.
+      pickup-cup-ep9: The robot is in front of the cup and holding the cup.
+    formula_conversion:
+      pickup-cup-ep0: The robot will eventually hold the cup.
+      pickup-cup-ep1: The robot remains in front of the cup until it holds the cup.
+      pickup-cup-ep10: The robot is in front of the cup until it holds the cup.
+      pickup-cup-ep11: The robot stays in front of the cup until it is holding the
+        cup.
+      pickup-cup-ep12: The robot must stay in front of the cup until it is holding
+        the cup.
+      pickup-cup-ep13: The robot remains in front of the cup until it holds the cup.
+      pickup-cup-ep14: The robot stays in front of the cup until it is above the cup,
+        and then stays above the cup until it holds the cup.
+      pickup-cup-ep2: The robot is in front of the cup until it picks up the cup.
+      pickup-cup-ep3: The robot is in front of the cup until it holds the cup.
+      pickup-cup-ep4: The robot will eventually hold the cup.
+      pickup-cup-ep5: The robot stays in front of the cup until it holds the cup.
+      pickup-cup-ep6: The robot stays in front of the cup without holding it until
+        it finally holds the cup.
+      pickup-cup-ep7: The robot remains in front of the cup until it holds the cup.
+      pickup-cup-ep8: The robot remains in front of the cup until it holds the cup.
+      pickup-cup-ep9: The robot remains in front of the cup until it picks it up.
+  gemma:
+    episode_ltl:
+      pickup-cup-ep0: F(inFrontOf(robot, cup)) U holding(robot, cup)
+      pickup-cup-ep1: "F(inFrontOf(robot, cup)) \u2227 F(holding(robot, cup))"
+      pickup-cup-ep10: $\text{F } inFrontOf(robot, cup) \land \text{F } holding(robot,
+        cup)$
+      pickup-cup-ep11: "F (inFrontOf(robot, cup)) \u2227 F (holding(robot, cup))"
+      pickup-cup-ep12: F(inFrontOf(robot, cup)) U (holding(robot, cup))
+      pickup-cup-ep13: "F (inFrontOf(robot, cup)) \u2227 F (holding(robot, cup))"
+      pickup-cup-ep14: F(inFrontOf(robot, cup)) U holding(robot, cup)
+      pickup-cup-ep2: F (inFrontOf(robot, cup)) U holding(robot, cup)
+      pickup-cup-ep3: "F(inFrontOf(robot, cup)) \u2227 F(holding(robot, cup))"
+      pickup-cup-ep4: "F(inFrontOf(robot, cup)) \u2227 F(holding(robot, cup))"
+      pickup-cup-ep5: "F(inFrontOf(robot, cup)) \u2227 F(holding(robot, cup))"
+      pickup-cup-ep6: "F (inFrontOf(robot, cup)) \u2227 F (holding(robot, cup))"
+      pickup-cup-ep7: "F (inFrontOf(robot, cup)) \u2227 F (holding(robot, cup))"
+      pickup-cup-ep8: "F(inFrontOf(robot, cup)) \u2227 F(holding(robot, cup))"
+      pickup-cup-ep9: "F (inFrontOf(robot, cup)) \u2227 F (holding(robot, cup))"
+    episode_summary:
+      pickup-cup-ep0: The robot is inFrontOf(robot, cup) and holding(robot, cup).
+      pickup-cup-ep1: The robot should be inFrontOf(robot, cup) and eventually holding(robot,
+        cup).
+      pickup-cup-ep10: inFrontOf(robot, cup)
+      pickup-cup-ep11: The robot is inFrontOf(robot, cup) and then holding(robot,
+        cup).
+      pickup-cup-ep12: The robot is inFrontOf(robot, cup) and ends by holding(robot,
+        cup).
+      pickup-cup-ep13: The robot is inFrontOf(robot, cup) and holding(robot, cup).
+      pickup-cup-ep14: The robot should be inFrontOf(robot, cup) or above(robot, cup)
+        and eventually holding(robot, cup).
+      pickup-cup-ep2: The robot should be inFrontOf(robot, cup) and then holding(robot,
+        cup).
+      pickup-cup-ep3: The robot is inFrontOf(robot, cup) and eventually holding(robot,
+        cup).
+      pickup-cup-ep4: The robot is inFrontOf(robot, cup) and holding(robot, cup).
+      pickup-cup-ep5: The robot is inFrontOf(robot, cup) and holding(robot, cup).
+      pickup-cup-ep6: The robot is inFrontOf(robot, cup) and holding(robot, cup).
+      pickup-cup-ep7: The robot should be inFrontOf(robot, cup) and eventually holding(robot,
+        cup).
+      pickup-cup-ep8: The robot should be inFrontOf(robot, cup) and eventually holding(robot,
+        cup).
+      pickup-cup-ep9: The robot should be inFrontOf(robot, cup) or above(robot, cup)
+        before holding(robot, cup).
+    formula_conversion:
+      pickup-cup-ep0: The robot must eventually be in front of the cup and remain
+        so until it is holding the cup.
+      pickup-cup-ep1: The robot must eventually be in front of the cup and eventually
+        be holding the cup.
+      pickup-cup-ep10: The robot must eventually be in front of the cup and eventually
+        be holding the cup.
+      pickup-cup-ep11: The robot must eventually be in front of the cup and eventually
+        be holding the cup.
+      pickup-cup-ep12: The robot must eventually be in front of the cup and remain
+        so until it is holding the cup.
+      pickup-cup-ep13: The robot must eventually be in front of the cup and eventually
+        be holding the cup.
+      pickup-cup-ep14: The robot must eventually be in front of the cup and remain
+        so until it is holding the cup.
+      pickup-cup-ep2: The robot must eventually be in front of the cup and remain
+        so until it is holding the cup.
+      pickup-cup-ep3: The robot must eventually be in front of the cup and eventually
+        be holding the cup.
+      pickup-cup-ep4: The robot must eventually be in front of the cup and eventually
+        be holding the cup.
+      pickup-cup-ep5: The robot must eventually be in front of the cup and eventually
+        hold the cup.
+      pickup-cup-ep6: The robot must eventually be in front of the cup and eventually
+        be holding the cup.
+      pickup-cup-ep7: The robot must eventually be in front of the cup and eventually
+        hold the cup.
+      pickup-cup-ep8: The robot must eventually be in front of the cup and eventually
+        hold the cup.
+      pickup-cup-ep9: The robot must eventually be in front of the cup and eventually
+        be holding the cup.
+pickup-spoon:
+  claude:
+    episode_ltl:
+      pickup-spoon-ep0: "F(inFrontOf(robot, spoon) \u2227 F(inFrontOf(robot, mug)\
+        \ \u2227 in(spoon, mug) \u2227 F(holding(robot, spoon))))"
+      pickup-spoon-ep1: "F(inFrontOf(robot, spoon) \u2227 F(holding(robot, spoon)))"
+      pickup-spoon-ep2: "F(inFrontOf(robot, spoon) \u2227 F(inFrontOf(robot, cup)\
+        \ \u2227 in(spoon, cup) \u2227 F(holding(robot, spoon))))"
+      pickup-spoon-ep3: "F(inFrontOf(robot, spoon) \u2227 F(holding(robot, spoon)))"
+      pickup-spoon-ep4: "F(inFrontOf(robot, spoon) \u2227 F(holding(robot, spoon)))"
+      pickup-spoon-ep5: "F(inFrontOf(robot, spoon) \u2227 F(holding(robot, spoon)))"
+      pickup-spoon-ep6: "F(inFrontOf(robot, spoon) \u2227 F(holding(robot, spoon)))"
+      pickup-spoon-ep7: "F(inFrontOf(robot, spoon) \u2227 F(holding(robot, spoon)))"
+      pickup-spoon-ep8: G(inFrontOf(robot, spoon)) U holding(robot, spoon)
+      pickup-spoon-ep9: "F(inFrontOf(robot, cup) \u2227 F(inFrontOf(robot, spoon)\
+        \ \u2227 F(holding(robot, spoon))))"
+    episode_summary:
+      pickup-spoon-ep0: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon) and eventually holding(robot, spoon).
+      pickup-spoon-ep1: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon) and holding(robot, spoon).
+      pickup-spoon-ep2: During the execution of 'pick up the spoon', the robot is
+        inFrontOf(robot, spoon), with the spoon either accessible directly or in(spoon,
+        cup), and the task concludes with holding(robot, spoon).
+      pickup-spoon-ep3: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon) and holding(robot, spoon).
+      pickup-spoon-ep4: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon) while transitioning to holding(robot, spoon).
+      pickup-spoon-ep5: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon) and holding(robot, spoon).
+      pickup-spoon-ep6: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon) and, upon successfully grasping it, holding(robot,
+        spoon).
+      pickup-spoon-ep7: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon) and holding(robot, spoon).
+      pickup-spoon-ep8: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon).
+      pickup-spoon-ep9: During the execution of 'pick up the spoon', the robot should
+        be inFrontOf(robot, spoon) and holding(robot, spoon).
+    formula_conversion:
+      pickup-spoon-ep0: Eventually, the robot will be in front of the spoon, after
+        which it will move in front of the mug and place the spoon in the mug, and
+        finally the robot will end up holding the spoon.
+      pickup-spoon-ep1: Eventually, the robot will be in front of the spoon, and after
+        that, it will eventually be holding the spoon.
+      pickup-spoon-ep2: Eventually, the robot will be in front of the spoon, after
+        which it will move in front of the cup and place the spoon in it, and finally
+        the robot will be holding the spoon.
+      pickup-spoon-ep3: Eventually, the robot will be in front of the spoon, and after
+        that, it will eventually be holding the spoon.
+      pickup-spoon-ep4: Eventually, the robot will be in front of the spoon, and after
+        that, it will eventually be holding the spoon.
+      pickup-spoon-ep5: Eventually, the robot will be in front of the spoon, and after
+        that, it will eventually be holding the spoon.
+      pickup-spoon-ep6: Eventually, the robot will be in front of the spoon, and after
+        that, it will eventually be holding the spoon.
+      pickup-spoon-ep7: Eventually, the robot will be in front of the spoon, and after
+        that, it will eventually be holding the spoon.
+      pickup-spoon-ep8: The robot must continuously remain in front of the spoon until
+        it is holding the spoon.
+      pickup-spoon-ep9: Eventually, the robot will be in front of the cup, after which
+        it will be in front of the spoon, and finally it will be holding the spoon.
+  deepseek:
+    episode_ltl:
+      pickup-spoon-ep0: "(inFrontOf(robot, spoon) \u2228 (inFrontOf(robot, mug) \u2227\
+        \ in(spoon, mug))) U holding(robot, spoon)"
+      pickup-spoon-ep1: (inFrontOf(robot, spoon) U holding(robot, spoon))
+      pickup-spoon-ep2: "(inFrontOf(robot, spoon) \u2228 (inFrontOf(robot, cup) \u2227\
+        \ in(spoon, cup))) U holding(robot, spoon)"
+      pickup-spoon-ep3: "( (inFrontOf(robot, spoon) \u2228 (inFrontOf(robot, cup)\
+        \ \u2227 (in(spoon, cup) \u2228 above(spoon, cup))) ) U holding(robot, spoon)\
+        \ )"
+      pickup-spoon-ep4: (inFrontOf(robot, spoon) U holding(robot, spoon))
+      pickup-spoon-ep5: (inFrontOf(robot, spoon) U holding(robot, spoon))
+      pickup-spoon-ep6: "((inFrontOf(robot, cup) \u2228 inFrontOf(robot, spoon)) \u2227\
+        \ \xACholding(robot, spoon)) U holding(robot, spoon)"
+      pickup-spoon-ep7: inFrontOf(robot, spoon) U holding(robot, spoon)
+      pickup-spoon-ep8: F(holding(robot, spoon))
+      pickup-spoon-ep9: "((inFrontOf(robot, cup) \u2227 \xACholding(robot, spoon))\
+        \ U (inFrontOf(robot, spoon) \u2227 \xACholding(robot, spoon))) U holding(robot,\
+        \ spoon)"
+    episode_summary:
+      pickup-spoon-ep0: The robot is in front of the spoon and is holding the spoon.
+      pickup-spoon-ep1: The robot is in front of the spoon.
+      pickup-spoon-ep2: The robot is in front of the spoon.
+      pickup-spoon-ep3: The robot is in front of the spoon.
+      pickup-spoon-ep4: The robot is in front of the spoon.
+      pickup-spoon-ep5: The robot is in front of the spoon.
+      pickup-spoon-ep6: The robot is in front of the spoon, the spoon is in the cup,
+        and the robot is holding the spoon.
+      pickup-spoon-ep7: The robot is in front of the spoon.
+      pickup-spoon-ep8: The robot is in front of the spoon.
+      pickup-spoon-ep9: During the execution, the robot is in front of the spoon and
+        the spoon is in the cup.
+    formula_conversion:
+      pickup-spoon-ep0: The robot must be either in front of the spoon, or in front
+        of the mug with the spoon inside it, until it is holding the spoon.
+      pickup-spoon-ep1: The robot keeps being in front of the spoon until it is holding
+        it.
+      pickup-spoon-ep2: The robot must be either in front of the spoon, or in front
+        of the cup with the spoon inside the cup, until it is holding the spoon.
+      pickup-spoon-ep3: The robot must be either in front of the spoon, or in front
+        of the cup with the spoon inside or above the cup, until it holds the spoon.
+      pickup-spoon-ep4: The robot remains in front of the spoon until it is holding
+        it.
+      pickup-spoon-ep5: The robot remains in front of the spoon until it holds the
+        spoon.
+      pickup-spoon-ep6: The robot must be in front of either the cup or the spoon
+        and not holding the spoon until it picks up the spoon.
+      pickup-spoon-ep7: The robot is in front of the spoon until it holds the spoon.
+      pickup-spoon-ep8: The robot will eventually hold the spoon.
+      pickup-spoon-ep9: The robot remains in front of the cup without holding the
+        spoon until it is in front of the spoon without holding it, and then eventually
+        holds the spoon.
+  gemma:
+    episode_ltl:
+      pickup-spoon-ep0: "F (inFrontOf(robot, spoon)) \u2227 F (holding(robot, spoon))"
+      pickup-spoon-ep1: "F (inFrontOf(robot, spoon)) \u2B58 (F (holding(robot, spoon)))"
+      pickup-spoon-ep2: F(inFrontOf(robot, spoon)) U holding(robot, spoon)
+      pickup-spoon-ep3: F(inFrontOf(robot, spoon)) U holding(robot, spoon)
+      pickup-spoon-ep4: F (inFrontOf(robot, spoon)) U holding(robot, spoon)
+      pickup-spoon-ep5: "F(inFrontOf(robot, spoon)) \u2227 F(holding(robot, spoon))"
+      pickup-spoon-ep6: (inFrontOf(robot, spoon) | inFrontOf(robot, cup)) & F(holding(robot,
+        spoon))
+      pickup-spoon-ep7: "F (inFrontOf(robot, spoon)) \u2227 F (holding(robot, spoon))"
+      pickup-spoon-ep8: F (inFrontOf(robot, spoon)) U holding(robot, spoon)
+      pickup-spoon-ep9: F (inFrontOf(robot, spoon)) U holding(robot, spoon)
+    episode_summary:
+      pickup-spoon-ep0: The robot should be inFrontOf(robot, spoon), and if the spoon
+        is in a container, it should be in(spoon, mug) or in(spoon, cup), ending with
+        holding(robot, spoon).
+      pickup-spoon-ep1: The robot is inFrontOf(robot, spoon).
+      pickup-spoon-ep2: The robot is inFrontOf(robot, spoon), and the spoon may be
+        in(spoon, cup) or in(spoon, mug), until the robot is holding(robot, spoon).
+      pickup-spoon-ep3: The robot is inFrontOf(robot, spoon).
+      pickup-spoon-ep4: The robot is inFrontOf(robot, spoon).
+      pickup-spoon-ep5: The robot is inFrontOf(robot, spoon).
+      pickup-spoon-ep6: The robot is inFrontOf(robot, spoon), and the spoon is in(spoon,
+        cup).
+      pickup-spoon-ep7: inFrontOf(robot, spoon)
+      pickup-spoon-ep8: The robot is inFrontOf(robot, spoon) and the spoon is in(spoon,
+        cup).
+      pickup-spoon-ep9: The robot is inFrontOf(robot, spoon) and the spoon is in(spoon,
+        cup).
+    formula_conversion:
+      pickup-spoon-ep0: The robot must eventually be in front of the spoon and eventually
+        hold the spoon.
+      pickup-spoon-ep1: Once the robot is in front of the spoon, it must eventually
+        pick it up.
+      pickup-spoon-ep2: The robot must eventually be in front of the spoon and remain
+        so until it is holding the spoon.
+      pickup-spoon-ep3: The robot must eventually be in front of the spoon and remain
+        so until it is holding the spoon.
+      pickup-spoon-ep4: The robot must eventually be in front of the spoon and remain
+        in that state until it is holding the spoon.
+      pickup-spoon-ep5: The robot must eventually be in front of the spoon and eventually
+        be holding the spoon.
+      pickup-spoon-ep6: The robot must be in front of either the spoon or the cup
+        and eventually pick up the spoon.
+      pickup-spoon-ep7: The robot must eventually be in front of the spoon and eventually
+        be holding the spoon.
+      pickup-spoon-ep8: The robot must eventually be in front of the spoon and remain
+        so until it is holding the spoon.
+      pickup-spoon-ep9: The robot must eventually be in front of the spoon and remain
+        so until it is holding the spoon.
+place-cup:
+  claude:
+    episode_ltl:
+      place-cup-ep0: "G(holding(robot, cup) U (on(cup, surface) \u2228 inFrontOf(cup,\
+        \ surface))) \u2227 F(on(cup, surface)) \u2227 (pushing(robot, cup) \u2228\
+        \ holding(robot, cup)) U inFrontOf(cup, surface)"
+      place-cup-ep1: F(holding(robot, cup) U on(cup, counter))
+      place-cup-ep2: "holding(robot, cup) U (on(cup, table) \u2228 on(cup, counter))"
+      place-cup-ep3: "holding(robot, cup) U (on(cup, counter) \u2228 on(cup, table))"
+      place-cup-ep4: "Looking at the observations, I can identify the following key\
+        \ phases:  1. The robot is consistently **holding the cup** throughout most\
+        \ of the execution 2. The robot is **positioning/moving the cup** toward a\
+        \ counter/table surface 3. There are brief moments of **pushing the cup**\
+        \ (onto blue surface, to left side of table, onto counter) 4. The cup ends\
+        \ up **on the counter/table** 5. The robot is often **in front of** the counter/table\
+        \ during placement  The dominant pattern is: holding the cup \u2192 (eventually\
+        \ pushing or placing) \u2192 cup on counter, with the robot in front of the\
+        \ counter.  G(holding(robot, cup)) U (on(cup, counter) \u2228 pushing(robot,\
+        \ cup)) \u2227 F(on(cup, counter) \u2227 inFrontOf(robot, counter))"
+      place-cup-ep5: "(holding(robot, cup)) U (on(cup, table) \u2228 on(cup, cylinder))"
+      place-cup-ep6: "holding(robot, cup) U (on(cup, surface) \u2227 \xACholding(robot,\
+        \ cup))"
+      place-cup-ep7: "G(holding(robot, cup) U (on(cup, table) \u2228 on(cup, counter)))\
+        \ \u2227 F(on(cup, table) \u2228 on(cup, counter)) \u2227 (pushing(robot,\
+        \ cup) U (on(cup, table) \u2228 on(cup, counter))) \u2227 G(inFrontOf(robot,\
+        \ cup) \u2192 F(on(cup, table) \u2228 on(cup, counter)))"
+      place-cup-ep8: "G(holding(robot, cup) -> F(on(cup, table) \u2228 on(cup, counter)))\
+        \ \u2227 (holding(robot, cup) U (pushing(robot, cup) \u2228 on(cup, table)\
+        \ \u2228 on(cup, counter))) \u2227 F(inFrontOf(cup, robot) \u2227 (pushing(robot,\
+        \ cup) \u2228 holding(robot, cup))) \u2227 F(on(cup, table) \u2228 on(cup,\
+        \ counter))"
+      place-cup-ep9: "G(holding(robot, cup) U (on(cup, surface) \u2228 pushing(robot,\
+        \ cup))) \u2227 (holding(robot, cup) U (on(cup, surface))) \u2227 F(on(cup,\
+        \ surface)) \u2227 (pushing(robot, cup) \u2192 F(on(cup, surface))) \u2227\
+        \ G(pushing(robot, cup) \u2192 (inFrontOf(cup, robot) \u2228 behind(cup, robot)))"
+    episode_summary:
+      place-cup-ep0: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) and the cup should be inFrontOf(cup, surface)
+        or below(cup, surface), positioning it for placement on a table or counter.
+      place-cup-ep1: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) while positioning the cup to be on(cup,
+        surface), with the robot inFrontOf(robot, cup) as it moves the cup to its
+        target location.
+      place-cup-ep2: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) and the cup should be above(cup, table)
+        or above(cup, counter), with the robot positioned inFrontOf(robot, table)
+        or inFrontOf(robot, counter), until the cup is placed on(cup, table) or on(cup,
+        counter).
+      place-cup-ep3: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) while moving it toward a surface such
+        as a table or counter to place it down.
+      place-cup-ep4: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) while positioning it for placement on
+        a surface.
+      place-cup-ep5: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) while positioning the cup so that it ends
+        up on(cup, surface), where the surface may be a table, counter, or another
+        object such as a cylinder.
+      place-cup-ep6: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) and the cup should be above(cup, surface),
+        with the robot positioned inFrontOf(robot, surface) while moving the cup toward
+        its target placement location.
+      place-cup-ep7: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) and the cup should be inFrontOf(cup, surface)
+        or on(cup, surface) as the robot moves to position and place it onto the target
+        surface.
+      place-cup-ep8: During the execution of 'place the cup you are holding', the
+        robot should be holding(robot, cup) and the cup should be inFrontOf or above
+        the target surface, such as on(cup, table) or on(cup, counter), while the
+        robot positions and guides the cup into place.
+      place-cup-ep9: During the execution of 'place the cup you are holding', the
+        robot should be holding the cup and positioning it in front of or on a target
+        surface or object.
+    formula_conversion:
+      place-cup-ep0: The robot must continuously hold the cup until it is either on
+        or in front of the surface, while also ensuring that it is either pushing
+        or holding the cup until the cup is in front of the surface, and that the
+        cup will eventually end up on the surface.
+      place-cup-ep1: Eventually, the robot will hold the cup and continue holding
+        it until it is placed on the counter.
+      place-cup-ep2: The robot must continue holding the cup until it is successfully
+        placed on either the table or the counter.
+      place-cup-ep3: The robot must continue holding the cup until it is successfully
+        placed either on the counter or on the table.
+      place-cup-ep4: The robot continuously holds the cup until it is either placed
+        on the counter or being pushed there, and it will eventually have the cup
+        on the counter while the robot is positioned in front of it.
+      place-cup-ep5: The robot must continue holding the cup until it is successfully
+        placed either on the table or on the cylinder.
+      place-cup-ep6: The robot must continue holding the cup until it is placed on
+        a surface and no longer held.
+      place-cup-ep7: The robot must continuously hold the cup until it is placed on
+        the table or counter, must eventually place it on one of those surfaces, must
+        be pushing the cup until it is placed, and whenever the robot is in front
+        of the cup, it must eventually place it on the table or counter.
+      place-cup-ep8: The robot must eventually place the cup on the table or counter,
+        and while holding the cup it must continue doing so until it is either pushing
+        or has placed the cup, and at some point the robot must be in front of the
+        cup while holding or pushing it, with the overall guarantee that whenever
+        the robot holds the cup it will eventually place it on the table or counter.
+      place-cup-ep9: The robot must continuously hold the cup until it is either placed
+        on a surface or being pushed, must eventually place the cup on the surface,
+        and whenever it pushes the cup, the cup must be directly in front of or behind
+        the robot until it is finally placed on the surface.
+  deepseek:
+    episode_ltl:
+      place-cup-ep0: "(holding(robot, cup) \u2227 (pushing(robot, cup) \u2228 inFrontOf(cup,\
+        \ table) \u2228 below(cup, table) \u2228 behind(cup, table))) U (on(cup, table)\
+        \ \u2228 on(cup, counter))"
+      place-cup-ep1: "holding(robot, cup) U (on(cup, table) \u2228 on(cup, counter))"
+      place-cup-ep2: "(holding(robot, cup) U (on(cup, table) \u2228 on(cup, counter)))"
+      place-cup-ep3: "(holding(robot, cup) U (on(cup, counter) \u2228 on(cup, table)))"
+      place-cup-ep4: (holding(robot, cup) U on(cup, counter))
+      place-cup-ep5: holding(robot, cup) U on(cup, blackCylinder)
+      place-cup-ep6: (holding(robot, cup) U on(cup, table))
+      place-cup-ep7: holding(robot, cup) U on(cup, table)
+      place-cup-ep8: (holding(robot, cup) U on(cup, table))
+      place-cup-ep9: "(holding(robot, cup) \u2227 (pushing(robot, cup) \u2228 inFrontOf(cup,\
+        \ table) \u2228 behind(cup, table))) U (on(cup, table) \u2228 on(cup, blue_surface)\
+        \ \u2228 on(cup, black_cylinder) \u2228 on(cup, counter))"
+    episode_summary:
+      place-cup-ep0: The robot is holding the cup and placing it onto a surface or
+        object, using the relations inFrontOf, below, or on.
+      place-cup-ep1: The robot is holding the cup and the cup is above the table or
+        above the counter.
+      place-cup-ep2: The robot is holding the cup and the cup is above the table.
+      place-cup-ep3: The robot is holding the cup.
+      place-cup-ep4: The robot is holding the cup and the cup is above a surface or
+        in front of an object.
+      place-cup-ep5: The robot is holding the cup and the cup is above the table or
+        another object.
+      place-cup-ep6: The robot is holding the cup, and the cup is on the table, in
+        front of or next to other objects.
+      place-cup-ep7: The robot holds the cup and the cup is on a surface, next to
+        an object, or in front of an object.
+      place-cup-ep8: The robot is holding the cup, the cup is in front of the robot,
+        and the cup is above the table.
+      place-cup-ep9: The robot holds the cup and places it on a surface, possibly
+        after positioning it inFrontOf or behind another object.
+    formula_conversion:
+      place-cup-ep0: The robot holds the cup and either pushes it or the cup is in
+        front of, below, or behind the table until the cup is placed on the table
+        or counter.
+      place-cup-ep1: The robot holds the cup until it is placed on either the table
+        or the counter.
+      place-cup-ep2: The robot holds the cup until it is placed on the table or the
+        counter.
+      place-cup-ep3: The robot holds the cup until it places it on the counter or
+        the table.
+      place-cup-ep4: The robot holds the cup until it is placed on the counter.
+      place-cup-ep5: The robot holds the cup until the cup is placed on the black
+        cylinder.
+      place-cup-ep6: The robot holds the cup until it is placed on the table.
+      place-cup-ep7: The robot holds the cup until the cup is on the table.
+      place-cup-ep8: The robot holds the cup until it is placed on the table.
+      place-cup-ep9: The robot must hold the cup while either pushing it or having
+        it in front of or behind the table, until the cup is placed on the table,
+        blue surface, black cylinder, or counter.
+  gemma:
+    episode_ltl:
+      place-cup-ep0: $\text{holding}(\text{robot}, \text{cup}) \land \text{F}(\neg\text{holding}(\text{robot},
+        \text{cup}) \land \text{on}(\text{cup}, \text{surface}))$
+      place-cup-ep1: (holding(robot, cup)) U (on(cup, table))
+      place-cup-ep2: (holding(robot, cup)) U (on(cup, surface))
+      place-cup-ep3: holding(robot, cup) && F(on(cup, surface))
+      place-cup-ep4: (holding(robot, cup)) U (on(cup, surface))
+      place-cup-ep5: (holding(robot, cup)) U (pushing(robot, cup)) S (on(cup, surface))
+      place-cup-ep6: (holding(robot, cup) & F(on(cup, surface)))
+      place-cup-ep7: (holding(robot, cup)) U (on(cup, surface))
+      place-cup-ep8: "(holding(robot, cup) \u2227 (pushing(robot, cup) \u2228 inFrontOf(cup,\
+        \ table))) \u2B58 \u25CA on(cup, table)"
+      place-cup-ep9: "(holding(robot, cup) \u2227 (pushing(robot, cup) \u2228 inFrontOf(cup,\
+        \ surface) \u2228 behind(cup, surface))) \u2B58 (on(cup, surface) \u2227 \xAC\
+        holding(robot, cup))"
+    episode_summary:
+      place-cup-ep0: The robot must be holding(robot, cup) and positioning it inFrontOf
+        other objects or moving it to be on(cup, surface).
+      place-cup-ep1: The robot should be holding(robot, cup) and the cup should be
+        above(cup, table) or above(cup, counter).
+      place-cup-ep2: The robot must be holding(robot, cup) and above(cup, surface).
+      place-cup-ep3: The robot must be holding(robot, cup) and moving the cup to be
+        on(cup, surface).
+      place-cup-ep4: The robot must be holding(robot, cup) while positioning it to
+        be on(cup, surface).
+      place-cup-ep5: The robot should be holding(robot, cup) and then place the cup
+        such that it is on(cup, surface).
+      place-cup-ep6: The robot is holding(robot, cup) and placing the cup on(cup,
+        surface).
+      place-cup-ep7: The robot should be holding(robot, cup) and move the cup until
+        it is on(cup, surface).
+      place-cup-ep8: The robot should be holding(robot, cup) and may be pushing(robot,
+        cup) or positioning the cup such that it is inFrontOf(cup, object) or on(cup,
+        surface).
+      place-cup-ep9: The robot must be holding(robot, cup) until the cup is on(cup,
+        surface).
+    formula_conversion:
+      place-cup-ep0: The robot is currently holding the cup and must eventually place
+        it on the surface and let go.
+      place-cup-ep1: The robot must continue holding the cup until it is placed on
+        the table.
+      place-cup-ep2: The robot must continue holding the cup until it is placed on
+        the surface.
+      place-cup-ep3: The robot is currently holding the cup and must eventually place
+        it on the surface.
+      place-cup-ep4: The robot must continue holding the cup until it is placed on
+        the surface.
+      place-cup-ep5: The robot must hold the cup until it pushes it, after which the
+        cup must eventually remain on the surface indefinitely.
+      place-cup-ep6: The robot is currently holding the cup and must eventually place
+        it on the surface.
+      place-cup-ep7: The robot must keep holding the cup until it is placed on the
+        surface.
+      place-cup-ep8: If the robot is holding the cup and either pushing it or it is
+        in front of the table, it will eventually place the cup on the table.
+      place-cup-ep9: While the robot is holding the cup and it is either being pushed
+        or is in front of or behind the surface, it must eventually be placed on the
+        surface and released.
+place-spoon-in-sink:
+  claude:
+    episode_ltl:
+      place-spoon-ep0: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U (in(spoon,\
+        \ sink))"
+      place-spoon-ep1: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U (in(spoon,\
+        \ sink))"
+      place-spoon-ep2: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U (holding(robot,\
+        \ spoon) \u2227 above(robot, sink) \u2227 inFrontOf(robot, sink)) U (in(spoon,\
+        \ sink))"
+      place-spoon-ep3: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U (holding(robot,\
+        \ spoon) \u2227 above(robot, sink) \u2227 inFrontOf(spoon, sink)) U (in(spoon,\
+        \ sink) \u2227 \xACholding(robot, spoon))"
+      place-spoon-ep4: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U (holding(robot,\
+        \ spoon) \u2227 inFrontOf(robot, sink) \u2227 above(spoon, sink)) U (in(spoon,\
+        \ sink) \u2227 \xACholding(robot, spoon))"
+      place-spoon-ep5: "Looking at the observations, I can identify the following\
+        \ key phases:  1. **Throughout**: The robot is holding the spoon (`holding(robot,\
+        \ spoon)`) 2. **Throughout**: The robot/hand is in front of the sink (`inFrontOf(robot,\
+        \ sink)`) 3. **Middle to end**: The spoon is above the sink (`above(spoon,\
+        \ sink)`) 4. **Final goal**: The spoon is in the sink (`in(spoon, sink)`)\
+        \  The sequence progresses from holding the spoon while in front of the sink,\
+        \ to holding it above the sink, and finally placing it in the sink.  ``` (holding(robot,\
+        \ spoon) \u2227 inFrontOf(robot, sink)) U (holding(robot, spoon) \u2227 above(spoon,\
+        \ sink) \u2227 inFrontOf(robot, sink)) U (in(spoon, sink)) ```"
+      place-spoon-ep6: "(holding(robot, spoon) \u2227 above(spoon, sink) \u2227 inFrontOf(spoon,\
+        \ sink)) U (in(spoon, sink) \u2227 \xACholding(robot, spoon))"
+      place-spoon-ep7: "Looking at the observations, I can identify the following\
+        \ sequence: 1. Robot holds the spoon throughout 2. Robot is in front of the\
+        \ sink (inFrontOf) 3. Robot moves the spoon above the sink (above) 4. Finally,\
+        \ the spoon ends up in the sink (in)  The formula captures: the robot holds\
+        \ the spoon and is in front of the sink, then eventually the spoon is above\
+        \ the sink while still being held, and finally the spoon is in the sink. \
+        \ holding(robot, spoon) \u2227 inFrontOf(robot, sink) U (above(spoon, sink)\
+        \ \u2227 holding(robot, spoon) U in(spoon, sink))"
+      place-spoon-ep8: "holding(robot, spoon) \u2227 inFrontOf(robot, sink) U (holding(robot,\
+        \ spoon) \u2227 above(spoon, sink)) U in(spoon, sink)"
+      place-spoon-ep9: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U (holding(robot,\
+        \ spoon) \u2227 above(spoon, sink)) U (in(spoon, sink) \u2227 \xACholding(robot,\
+        \ spoon))"
+    episode_summary:
+      place-spoon-ep0: During the execution of placing the spoon in the sink, the
+        robot should be holding(robot, spoon) and inFrontOf(robot, sink), with the
+        spoon above(spoon, sink) as the robot moves to place it inside.
+      place-spoon-ep1: During the execution of placing the spoon in the sink, the
+        robot should be holding(robot, spoon) and inFrontOf(robot, sink).
+      place-spoon-ep2: During the execution of placing the spoon in the sink, the
+        robot is holding(robot, spoon) while being inFrontOf(robot, sink), with the
+        spoon above(spoon, sink) as the robot moves to place it inside.
+      place-spoon-ep3: During the execution of placing the spoon in the sink, the
+        robot should be holding(robot, spoon) while inFrontOf(robot, sink), with the
+        spoon above(spoon, sink) as it is guided into position.
+      place-spoon-ep4: During the execution of placing the spoon in the sink, the
+        robot should be holding(robot, spoon), and the spoon should be inFrontOf(spoon,
+        sink) and above(spoon, sink).
+      place-spoon-ep5: During the execution of placing the spoon in the sink, the
+        robot should be holding(robot, spoon) while being inFrontOf(robot, sink) and
+        above(spoon, sink).
+      place-spoon-ep6: During the execution of placing the spoon in the sink, the
+        robot should be holding(robot, spoon), with the spoon above(spoon, sink) and
+        inFrontOf(spoon, sink).
+      place-spoon-ep7: During the execution of placing the spoon in the sink, the
+        robot is holding(robot, spoon) and inFrontOf(robot, sink), with the spoon
+        transitioning to above(spoon, sink) before finally being placed in(spoon,
+        sink).
+      place-spoon-ep8: During the execution of placing the spoon in the sink, the
+        robot should be holding(robot, spoon) and inFrontOf(robot, sink).
+      place-spoon-ep9: During the execution of placing the spoon in the sink, the
+        robot must satisfy **holding(robot, spoon)** and **inFrontOf(robot, sink)**.
+    formula_conversion:
+      place-spoon-ep0: The robot must continue holding the spoon while standing in
+        front of the sink until the spoon is placed inside the sink.
+      place-spoon-ep1: The robot must continuously hold the spoon and be in front
+        of the sink until the spoon is placed in the sink.
+      place-spoon-ep2: The robot must first be holding the spoon while standing in
+        front of the sink, then while still holding the spoon it must be positioned
+        above and in front of the sink, and this continues until the spoon is finally
+        placed inside the sink.
+      place-spoon-ep3: The robot must first be holding the spoon while standing in
+        front of the sink, then continue holding the spoon while positioned above
+        and in front of the sink, until finally the spoon is placed inside the sink
+        and the robot is no longer holding it.
+      place-spoon-ep4: The robot must first be holding the spoon while standing in
+        front of the sink, then while still holding the spoon and in front of the
+        sink it positions the spoon above the sink, and finally releases the spoon
+        so that it is in the sink and no longer held by the robot.
+      place-spoon-ep5: The robot holds the spoon while in front of the sink until
+        it raises the spoon above the sink, and then releases the spoon into the sink.
+      place-spoon-ep6: The robot continues to hold the spoon while keeping it above
+        and in front of the sink until the spoon is placed inside the sink and the
+        robot is no longer holding it.
+      place-spoon-ep7: The robot holds the spoon while positioned in front of the
+        sink until the spoon is above the sink, at which point the robot continues
+        holding the spoon until it is finally placed inside the sink.
+      place-spoon-ep8: The robot holds the spoon while standing in front of the sink
+        until it is holding the spoon above the sink, and then continues until the
+        spoon is placed inside the sink.
+      place-spoon-ep9: The robot, while holding the spoon and standing in front of
+        the sink, moves the spoon above the sink, and then releases it so that the
+        spoon ends up in the sink and the robot is no longer holding it.
+  deepseek:
+    episode_ltl:
+      place-spoon-ep0: (holding(robot, spoon) U in(spoon, sink))
+      place-spoon-ep1: (holding(robot, spoon) U in(spoon, sink))
+      place-spoon-ep2: "(holding(robot, spoon) U (inFrontOf(robot, sink) \u2227 (holding(robot,\
+        \ spoon) U (above(spoon, sink) \u2227 (holding(robot, spoon) U in(spoon, sink)))))"
+      place-spoon-ep3: "((holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U (above(spoon,\
+        \ sink) \u2227 holding(robot, spoon))) U in(spoon, sink)"
+      place-spoon-ep4: holding(robot, spoon) U in(spoon, sink)
+      place-spoon-ep5: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U (holding(robot,\
+        \ spoon) \u2227 above(spoon, sink)) U in(spoon, sink)"
+      place-spoon-ep6: (holding(robot, spoon) & above(spoon, sink) & inFrontOf(spoon,
+        sink)) U in(spoon, sink)
+      place-spoon-ep7: "((holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U in(spoon,\
+        \ sink))"
+      place-spoon-ep8: "(holding(robot, spoon) \u2227 (inFrontOf(robot, sink) \u2228\
+        \ above(spoon, sink))) U in(spoon, sink)"
+      place-spoon-ep9: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) U in(spoon,\
+        \ sink)"
+    episode_summary:
+      place-spoon-ep0: holding(robot, spoon) and inFrontOf(robot, sink)
+      place-spoon-ep1: holding(robot, spoon) and inFrontOf(robot, sink)
+      place-spoon-ep2: The robot is holding the spoon, the spoon is in front of the
+        sink, and the spoon is above the sink.
+      place-spoon-ep3: The robot is holding the spoon and is in front of the sink.
+      place-spoon-ep4: The robot is holding the spoon, is in front of the sink, and
+        the spoon is above the sink.
+      place-spoon-ep5: The robot is holding the spoon, is in front of the sink, and
+        the spoon is above the sink.
+      place-spoon-ep6: The robot is holding the spoon, and the spoon is above and
+        in front of the sink.
+      place-spoon-ep7: holding(robot, spoon) and inFrontOf(robot, sink)
+      place-spoon-ep8: During execution, the robot is holding the spoon and is in
+        front of the sink.
+      place-spoon-ep9: The robot is holding the spoon and is in front of the sink.
+    formula_conversion:
+      place-spoon-ep0: The robot holds the spoon until the spoon is in the sink.
+      place-spoon-ep1: The robot holds the spoon until the spoon is in the sink.
+      place-spoon-ep2: The robot holds the spoon until it is in front of the sink,
+        then continues holding until the spoon is above the sink, and then holds until
+        the spoon is in the sink.
+      place-spoon-ep3: The robot holds the spoon in front of the sink until it is
+        above the sink while still being held, and then continues to hold it above
+        the sink until it is placed in the sink.
+      place-spoon-ep4: The robot holds the spoon until the spoon is in the sink.
+      place-spoon-ep5: The robot holds the spoon and is in front of the sink until
+        it holds the spoon above the sink, and then continues holding it above until
+        the spoon is in the sink.
+      place-spoon-ep6: The robot holds the spoon above and in front of the sink until
+        it is placed inside the sink.
+      place-spoon-ep7: The robot holds the spoon and is in front of the sink until
+        the spoon is in the sink.
+      place-spoon-ep8: The robot holds the spoon and is either in front of the sink
+        or has the spoon above it until the spoon is placed in the sink.
+      place-spoon-ep9: The robot holds the spoon and is in front of the sink until
+        the spoon is in the sink.
+  gemma:
+    episode_ltl:
+      place-spoon-ep0: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) \uFFFD\
+        \uFFFD dystopian \u25CA in(spoon, sink)"
+      place-spoon-ep1: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) \u2B58\
+        \ (holding(robot, spoon) \u2227 above(robot, sink)) \u2B58 \u25CA in(spoon,\
+        \ sink)"
+      place-spoon-ep2: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) \u2293\
+        \ \u25CA(above(spoon, sink)) \u2293 \u25CA(in(spoon, sink))"
+      place-spoon-ep3: "(holding(robot, spoon) \u2227 (inFrontOf(robot, sink) \u2228\
+        \ above(spoon, sink))) U (in(spoon, sink))"
+      place-spoon-ep4: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) \u2B58\
+        \ (holding(robot, spoon) \u2227 above(spoon, sink)) \u2B58 \u25CA in(spoon,\
+        \ sink)"
+      place-spoon-ep5: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) \u2B58\
+        \ (holding(robot, spoon) \u2227 above(spoon, sink)) \u2B58 \u25CA in(spoon,\
+        \ sink)"
+      place-spoon-ep6: "(holding(robot, spoon) \u2227 above(spoon, sink) \u2227 inFrontOf(spoon,\
+        \ sink)) \uFFFD\uFFFDH (in(spoon, sink))"
+      place-spoon-ep7: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) \u2B58\
+        \ (holding(robot, spoon) \u2227 above(spoon, sink)) \u2B58 \u25CA in(spoon,\
+        \ sink)"
+      place-spoon-ep8: (holding(robot, spoon)) U (in(spoon, sink))
+      place-spoon-ep9: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink)) \u2280\
+        \ (in(spoon, sink))"
+    episode_summary:
+      place-spoon-ep0: holding(robot, spoon), inFrontOf(robot, sink), above(spoon,
+        sink)
+      place-spoon-ep1: The robot is holding(robot, spoon) and is inFrontOf(robot,
+        sink) or above(robot, sink).
+      place-spoon-ep2: The robot must be holding(robot, spoon) and inFrontOf(robot,
+        sink) or above(spoon, sink).
+      place-spoon-ep3: holding(robot, spoon), inFrontOf(robot, sink), and above(spoon,
+        sink).
+      place-spoon-ep4: holding(robot, spoon), inFrontOf(robot, sink), above(spoon,
+        sink)
+      place-spoon-ep5: The robot is holding(robot, spoon) and is inFrontOf(robot,
+        sink) or above(spoon, sink).
+      place-spoon-ep6: The robot is holding(robot, spoon), above(spoon, sink), and
+        inFrontOf(spoon, sink).
+      place-spoon-ep7: The robot should be holding(robot, spoon) and be inFrontOf(robot,
+        sink) or above(spoon, sink).
+      place-spoon-ep8: holding(robot, spoon), inFrontOf(robot, sink), above(spoon,
+        sink)
+      place-spoon-ep9: holding(robot, spoon) and inFrontOf(robot, sink)
+    formula_conversion:
+      place-spoon-ep0: If the robot is holding the spoon and is in front of the sink,
+        it must eventually place the spoon in the sink.
+      place-spoon-ep1: While holding the spoon and standing in front of the sink,
+        the robot must continue holding the spoon until it is above the sink, after
+        which it must eventually place the spoon in the sink.
+      place-spoon-ep2: While holding the spoon and standing in front of the sink,
+        the robot must eventually move the spoon above the sink and then eventually
+        place it inside the sink.
+      place-spoon-ep3: The robot must continue holding the spoon while being in front
+        of or above the sink until the spoon is placed inside the sink.
+      place-spoon-ep4: While holding the spoon and standing in front of the sink,
+        the robot must continue holding the spoon until it is above the sink, after
+        which the spoon must eventually be placed in the sink.
+      place-spoon-ep5: While holding the spoon and being in front of the sink, the
+        robot must continue to hold the spoon until it is above the sink, and then
+        eventually place the spoon in the sink.
+      place-spoon-ep6: Once the robot is holding the spoon and it is both above and
+        in front of the sink, it must eventually place the spoon in the sink.
+      place-spoon-ep7: While holding the spoon and standing in front of the sink,
+        the robot must continue holding the spoon until it is above the sink, and
+        then eventually place the spoon in the sink.
+      place-spoon-ep8: The robot must continue holding the spoon until it is placed
+        in the sink.
+      place-spoon-ep9: If the robot is holding the spoon and is in front of the sink,
+        it must eventually place the spoon in the sink.

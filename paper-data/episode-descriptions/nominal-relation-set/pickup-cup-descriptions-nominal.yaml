@@ -1,0 +1,3332 @@
+pickup-cup-ep0:
+- - 62
+  - The robot is in front of the cup, looking at it from its side, and appears to
+    be preparing to pick it up.
+- - 63
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to hold or pick up the cup.
+- - 64
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 65
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to hold or pick up the cup.
+- - 66
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to grasp or pick it up.
+- - 67
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to grasp or pick it up.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 70
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 72
+  - The robot is positioned to the right of the cup, looking at it from the side.
+    It appears to be preparing to interact with the cup by either picking it up or
+    moving it.
+- - 73
+  - The robot is in front of the cup, moving towards it from an elevated position,
+    likely preparing to grasp or lift the cup.
+- - 74
+  - The robot is in front of the cup and appears to be attempting to hold or grasp
+    it.
+- - 75
+  - The robot is in front of the cup, possibly preparing to interact with it.
+- - 76
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 77
+  - The robot is in front of the cup and appears to be preparing to interact with
+    it, possibly by picking it up.
+- - 78
+  - The robot is in front of the cup and is extending its arm towards it, likely preparing
+    to hold or pick up the cup.
+- - 79
+  - The robot is in front of the cup and is likely attempting to pick it up by moving
+    its arm towards it.
+- - 80
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+- - 81
+  - The robot is in front of the cup, holding it with its grippers.
+- - 82
+  - The robot is in front of the cup and appears to be pushing or pulling it.
+- - 83
+  - The robot is in front of the cup and appears to be pushing or pulling it.
+- - 84
+  - The robot is in front of the cup, and it appears to be pushing or lifting the
+    cup with its arm.
+- - 85
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up.
+- - 86
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    attempting to pick it up.
+- - 87
+  - The robot is in front of the cup and appears to be holding or reaching towards
+    it.
+- - 88
+  - The robot is in front of the cup, suggesting it is attempting to interact with
+    or pick up the cup.
+- - 89
+  - The robot is in front of the cup, possibly preparing to pick it up using its grippers
+    or claws.
+- - 90
+  - The robot is in front of the cup and appears to be attempting to pick it up by
+    holding it.
+- - 91
+  - The robot is in front of the cup, and it appears to be pushing or pulling the
+    cup towards itself.
+- - 92
+  - The robot is in front of the cup, holding it with its hand.
+- - 93
+  - The robot is in front of the cup and is likely attempting to pick it up by moving
+    its arm towards it.
+- - 94
+  - The robot is in front of the cup and is moving its arm towards it, likely attempting
+    to pick it up.
+- - 95
+  - The robot is in front of the cup, with its hand placed on top of it, likely attempting
+    to pick it up.
+- - 96
+  - The robot is in front of the cup, and it appears to be using its hands to grasp
+    the cup from the front, possibly attempting to pick it up.
+- - 97
+  - The robot is in front of the cup and appears to be using its grippers to hold
+    or attempt to pick up the cup.
+- - 98
+  - The robot is in front of the cup and is extending its arm towards it, likely attempting
+    to grasp or interact with the cup.
+- - 99
+  - The robot is in front of the cup and appears to be holding it with its grippers
+    or claws.
+- - 100
+  - The robot is using its mechanical arm to grasp the cup from the front, leveraging
+    the "inFrontOf" relation between itself and the cup.
+- - 101
+  - The robot is in front of the cup, suggesting it is attempting to interact with
+    or pick up the cup.
+- - 102
+  - The robot is in front of the cup, likely using its arm to reach for it.
+- - 103
+  - The robot is holding the cup with its hand, positioning itself in front of the
+    cup to grasp it.
+- - 104
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up.
+- - 105
+  - The robot is in front of the cup and appears to be moving its arm towards it,
+    possibly preparing to pick it up.
+- - 106
+  - The robot is likely moving towards the cup from the left side, using its grippers
+    to attempt to hold or pick up the cup.
+- - 107
+  - The robot is in front of the cup, possibly preparing to use its grippers to pick
+    it up.
+- - 108
+  - The robot is in front of the cup, possibly preparing to pick it up by holding
+    it with its grippers.
+- - 109
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up from the side or beneath it.
+- - 110
+  - The robot is holding the cup with its hand, positioned to the left of the cup
+    and extending its arm towards it.
+- - 111
+  - The robot is holding the cup in its hand, with its arm extended towards the cup
+    from the left side.
+- - 112
+  - The robot is in front of the cup and is likely pushing or pulling it.
+pickup-cup-ep1:
+- - 56
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 58
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 61
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 62
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 63
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 64
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 65
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 66
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 67
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 70
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 72
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 73
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup by picking it up or manipulating it.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 75
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with it by holding or picking it up.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 77
+  - The robot is in front of the cup, looking down at it, likely preparing to interact
+    with it.
+- - 78
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 79
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 80
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 81
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 82
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 83
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 84
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup.
+- - 85
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 86
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 87
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 88
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 89
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with it. It is likely preparing to either grasp or lift
+    the cup.
+- - 90
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 91
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or manipulate it.
+- - 92
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or manipulate it.
+- - 93
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 94
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 95
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with or manipulate the cup.
+- - 96
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 97
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 98
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 99
+  - The robot is in front of the cup, likely attempting to interact with it, possibly
+    to pick it up or move it.
+- - 100
+  - The robot is in the process of picking up the cup using its gripper mechanism.
+    It is positioned in front of the cup, which suggests it is attempting to grasp
+    or lift the cup from the surface.
+- - 101
+  - The robot is holding the cup with its gripper mechanism.
+- - 102
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 103
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 104
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 105
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 106
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 107
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to hold or pick up the cup.
+- - 108
+  - The robot is in front of the cup and appears to be interacting with it, possibly
+    attempting to pick it up or push it aside.
+- - 109
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 110
+  - The robot is in front of the cup, with its gripper mechanism positioned to interact
+    with the cup. It appears to be attempting to pick up the cup by grasping it from
+    the side.
+- - 111
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    action of either picking up or holding the cup.
+- - 112
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 114
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 115
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely attempting to pick up the
+    cup.
+- - 116
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 117
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 118
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 119
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 120
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 121
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 122
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 123
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 124
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 125
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 126
+  - The robot is holding the cup in its hand, preparing to lift it from the surface.
+- - 127
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 128
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 129
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    it might be attempting to pick up the cup.
+- - 130
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 131
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 132
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 133
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to pick it up or push it aside.
+- - 134
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 135
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 136
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 137
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 138
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 139
+  - The robot is in front of the cup, and it is likely using its grippers to hold
+    the cup.
+- - 140
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 141
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 142
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 143
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to pick it up or release it.
+- - 144
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 145
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+pickup-cup-ep10:
+- - 17
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 18
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 19
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 20
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 21
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 22
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 23
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 24
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 25
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 26
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 27
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 28
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 29
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 30
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 31
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 32
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 33
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 34
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 35
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 36
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 37
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 38
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 39
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 40
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 41
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 42
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 43
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 44
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 45
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 46
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 47
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 48
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 49
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 50
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 51
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with it. It is likely preparing to either pick up or
+    manipulate the cup.
+- - 52
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 53
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 55
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 56
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 58
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 61
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 62
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 63
+  - The robot is in front of the cup, possibly preparing to interact with it by picking
+    it up or moving it.
+- - 64
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 65
+  - The robot is in front of the cup, likely attempting to interact with it, possibly
+    to pick it up or manipulate it.
+- - 66
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 67
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 70
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 72
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 73
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 75
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 77
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 78
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 79
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 80
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 81
+  - The robot is in front of the cup, extending its arm towards it, suggesting it
+    is preparing to interact with the cup by either grasping or lifting it.
+- - 82
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 83
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 84
+  - The robot is in front of the cup and appears to be pushing it forward with its
+    arm.
+- - 85
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 86
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 87
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 88
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 89
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 90
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 91
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 92
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up or interact with it.
+- - 93
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 94
+  - The robot is in front of the cup, with its arm extended towards it, suggesting
+    it is preparing to interact with the cup by picking it up or manipulating it.
+- - 95
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 96
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 97
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely attempting to pick up or manipulate
+    the cup.
+- - 98
+  - The robot is in front of the cup, extending its arm towards it, suggesting it
+    is preparing to pick up or interact with the cup.
+- - 99
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 100
+  - The robot is in front of the cup, with its arm extended towards it, indicating
+    it is likely preparing to pick up or interact with the cup.
+- - 101
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 102
+  - The robot is in front of the cup, with its arm extended towards it, indicating
+    it is likely preparing to pick up or interact with the cup.
+- - 103
+  - The robot is in front of the cup, with its arm extended towards it, suggesting
+    it is preparing to interact with the cup by picking it up or manipulating it.
+- - 104
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 105
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 106
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 107
+  - The robot is in front of the cup, and it appears to be holding or attempting to
+    hold the cup.
+- - 108
+  - The robot is in front of the cup, and it appears to be holding or attempting to
+    hold the cup.
+- - 109
+  - The robot is holding the cup with its hand, positioned close to it, and appears
+    to be in the process of picking it up.
+- - 110
+  - The robot is in front of the cup, reaching towards it with its hand, possibly
+    attempting to hold or pick up the cup.
+- - 111
+  - The robot is in front of the cup, moving towards it, possibly to pick it up.
+pickup-cup-ep11:
+- - 74
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 75
+  - The robot is in front of the cup, moving towards it.
+- - 76
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 77
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 78
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 79
+  - The robot is in front of the cup, moving towards it.
+- - 80
+  - The robot is in front of the cup, moving towards it.
+- - 81
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 82
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 83
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 84
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 85
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 86
+  - The robot is in front of the cup, moving towards it.
+- - 87
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 88
+  - The robot is in front of the cup, moving towards it, possibly preparing to hold
+    or pick it up.
+- - 89
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 90
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 91
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 92
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 93
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 94
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 95
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 96
+  - The robot is in front of the cup, looking at it from its front side, and appears
+    to be preparing to interact with the cup.
+- - 97
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 98
+  - The robot is in front of the table, facing the cup, and appears to be moving towards
+    it with its left arm extended.
+- - 99
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 100
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 101
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 102
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 103
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 104
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 105
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 106
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it.
+- - 107
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 108
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 109
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 110
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 111
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 112
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up.
+- - 113
+  - The robot is holding the cup with its hand, positioned close to it, indicating
+    an attempt to pick it up.
+- - 114
+  - The robot is in front of the cup, using its hand to hold or grasp the cup, likely
+    preparing to lift it.
+- - 115
+  - The robot is holding the cup.
+- - 116
+  - The robot is holding the cup with its hand, which is positioned in front of the
+    cup.
+- - 117
+  - The robot is holding the cup with its gripper, positioned in front of it.
+- - 118
+  - The robot is in front of the cup, extending its arm towards it, suggesting it
+    is preparing to interact with the cup by either grasping or lifting it.
+- - 119
+  - The robot is in front of the cup, and it appears to be moving towards the cup,
+    possibly attempting to grasp it.
+pickup-cup-ep12:
+- - 32
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 33
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 34
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 35
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 36
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 37
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 38
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or pushing it.
+- - 39
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 40
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up.
+- - 41
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 42
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 43
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 44
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 45
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by possibly grasping or lifting it.
+- - 46
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 47
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to push or pull it.
+- - 48
+  - The robot is positioned to the right of the cup, suggesting it might be planning
+    to push or pull the cup.
+- - 49
+  - The robot is in front of the cup, possibly preparing to pick it up.
+- - 50
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 51
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 52
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 53
+  - The robot is in front of the cup, possibly preparing to pick it up.
+- - 54
+  - The robot is in front of the cup and appears to be preparing to pick it up by
+    using its hand.
+- - 55
+  - The robot is in front of the cup, suggesting it is preparing to pick it up by
+    reaching out with its hand.
+- - 56
+  - The robot is in front of the cup, likely using its gripper to attempt to pick
+    it up.
+- - 57
+  - The robot is in front of the cup, using its grippers to attempt to pick it up.
+- - 58
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it, aiming to
+    lift it.
+- - 59
+  - The robot is pulling the cup with its grippers.
+- - 60
+  - The robot is in front of the cup, likely attempting to interact with it, possibly
+    to pick it up or move it.
+- - 61
+  - The robot is in front of the cup, likely attempting to grasp or pick it up.
+- - 62
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 63
+  - The robot is in front of the cup, looking down at it, likely preparing to interact
+    with it.
+- - 64
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 65
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 66
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 67
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 68
+  - The robot is extending its arm towards the cup, positioned to the left of the
+    cup and appears to be moving towards it, suggesting an intention to interact with
+    the cup.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 70
+  - The robot is in front of the cup, likely attempting to interact with it by picking
+    it up or moving it.
+- - 71
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it.
+- - 72
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to hold or pick up the cup.
+- - 73
+  - The robot is in front of the cup and appears to be holding it.
+- - 74
+  - The robot is above the cup, likely preparing to interact with it by picking it
+    up or moving it.
+- - 75
+  - The robot is in front of the cup, likely using its grippers to hold or pick up
+    the cup.
+- - 76
+  - The robot is in front of the cup, possibly preparing to pick it up using its grippers.
+- - 77
+  - The robot is in front of the cup and appears to be using its grippers to attempt
+    to hold or grasp the cup.
+- - 78
+  - The robot is in front of the cup, possibly preparing to grasp it with its grippers.
+- - 79
+  - The robot is holding the cup with its gripper, preparing to lift it from the surface.
+- - 80
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup.
+- - 81
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 82
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 83
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 84
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 85
+  - The robot is holding the cup with its gripper, positioned close to it, likely
+    attempting to grasp or lift it.
+- - 86
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, possibly to pick it up.
+- - 87
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it, aiming to
+    lift it.
+- - 88
+  - The robot is in front of the cup and appears to be holding it.
+- - 89
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it, indicating
+    an effort to lift it.
+- - 90
+  - The robot is holding the cup with its hand, positioned to the right of the cup
+    and extending towards it.
+- - 91
+  - The robot is in front of the cup and appears to be pushing or pulling it.
+- - 92
+  - The robot is holding the cup with its gripper, which is positioned above the cup.
+- - 93
+  - The robot is holding the cup with its gripper, positioned in front of it.
+- - 94
+  - The robot is holding the cup with its arm extended towards it.
+- - 95
+  - The robot is in front of the cup and appears to be holding it.
+- - 96
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 97
+  - The robot is holding the cup with its hand, as indicated by the positioning of
+    its arm and the proximity to the cup.
+- - 98
+  - The robot is holding the cup with its hand, positioned to the right of the cup
+    and extending towards it.
+- - 99
+  - The robot is holding the cup with its gripper, as indicated by the position of
+    its arm and the proximity to the cup.
+- - 100
+  - The robot is in front of the cup, possibly preparing to pick it up or interact
+    with it.
+- - 101
+  - The robot is in front of the cup and appears to be holding or attempting to hold
+    the cup.
+- - 102
+  - The robot is in front of the cup, possibly preparing to use its grippers to interact
+    with it.
+- - 103
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 104
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 105
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 106
+  - The robot is in front of the cup, with its arm extended towards it, indicating
+    an intention to interact with the cup.
+- - 107
+  - The robot is in front of the cup, looking at it, and appears to be in a position
+    to reach or interact with it.
+- - 108
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 109
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 110
+  - The robot is in front of the cup and appears to be extending its arm towards it,
+    possibly preparing to pick it up or manipulate it.
+- - 111
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 112
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 114
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 115
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 116
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 117
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+- - 118
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 119
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 120
+  - The robot is in front of the cup, and it is likely holding or attempting to hold
+    the cup.
+- - 121
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 122
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to pick it up or manipulate it.
+- - 123
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 124
+  - The robot is in front of the cup and is moving towards it, possibly intending
+    to pick it up.
+- - 125
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or interact with it.
+- - 126
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, possibly to pick it up.
+- - 127
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 128
+  - The robot is in front of the cup, and it is moving towards the cup, possibly attempting
+    to grasp it. It is likely using its arm to reach for the cup.
+- - 129
+  - The robot is in front of the cup, moving towards it, and appears to be holding
+    or attempting to hold the cup.
+- - 130
+  - The robot is in front of the cup, and it appears to be holding or manipulating
+    the cup with its grippers.
+- - 131
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to pick it up.
+- - 132
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to pick it up or interact with it.
+- - 133
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+pickup-cup-ep13:
+- - 32
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 33
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 34
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 35
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 36
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 37
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 38
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 39
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 40
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 41
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 42
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 43
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 44
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 45
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 46
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 47
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 48
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 49
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 50
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 51
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 52
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with it.
+- - 53
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 55
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 56
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 58
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 61
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 62
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 63
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 64
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 65
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 66
+  - The robot is in front of the cup and appears to be reaching towards it, suggesting
+    an attempt to pick it up.
+- - 67
+  - The robot is positioned to the right of the cup and appears to be moving towards
+    it, likely preparing to interact with the cup.
+- - 68
+  - The robot is positioned to the right of the cup and appears to be moving towards
+    it, likely preparing to interact with the cup.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 70
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with it by picking it up or moving it.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 72
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 73
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with it by picking it up or manipulating it.
+- - 75
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 77
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 78
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 79
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 80
+  - The robot is likely using its arm to push or lift the cup from the table. It may
+    be positioned such that the cup is in front of the robot's arm, and the robot
+    is moving its arm towards the cup to either push it forward or lift it slightly.
+- - 81
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 82
+  - The robot is in front of the cup, possibly preparing to pick it up or manipulate
+    it.
+- - 83
+  - The robot is in front of the cup and appears to be attempting to push or pull
+    it.
+- - 84
+  - The robot is in front of the cup, likely attempting to interact with it by grasping
+    or lifting it.
+- - 85
+  - The robot is in front of the cup, possibly preparing to pick it up or having just
+    released it.
+- - 86
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 87
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+- - 88
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 89
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 90
+  - The robot is in front of the cup and appears to be either about to pick it up
+    or has just released it.
+- - 91
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 92
+  - The robot is in front of the cup and is likely attempting to pick it up by moving
+    its arm towards it.
+- - 93
+  - The robot is above the cup and appears to be moving towards it, possibly intending
+    to pick it up or interact with it.
+- - 94
+  - The robot is in front of the cup, positioned above it on the table. It appears
+    to be attempting to interact with the cup, possibly by picking it up or moving
+    it.
+- - 95
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    attempting to pick it up.
+- - 96
+  - The robot is in front of the cup, likely attempting to interact with or pick up
+    the cup.
+- - 97
+  - The robot is in front of the cup and above the table.
+- - 98
+  - The robot is in front of the cup and appears to be moving towards it from the
+    top left corner of the image. It is likely attempting to pick up or interact with
+    the cup.
+- - 99
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 100
+  - The robot is in front of the cup and appears to be attempting to interact with
+    it by pushing or pulling it.
+- - 101
+  - The robot is in front of the cup and appears to be interacting with it, possibly
+    by pushing or pulling it.
+- - 102
+  - The robot is in front of the cup, likely preparing to pick it up using its grippers.
+- - 103
+  - The robot is holding the cup with its gripper, which is positioned above the cup.
+- - 104
+  - The robot is holding the cup.
+- - 105
+  - The robot is in front of the cup, possibly preparing to use its gripper to pick
+    it up.
+- - 106
+  - The robot is in front of the cup, likely using its gripper to either pick it up
+    or place it down. It is positioned such that the gripper is directly above the
+    cup, indicating an action involving the cup.
+- - 107
+  - The robot is in front of the bottle, extending its arm towards it, likely attempting
+    to pick it up.
+- - 108
+  - The robot is in the process of picking up the cup using its gripper mechanism.
+    It is likely positioned in front of the cup, with the gripper extended towards
+    it, indicating an attempt to grasp or lift the cup.
+- - 109
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it, aiming to
+    lift it.
+- - 110
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to pick it up or interact with it.
+- - 111
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to pick it up or interact with it.
+- - 112
+  - The robot is holding the cup with its hand, positioned directly above it, indicating
+    an attempt to pick it up.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 114
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+pickup-cup-ep14:
+- - 40
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 41
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 42
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 43
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 44
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 45
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 46
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 47
+  - The robot is in front of the cup and is moving towards it, possibly preparing
+    to pick it up.
+- - 48
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 49
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 50
+  - The robot is in front of the cup and appears to be attempting to push or pull
+    it.
+- - 51
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 52
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up.
+- - 53
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 55
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 56
+  - The robot is above the cup, looking down at it, and appears to be preparing to
+    interact with it by either picking it up or moving it.
+- - 57
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by picking it up.
+- - 58
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to pick it up.
+- - 59
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 61
+  - The robot is in front of the cup and above the table.
+- - 62
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 63
+  - The robot is likely using its arm to push or lift the cup from the table.
+- - 64
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it.
+- - 65
+  - The robot is likely using "inFrontOf" or "above" to position itself near the cup,
+    possibly preparing to use "holding" to grasp it.
+- - 66
+  - The robot is in front of the cup, with its arm extended towards it, possibly attempting
+    to pick it up.
+- - 67
+  - The robot is in front of the cup, possibly preparing to pick it up or lift it.
+- - 68
+  - The robot is in front of the cup, possibly pushing or pulling it towards itself.
+- - 69
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to pick it up or interact with it.
+- - 70
+  - The robot is in front of the cup and is likely holding or attempting to hold the
+    cup with its hand.
+- - 71
+  - The robot is holding the cup with its gripper, which is positioned above the cup.
+- - 72
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+pickup-cup-ep2:
+- - 98
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 99
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup by picking it up or manipulating it.
+- - 100
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 101
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 102
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+- - 103
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+- - 104
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 105
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 106
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 107
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup.
+- - 108
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 109
+  - The robot is in front of the cup, and it is likely holding or attempting to hold
+    the cup.
+- - 110
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by picking it up or manipulating it.
+- - 111
+  - The robot is in front of the cup, above the table, and appears to be moving towards
+    the cup with its grippers or claws extended.
+- - 112
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 113
+  - The robot is in front of the cup and is likely attempting to pick it up by moving
+    its arm towards it.
+- - 114
+  - The robot is likely using "inFrontOf" or "nextTo" to position itself near the
+    cup, preparing to pick it up.
+- - 115
+  - The robot is holding the cup with its hand, extending its arm towards it from
+    above.
+- - 116
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 117
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by possibly grasping or lifting it.
+- - 118
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 119
+  - The robot is in front of the cup, possibly preparing to pick it up or has just
+    released it after interacting with it.
+- - 120
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 121
+  - The robot is in front of the cup, possibly preparing to pick it up or interact
+    with it.
+- - 122
+  - The robot is in front of the cup, possibly pushing or lifting it off the table.
+- - 123
+  - The robot is in front of the cup and appears to be holding it.
+- - 124
+  - The robot is in front of the cup, using its grippers to hold or attempt to pick
+    up the cup.
+- - 125
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by picking it up or manipulating it.
+- - 126
+  - The robot is in front of the cup and is likely holding or attempting to hold the
+    cup.
+- - 127
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 128
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 129
+  - The robot is in front of the cup, reaching towards it with its arm, possibly preparing
+    to pick it up.
+- - 130
+  - The robot is in front of the cup, extending its arm towards it, indicating an
+    interaction attempt involving the cup.
+- - 131
+  - The robot is in front of the cup, likely attempting to pick it up or interact
+    with it. It may be using its arm to reach for the cup, given its position relative
+    to the cup.
+- - 132
+  - The robot is in front of the cup and is moving its arm towards it, likely attempting
+    to pick it up.
+- - 133
+  - The robot is in front of the cup and is likely using its arm to reach for it.
+- - 134
+  - The robot is holding the cup with its hand, as indicated by the positioning of
+    its arm in front of the cup.
+- - 135
+  - The robot is in front of the cup and is likely using its gripper to hold or pick
+    up the cup.
+- - 136
+  - The robot is in front of the cup, likely using its gripper to hold or pick up
+    the cup.
+- - 137
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup.
+- - 138
+  - The robot is in front of the cup and is extending its arm towards it, likely preparing
+    to pick it up.
+- - 139
+  - The robot is in front of the cup and appears to be attempting to pick it up.
+- - 140
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup.
+- - 141
+  - The robot is in front of the cup, possibly pushing or pulling it towards itself.
+- - 142
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to pick it up by pushing or lifting it.
+- - 143
+  - The robot is holding the cup.
+- - 144
+  - The robot is holding the cup with its hand, preparing to lift it from the table.
+- - 145
+  - The robot is in front of the cup, likely using its grippers to grasp the cup from
+    below or from the side, preparing to lift it.
+- - 146
+  - The robot is in front of the cup, with its grippers extended towards it, suggesting
+    an attempt to pick it up.
+- - 147
+  - The robot is in front of the cup, possibly preparing to pick it up or interact
+    with it.
+- - 148
+  - The robot is likely using "holding" or "in front of" to position its hand near
+    the cup, preparing to pick it up.
+- - 149
+  - The robot is holding the cup.
+- - 150
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it.
+- - 151
+  - The robot is in front of the cup and appears to be preparing to hold or pick it
+    up.
+- - 152
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 153
+  - The robot is in front of the cup, possibly preparing to interact with it by picking
+    it up.
+- - 154
+  - The robot is in front of the cup, possibly preparing to interact with it by picking
+    it up.
+- - 155
+  - The robot is in front of the cup and is extending its arm towards it, likely preparing
+    to pick it up.
+- - 156
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to pick it up or interact with it.
+- - 157
+  - The robot is holding the cup with its hand, positioned to the right of the cup
+    and extending towards it.
+- - 158
+  - The robot is in front of the cup, with its arm extended towards it, indicating
+    it may be attempting to pick it up or interact with it.
+- - 159
+  - The robot is in front of the cup, and it appears to be moving towards it, possibly
+    using its grippers to attempt to pick up the cup.
+- - 160
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+pickup-cup-ep3:
+- - 37
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 38
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 39
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 40
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 41
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 42
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 43
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 44
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 45
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 46
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 47
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 48
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 49
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 50
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 51
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 52
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 53
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 55
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 56
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 58
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 61
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 62
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 63
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 64
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 65
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 66
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 67
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to grasp or interact with the cup.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 70
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or push the cup.
+- - 72
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 73
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 75
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to grasp or pick it up.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 77
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 78
+  - The robot is in front of the cup and appears to be attempting to push or pull
+    it.
+- - 79
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 80
+  - The robot is in front of the cup and appears to be holding it.
+- - 81
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup.
+- - 82
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 83
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 84
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 85
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 86
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 87
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it, indicating
+    an effort to lift it.
+- - 88
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 89
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 90
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 91
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with it by picking it up or manipulating it.
+- - 92
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 93
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 94
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 95
+  - The robot is in front of the cup and appears to be holding it.
+- - 96
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 97
+  - The robot is in front of the cup, extending its arm towards it, indicating an
+    intention to either pick up or interact with the cup.
+- - 98
+  - The robot is in front of the cup, with its arm extended towards it, suggesting
+    an attempt to interact with the cup, possibly by grasping it.
+- - 99
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 100
+  - The robot is holding the cup with its hand, as indicated by the positioning of
+    its arm and the proximity to the cup.
+- - 101
+  - The robot is in front of the cup and appears to be pushing or pulling it.
+- - 102
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 103
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 104
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 105
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up or interact with it.
+- - 106
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 107
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 108
+  - The robot is in front of the cup, moving towards it, possibly preparing to hold
+    or pick up the cup.
+- - 109
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 110
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 111
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 112
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to grasp or pick up the cup.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to grasp or pick up the cup.
+- - 114
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 115
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 116
+  - The robot is in front of the cup, looking at it from the side, and appears to
+    be positioned to the right of the cup. It seems to be preparing to interact with
+    the cup, possibly by picking it up or manipulating it.
+- - 117
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 118
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 119
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 120
+  - The robot is in front of the cup, and it appears to be moving towards the cup,
+    possibly attempting to pick it up by using its arm.
+- - 121
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 122
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 123
+  - The robot is in front of the cup and appears to be trying to interact with it,
+    possibly by grasping or manipulating it.
+- - 124
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+pickup-cup-ep4:
+- - 47
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 48
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 49
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 50
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 51
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 52
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 53
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 55
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 56
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with it.
+- - 58
+  - The robot is in front of the mug and appears to be moving towards it.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 61
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with it.
+- - 62
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 63
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 64
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 65
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with it.
+- - 66
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with it.
+- - 67
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with it.
+- - 68
+  - The robot is in front of the cup, looking at it from the side, and appears to
+    be preparing to interact with it.
+- - 69
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 70
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 71
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 72
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup.
+- - 73
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 74
+  - The robot is in front of the cup, possibly preparing to interact with it.
+- - 75
+  - The robot is in front of the cup, possibly using its grippers to attempt to hold
+    or pick up the cup.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 77
+  - The robot is in front of the cup, possibly preparing to pick it up or move towards
+    it.
+- - 78
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 79
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up or interact with it.
+- - 80
+  - The robot is in front of the cup, possibly preparing to pick it up.
+- - 81
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it.
+- - 82
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 83
+  - The robot is in front of the cup, looking down at it, and appears to be attempting
+    to grasp or interact with the cup by moving its arm towards it.
+- - 84
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 85
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 86
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 87
+  - The robot is in front of the cup and appears to be preparing to hold or pick it
+    up.
+- - 88
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 89
+  - The robot is in front of the cup and appears to be moving its arm towards it,
+    possibly to pick it up.
+- - 90
+  - The robot is in front of the cup, likely using its arm to grasp or lift the cup.
+- - 91
+  - The robot is in front of the cup, moving its arm towards it, likely preparing
+    to grasp or pick up the cup.
+- - 92
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 93
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 94
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to hold or pick up the cup.
+- - 95
+  - The robot is in front of the cup, possibly preparing to pick it up by using its
+    hand.
+- - 96
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 97
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 98
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 99
+  - The robot is holding the cup with its hand, positioned above it and extending
+    towards it.
+- - 100
+  - The robot is in front of the cup and appears to be attempting to pick it up.
+- - 101
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to hold or pick up the cup.
+- - 102
+  - The robot is in front of the cup, possibly preparing to pick it up.
+- - 103
+  - The robot is holding the cup with its hand, extending its arm towards it from
+    above.
+- - 104
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 105
+  - The robot is holding the cup with its hand, extending its arm towards it from
+    above.
+- - 106
+  - The robot is in front of the cup, possibly preparing to pick it up.
+- - 107
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup.
+- - 108
+  - The robot is in front of the cup, likely using its grippers to pick it up. It
+    is positioned such that it can reach the cup without obstruction.
+- - 109
+  - The robot is in front of the cup, extending its arm towards it, indicating an
+    intention to interact with the cup by picking it up or manipulating it.
+- - 110
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 111
+  - The robot is in front of the cup and appears to be holding it.
+- - 112
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    attempting to pick it up.
+- - 113
+  - The robot is in front of the cup and appears to be pushing or lifting it.
+- - 114
+  - The robot is holding the cup in its hand, with its arm extended towards the cup.
+    It is positioned on the right side of the cup, suggesting that it is in the process
+    of picking it up.
+pickup-cup-ep5:
+- - 70
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 72
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 73
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 75
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 77
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 78
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 79
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 80
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 81
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 82
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 83
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 84
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 85
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 86
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 87
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 88
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 89
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 90
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 91
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with it.
+- - 92
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 93
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 94
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 95
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 96
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up or interact with it.
+- - 97
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 98
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 99
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 100
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 101
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 102
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 103
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 104
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 105
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or manipulate it.
+- - 106
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 107
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 108
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 109
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 110
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 111
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 112
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 114
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 115
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 116
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 117
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 118
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 119
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 120
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely that the robot is either going
+    to pick up the cup or is in the process of picking it up.
+- - 121
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 122
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 123
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely attempting to pick up the
+    cup.
+- - 124
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 125
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 126
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 127
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 128
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely attempting to pick up the
+    cup.
+- - 129
+  - The robot is pushing the cup with its arm.
+- - 130
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 131
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+- - 132
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely attempting to pick up the
+    cup.
+- - 133
+  - The robot is pushing the cup towards itself.
+- - 134
+  - The robot is in front of the cup, with its arm extended towards it, likely preparing
+    to pick it up.
+- - 135
+  - The robot is holding the cup with its hand, as indicated by the positioning of
+    its arm and the proximity to the cup.
+- - 136
+  - The robot is in front of the cup and appears to be pushing or pulling it.
+- - 137
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 138
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 139
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 140
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 141
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up or interact with it.
+- - 142
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 143
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 144
+  - The robot is in front of the cup, moving towards it, and appears to be preparing
+    to hold or pick up the cup.
+- - 145
+  - The robot is in front of the cup, facing it, and appears to be moving towards
+    it, possibly preparing to pick it up.
+- - 146
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 147
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 148
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 149
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or manipulate it.
+- - 150
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 151
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 152
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely attempting to pick up the
+    cup using its arm.
+- - 153
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 154
+  - The robot is in front of the cup, and it is likely using its grippers to hold
+    the cup.
+- - 155
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 156
+  - The robot is in front of the cup, and it is likely holding or attempting to hold
+    the cup.
+- - 157
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 158
+  - The robot is in front of the cup, and it appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 159
+  - The robot is in front of the cup, and it appears to be holding or attempting to
+    hold the cup with its hand.
+- - 160
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up.
+- - 161
+  - The robot is in front of the cup and appears to be preparing to interact with
+    it, possibly to pick it up or move it.
+- - 162
+  - The robot is in front of the cup and appears to be positioned to the right of
+    it, suggesting it is preparing to interact with the cup, possibly to pick it up
+    or manipulate it.
+pickup-cup-ep6:
+- - 49
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 50
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 51
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 52
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup by picking it up or manipulating it.
+- - 53
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 55
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 56
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 58
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 61
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 62
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 63
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 64
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 65
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 66
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 67
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 70
+  - The robot is in front of the cup, moving its arm towards it, possibly attempting
+    to grasp or pick up the cup.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 72
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 73
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 75
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 76
+  - The robot is in front of the cup and appears to be attempting to push or pull
+    it.
+- - 77
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 78
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick it up.
+- - 79
+  - The robot is in front of the cup, positioned above it, and seems to be preparing
+    to interact with it by possibly lifting or picking it up.
+- - 80
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 81
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 82
+  - The robot is in front of the cup, looking down at it, and its arm is extended
+    towards the cup, indicating it is preparing to interact with it.
+- - 83
+  - The robot is in front of the cup, looking down at it, and its arm is extended
+    towards the cup, indicating it is preparing to interact with it by picking up
+    the cup.
+- - 84
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 85
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 86
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 87
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 88
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 89
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 90
+  - The robot is in front of the cup, possibly preparing to pick it up.
+- - 91
+  - The robot is holding the cup with its hand, positioned above it and extending
+    towards it.
+- - 92
+  - The robot is in front of the cup and is moving towards it from the top left corner
+    of the image. It is likely attempting to pick up the cup by placing itself in
+    a position where it can reach the cup easily.
+- - 93
+  - The robot is in front of the cup, above the counter, and appears to be reaching
+    towards the cup with its grippers or claws.
+- - 94
+  - The robot is in front of the cup, and it appears to be moving its arm towards
+    the cup, possibly preparing to pick it up.
+- - 95
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by possibly grasping or lifting it.
+- - 96
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by possibly grasping or lifting it.
+- - 97
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 98
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by possibly grasping or lifting it.
+- - 99
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 100
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 101
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by possibly grasping or lifting it.
+- - 102
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 103
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to pick it up.
+- - 104
+  - The robot is in front of the cup and is extending its arm towards it, likely preparing
+    to hold or pick up the cup.
+- - 105
+  - The robot is in front of the cup and is likely attempting to pick it up by reaching
+    out with its arm.
+- - 106
+  - The robot is in front of the cup and is likely holding or attempting to hold the
+    cup.
+- - 107
+  - The robot is in front of the cup, possibly preparing to pick it up using its grippers
+    or another mechanism designed for picking objects.
+- - 108
+  - The robot is in front of the cup, possibly preparing to pick it up.
+- - 109
+  - The robot is in front of the cup, possibly preparing to pick it up or having just
+    released it.
+- - 110
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 111
+  - The robot is in front of the cup and appears to be attempting to hold or pick
+    it up.
+- - 112
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 113
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up.
+- - 114
+  - The robot is holding the cup with its hand, positioned above it.
+- - 115
+  - The robot is in front of the cup, possibly preparing to hold or pick it up.
+- - 116
+  - The robot is in front of the cup and is likely using its arm to push or grab the
+    cup from the counter.
+- - 117
+  - The robot is in front of the cup, above the table, and appears to be holding or
+    approaching the cup with its grippers.
+- - 118
+  - The robot is in front of the cup, using its grippers to attempt to pick it up.
+- - 119
+  - The robot is in front of the cup, possibly preparing to pick it up or manipulate
+    it.
+- - 120
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+- - 121
+  - The robot is holding the cup with its arm extended towards it.
+- - 122
+  - The robot is holding the cup with its arm extended towards it.
+- - 123
+  - The robot is in front of the cup, with its arm extended towards it, indicating
+    it is likely preparing to pick up or interact with the cup.
+- - 124
+  - The robot is in front of the cup, pushing it off the counter.
+pickup-cup-ep7:
+- - 82
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 83
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 84
+  - The robot is in front of the cup and is moving towards it, possibly intending
+    to pick it up.
+- - 85
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 86
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 87
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 88
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 89
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 90
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 91
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 92
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 93
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 94
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 95
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 96
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 97
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 98
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 99
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 100
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 101
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 102
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 103
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 104
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 105
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 106
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 107
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 108
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 109
+  - The robot is in front of the cup and appears to be interacting with it by pushing
+    or pulling it.
+- - 110
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 111
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 112
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up or interact with it.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 114
+  - The robot is likely using "inFrontOf" or "below" to position itself near the cup,
+    possibly preparing to use "holding" to grasp it.
+- - 115
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 116
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 117
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 118
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 119
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it.
+- - 120
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 121
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 122
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 123
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 124
+  - The robot is in front of the cup, possibly pushing or pulling it towards itself.
+- - 125
+  - The robot is in front of the cup, likely attempting to pick it up or has just
+    released it.
+- - 126
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it.
+- - 127
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it.
+- - 128
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it, aiming to
+    lift it.
+- - 129
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 130
+  - The robot is in front of the cup, likely using its gripper to either pick it up
+    or place it down.
+- - 131
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it, aiming to
+    lift it.
+- - 132
+  - The robot is pulling the cup with its arm.
+- - 133
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it, aiming to
+    lift it.
+- - 134
+  - The robot is in front of the cup, possibly using its grippers to attempt to pick
+    it up. It may be trying to grasp the cup from the side or beneath it.
+- - 135
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 136
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with or pick up the cup.
+- - 137
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 138
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 139
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup.
+- - 140
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 141
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 142
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 143
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup by picking it up or manipulating it.
+- - 144
+  - The robot is pushing the cup with its arm.
+- - 145
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by grasping or lifting it.
+- - 146
+  - The robot is in front of the cup and appears to be holding it.
+- - 147
+  - The robot is holding the cup in its gripper, preparing to lift it from the table.
+- - 148
+  - The robot is in front of the cup and appears to be holding it.
+- - 149
+  - The robot is in front of the cup and appears to be holding it.
+- - 150
+  - The robot is in front of the cup, extending its arm towards it, indicating an
+    intention to interact with the cup by picking it up or manipulating it.
+- - 151
+  - The robot is holding the cup with its gripper.
+- - 152
+  - The robot is holding the cup with its gripper.
+- - 153
+  - The robot is holding the cup with its hand, positioned to the right of the cup
+    and extending towards it.
+- - 154
+  - The robot is in front of the cup and appears to be using its grippers to interact
+    with it, possibly attempting to pick it up or move it.
+- - 155
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or push it aside.
+- - 156
+  - The robot is in front of the cup, looking at it from its side, and appears to
+    be positioned to interact with it, possibly preparing to pick it up or manipulate
+    it.
+- - 157
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 158
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 159
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 160
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 161
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 162
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 163
+  - The robot is in front of the cup, moving towards it from the right side of the
+    table. It is likely using its arm to reach for the cup, possibly preparing to
+    pick it up.
+- - 164
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 165
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 166
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 167
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup.
+- - 168
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 169
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 170
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 171
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to pick it up or push it aside.
+- - 172
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or having just released it.
+- - 173
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 174
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to grasp or pick up the cup.
+- - 175
+  - The robot is in front of the cup, and it appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 176
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    attempting to pick it up.
+- - 177
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 178
+  - The robot is in front of the cup, pushing it towards itself.
+- - 179
+  - The robot is in the process of picking up the cup using its gripper mechanism.
+    It is positioned close to the cup, indicating an attempt to grasp or lift it.
+- - 180
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to grasp or interact with it.
+- - 181
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+pickup-cup-ep8:
+- - 31
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 32
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 33
+  - The robot is in front of the cup and appears to be reaching towards it, likely
+    attempting to pick it up or interact with it.
+- - 34
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 35
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 36
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 37
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 38
+  - The robot is in front of the cup, likely preparing to pick it up by reaching out
+    with its arm or gripper mechanism.
+- - 39
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 40
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 41
+  - The robot is in front of the cup, possibly pushing or pulling it towards itself.
+- - 42
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 43
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 44
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 45
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 46
+  - The robot is in front of the cup, possibly preparing to pick it up by using its
+    grippers or another mechanism.
+- - 47
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 48
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 49
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 50
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 51
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 52
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 53
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 55
+  - The robot is in front of the cup, moving its arm towards it, possibly preparing
+    to push or pull it into its grasp.
+- - 56
+  - The robot is in front of the cup, possibly pushing or pulling it towards itself.
+- - 57
+  - The robot is likely trying to use its sensors or vision to determine the position
+    of the cup relative to itself. It may be attempting to move closer to the cup
+    by using "inFrontOf" or "below" relations.
+- - 58
+  - The robot is likely considering its position relative to the cup, possibly preparing
+    to move towards it or interact with it.
+- - 59
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 61
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 62
+  - The robot is in front of the cup, possibly pushing or pulling it towards itself.
+- - 63
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 64
+  - The robot is in front of the cup and appears to be looking at it, possibly preparing
+    to interact with it.
+- - 65
+  - The robot is in front of the cup, possibly pushing or pulling it towards itself.
+- - 66
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 67
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 70
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it in some way.
+- - 72
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 73
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 75
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 77
+  - The robot is in front of the cup, likely preparing to interact with it, possibly
+    to pick it up or manipulate it.
+- - 78
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 79
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 80
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 81
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 82
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 83
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 84
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 85
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 86
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or manipulate it.
+- - 87
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 88
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 89
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 90
+  - The robot is in front of the cup, extending its arm towards it, indicating an
+    attempt to interact with or move the cup.
+- - 91
+  - The robot is in front of the cup, moving towards it, and appears to be using its
+    grippers to attempt to pick up the cup.
+- - 92
+  - The robot is in front of the cup, extending its arm towards it, suggesting it
+    is preparing to pick up or interact with the cup.
+- - 93
+  - The robot is in front of the cup, extending its arm towards it, suggesting it
+    is preparing to pick up or interact with the cup.
+- - 94
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 95
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 96
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 97
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 98
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 99
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 100
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 101
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or pick up the cup.
+- - 102
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup by picking it up or manipulating it.
+- - 103
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 104
+  - The robot is in front of the cup, extending its arm towards it, suggesting it
+    is preparing to pick up or interact with the cup.
+- - 105
+  - The robot is in front of the cup and appears to be moving towards it, indicating
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 106
+  - The robot is in front of the cup and appears to be pushing or lifting it.
+- - 107
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 108
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up or push it aside.
+- - 109
+  - The robot is in front of the cup, extending its arm towards it, suggesting an
+    intention to interact with the cup by grasping or lifting it.
+- - 110
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 111
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 112
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup. It is likely preparing to either pick up
+    or manipulate the cup.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, likely attempting
+    to pick it up.
+- - 114
+  - The robot is in front of the cup, looking at it, and appears to be preparing to
+    interact with it by picking it up.
+- - 115
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 116
+  - The robot is in front of the cup, and it appears to be holding or attempting to
+    hold the cup.
+- - 117
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to pick it up.
+- - 118
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    attempting to grasp or pick up the cup.
+- - 119
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+pickup-cup-ep9:
+- - 43
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 44
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 45
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 46
+  - The robot is in front of the cup, moving towards it, possibly using its sensors
+    to locate the cup for picking up.
+- - 47
+  - The robot is in front of the cup, moving towards it, possibly preparing to pick
+    it up.
+- - 48
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 49
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 50
+  - The robot is in front of the cup, moving towards it.
+- - 51
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick it up.
+- - 52
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick up the cup.
+- - 53
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 54
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or pick it up.
+- - 55
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 56
+  - The robot is in front of the cup and appears to be attempting to hold or grasp
+    it.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 58
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to pick it up or interact with it.
+- - 59
+  - The robot is in front of the cup, looking down at it, suggesting it is preparing
+    to interact with the cup.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 61
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 62
+  - The robot is in front of the cup, above it, and appears to be attempting to hold
+    or grasp the cup.
+- - 63
+  - The robot is in front of the cup, possibly using its grippers to hold or manipulate
+    the cup.
+- - 64
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by possibly grasping or lifting it.
+- - 65
+  - The robot is in front of the cup, looking at it from its left side.
+- - 66
+  - The robot is in front of the cup and appears to be attempting to grasp or pick
+    it up.
+- - 67
+  - The robot is in front of the cup, extending its arm towards it, likely attempting
+    to hold or pick up the cup.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, likely attempting
+    to grasp or pick up the cup.
+- - 69
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to pick it up.
+- - 70
+  - The robot is above the cup, possibly preparing to pick it up.
+- - 71
+  - The robot is in front of the cup, looking down at it, and appears to be preparing
+    to interact with it by possibly grasping or lifting it.
+- - 72
+  - The robot is holding the cup in front of it.
+- - 73
+  - The robot is in front of the cup, moving towards it with its arm extended, likely
+    preparing to hold or pick up the cup.
+- - 74
+  - The robot is in front of the cup, looking down at it, and appears to be attempting
+    to grasp or interact with the cup by moving its arm towards it.
+- - 75
+  - The robot is in front of the cup, looking down at it.
+- - 76
+  - The robot is in front of the cup, possibly pushing or lifting it.
+- - 77
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to pick it up.
+- - 78
+  - The robot is in front of the cup, extending its arm towards it, suggesting it
+    is preparing to interact with the cup.
+- - 79
+  - The robot is holding the cup with its hand, as indicated by the positioning of
+    its arm in front of the cup.
+- - 80
+  - The robot is above the cup, looking down at it, likely preparing to interact with
+    it by picking it up or moving it.
+- - 81
+  - The robot is in front of the cup, and it appears to be holding the cup in its
+    hand, preparing to lift it.
+- - 82
+  - The robot is holding the cup with its grippers.
+- - 83
+  - The robot is in front of the cup, possibly preparing to pick it up using its grippers.
+- - 84
+  - The robot is in front of the cup and appears to be holding it.
+- - 85
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    preparing to pick it up.
+- - 86
+  - The robot is holding the cup with its hand, positioned to the left of the cup
+    and extending its arm towards it.
+- - 87
+  - The robot is holding the cup with its hand, as indicated by the positioning of
+    its arm and the proximity to the cup.
+- - 88
+  - The robot is in front of the cup, with its arm extended towards it, likely preparing
+    to pick it up.

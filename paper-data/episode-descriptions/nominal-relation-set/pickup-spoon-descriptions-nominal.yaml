@@ -1,0 +1,1571 @@
+pickup-spoon-ep0:
+- - 0
+  - The robot is in front of the spoon, preparing to pick it up.
+- - 1
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    or pick it up.
+- - 2
+  - The robot is in front of the mug and is moving its arm towards it, likely attempting
+    to grasp the spoon inside.
+- - 3
+  - The robot is in front of the spoon, moving towards it to pick it up.
+- - 4
+  - The robot is in front of the spoon, moving towards it, possibly to pick it up.
+- - 5
+  - The robot is in front of the spoon and is extending its arm towards it, likely
+    intending to pick it up.
+- - 6
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 7
+  - The robot is in front of the mug and is moving its arm towards it, likely attempting
+    to grasp the spoon inside the mug.
+- - 8
+  - The robot is in front of the mug and appears to be moving towards it, likely preparing
+    to interact with it or the spoon.
+- - 9
+  - The robot is in front of the mug and appears to be moving towards it, likely intending
+    to interact with the spoon inside the mug.
+- - 10
+  - The robot is in front of the mug and appears to be moving towards it, likely intending
+    to pick up the spoon from the mug.
+- - 11
+  - The robot is in front of the mug and appears to be reaching towards it, possibly
+    intending to grasp the spoon inside the mug.
+- - 12
+  - The robot is holding the spoon with its hand, positioned to the right of the spoon
+    on the table.
+- - 13
+  - The robot is in front of the spoon and is moving towards it.
+- - 14
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 15
+  - The robot is in front of the spoon, reaching down towards it, likely attempting
+    to grasp or pick it up.
+- - 16
+  - The robot is in front of the cup and appears to be holding or reaching towards
+    it, likely attempting to pick up the spoon.
+- - 17
+  - The robot is in front of the spoon, and it is likely holding or attempting to
+    grasp the spoon with its gripper.
+- - 18
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 19
+  - The robot is in front of the spoon, reaching towards it with its hand, possibly
+    preparing to pick it up.
+- - 20
+  - The robot is in front of the spoon, possibly preparing to pick it up by holding
+    it with its grippers.
+- - 21
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 22
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with the cup by picking it up or manipulating it.
+- - 23
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 24
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to grasp the spoon inside the cup.
+- - 25
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick up the spoon.
+- - 26
+  - The robot is in front of the cup and is moving towards the spoon, likely intending
+    to grasp it.
+- - 27
+  - The robot is in front of the mug and appears to be moving towards it, possibly
+    intending to interact with the spoon inside the mug.
+- - 28
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its grippers to prepare for picking up the spoon.
+- - 29
+  - The robot is in front of the cup and appears to be reaching towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 30
+  - The robot is in front of the spoon, moving towards it from the right side of the
+    table.
+- - 31
+  - The robot is in front of the mug and appears to be reaching towards it, suggesting
+    an intention to interact with the mug, potentially to pick up the spoon inside.
+- - 32
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 33
+  - The robot is in front of the spoon.
+pickup-spoon-ep1:
+- - 31
+  - The robot is in front of the cup and is extending its arm towards the spoon, likely
+    attempting to pick it up.
+- - 32
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with the contents of the cup.
+- - 33
+  - The robot is in front of the spoon and is moving towards it.
+- - 34
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 35
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 36
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, likely to pick up the spoon inside.
+- - 37
+  - The robot is in front of the mug and appears to be moving towards it, possibly
+    intending to pick up the spoon from inside the mug.
+- - 38
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    possibly intending to pick it up.
+- - 39
+  - The robot is in front of the spoon and is moving towards it.
+- - 40
+  - The robot is in front of the spoon, preparing to pick it up.
+- - 41
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick it up.
+- - 42
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    attempting to grasp it.
+- - 43
+  - The robot is in front of the spoon.
+- - 44
+  - The robot is in front of the spoon and appears to be moving towards it.
+- - 45
+  - The robot is in front of the mug and is likely moving towards it, possibly to
+    interact with the spoon inside the mug.
+- - 46
+  - The robot is in front of the spoon and appears to be moving towards it.
+- - 47
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    to grasp or pick it up.
+- - 48
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 49
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 50
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 51
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 52
+  - The robot is in front of the spoon, preparing to interact with it.
+- - 53
+  - The robot is moving towards the spoon, which is located on the counter.
+- - 54
+  - The robot is in front of the spoon, likely preparing to interact with it by picking
+    it up.
+- - 55
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick it up.
+- - 56
+  - The robot is in front of the spoon, likely preparing to interact with it by picking
+    it up.
+- - 57
+  - The robot is in front of the spoon and below the mug, suggesting it is moving
+    towards the spoon to pick it up.
+- - 58
+  - The robot is in front of the spoon.
+- - 59
+  - The robot is in front of the spoon, reaching down towards it, likely preparing
+    to pick it up.
+- - 60
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up using its grippers or another mechanism.
+- - 61
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 62
+  - The robot is in front of the spoon, reaching towards it with its grippers, likely
+    attempting to grasp or manipulate the spoon.
+- - 63
+  - The robot is in front of the spoon, reaching down towards it on the table.
+- - 64
+  - The robot is in front of the spoon, likely preparing to interact with it by picking
+    it up.
+- - 65
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 66
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 67
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 68
+  - The robot is in front of the spoon and is likely using its grippers to pick it
+    up.
+- - 69
+  - The robot is in front of the spoon and is moving towards it.
+- - 70
+  - The robot is in front of the spoon, reaching down towards it, likely attempting
+    to grasp or pick it up.
+- - 71
+  - The robot is in front of the spoon, moving towards it, possibly to grasp or pick
+    it up.
+- - 72
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    or pick it up.
+- - 73
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up by using its grippers or another mechanism.
+- - 74
+  - The robot is in front of the spoon, possibly preparing to pick it up by holding
+    it with its grippers.
+- - 75
+  - The robot is in front of the spoon, possibly preparing to pick it up by holding
+    it with its grippers.
+- - 76
+  - The robot is in front of the spoon, reaching down towards it, likely attempting
+    to pick it up.
+- - 77
+  - The robot is in front of the spoon, reaching down towards it, likely attempting
+    to grasp or pick it up.
+- - 78
+  - The robot is in front of the spoon, reaching down towards it, likely attempting
+    to grasp or pick it up.
+- - 79
+  - The robot is in front of the spoon, reaching down towards it, likely attempting
+    to grasp or pick it up.
+- - 80
+  - The robot is in front of the spoon, reaching towards it with its grippers, likely
+    attempting to grasp or manipulate the spoon.
+- - 81
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick up the spoon.
+- - 82
+  - The robot is in front of the spoon, moving towards it, and is likely using its
+    gripper to hold or pick up the spoon.
+- - 83
+  - The robot is in front of the spoon, moving towards it, possibly to grasp or pick
+    it up.
+- - 84
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 85
+  - The robot is in front of the spoon, reaching down towards it, likely attempting
+    to grasp or pick it up.
+- - 86
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 87
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to grasp or pick up the spoon.
+- - 88
+  - The robot is in front of the cup and is moving towards the spoon, likely intending
+    to pick it up.
+- - 89
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    or pick it up.
+- - 90
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to grasp the spoon inside the cup.
+- - 91
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 92
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 93
+  - The robot is in front of the spoon and is likely reaching out to grab it.
+- - 94
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 95
+  - The robot is in front of the spoon, moving towards it, possibly to pick it up.
+- - 96
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 97
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 98
+  - The robot is in front of the spoon, likely preparing to interact with it by picking
+    it up.
+pickup-spoon-ep2:
+- - 74
+  - The robot is in front of the spoon, preparing to pick it up.
+- - 75
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 76
+  - The robot is in front of the cup and is moving its arm towards it, likely attempting
+    to grasp the spoon inside.
+- - 77
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    likely intending to pick it up.
+- - 78
+  - The robot is in front of the cup, moving towards it, and appears to be preparing
+    to interact with the spoon inside the cup.
+- - 79
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the spoon inside the cup.
+- - 80
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 81
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    to interact with the spoon inside the cup.
+- - 82
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    to interact with the spoon inside the cup.
+- - 83
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with it by picking up the spoon.
+- - 84
+  - The robot is in front of the spoon, moving towards it with its grippers ready
+    to pick it up.
+- - 85
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 86
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 87
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up.
+- - 88
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up using its grippers or another mechanism.
+- - 89
+  - The robot is in front of the spoon and is moving towards it.
+- - 90
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 91
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 92
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 93
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 94
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    it.
+- - 95
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 96
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    attempting to grasp it.
+- - 97
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick it up.
+- - 98
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 99
+  - The robot is in front of the spoon and appears to be moving towards it.
+- - 100
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 101
+  - The robot is in front of the mug and is moving its arm towards it, likely attempting
+    to grasp the spoon inside the mug.
+- - 102
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 103
+  - The robot is in front of the spoon, preparing to interact with it by picking it
+    up.
+- - 104
+  - The robot is in front of the spoon and is moving towards it.
+- - 105
+  - The robot is in front of the spoon and is moving towards it.
+- - 106
+  - The robot is in front of the spoon and is moving towards it.
+- - 107
+  - The robot is in front of the spoon, moving towards it with its arm extended, likely
+    attempting to grasp or pick up the spoon.
+- - 108
+  - The robot is in front of the spoon, reaching towards it with its hand, possibly
+    preparing to pick it up.
+- - 109
+  - The robot is holding the spoon with its hand, positioned to the right of the spoon
+    on the table.
+- - 110
+  - The robot is in front of the spoon, moving towards it from the right side of the
+    counter.
+- - 111
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 112
+  - The robot is in front of the spoon, moving towards it, possibly to grasp or pick
+    it up.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 114
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 115
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 116
+  - The robot is in front of the spoon and is moving towards the cup, likely intending
+    to pick up the spoon from the counter.
+- - 117
+  - The robot is in front of the cup and is moving towards the spoon, preparing to
+    pick it up.
+- - 118
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 119
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with the spoon inside the cup.
+- - 120
+  - The robot is in front of the cup and is extending its arm towards the spoon, likely
+    preparing to pick it up.
+- - 121
+  - The robot is in front of the cup, extending its arm towards it, likely preparing
+    to interact with the spoon inside the cup.
+- - 122
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 123
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the spoon inside the cup.
+- - 124
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 125
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 126
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the spoon inside the cup.
+- - 127
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 128
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 129
+  - The robot is in front of the cup and is moving its arm towards it, likely attempting
+    to grasp the spoon inside the cup.
+- - 130
+  - The robot is in front of the spoon and is moving towards it.
+pickup-spoon-ep3:
+- - 67
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 68
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up.
+- - 69
+  - The robot is in front of the spoon and is moving towards it, likely preparing
+    to pick it up using its gripper mechanism.
+- - 70
+  - The robot is in front of the cup and is moving towards it, likely attempting to
+    grasp or interact with the spoon.
+- - 71
+  - The robot is in front of the spoon and is moving towards it.
+- - 72
+  - The robot is in front of the spoon and is moving towards it.
+- - 73
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its grippers to grasp the spoon.
+- - 74
+  - The robot is in front of the spoon and is moving towards it, likely intending
+    to pick it up.
+- - 75
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon from below the cup.
+- - 76
+  - The robot is in front of the spoon and is likely using its grippers to pick it
+    up.
+- - 77
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    or pick it up.
+- - 78
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up using its gripper mechanism.
+- - 79
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to grasp or pick up the spoon.
+- - 80
+  - The robot is in front of the spoon and is moving towards it, likely intending
+    to pick it up.
+- - 81
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 82
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick up the spoon.
+- - 83
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 84
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to grasp or manipulate the spoon.
+- - 85
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 86
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick it up.
+- - 87
+  - The robot is in front of the spoon, and it appears to be attempting to hold or
+    pick up the spoon.
+- - 88
+  - The robot is moving in front of the spoon to pick it up.
+- - 89
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp it.
+- - 90
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 91
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 92
+  - The robot is in front of the spoon.
+- - 93
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 94
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 95
+  - The robot is in front of the spoon and appears to be moving towards it.
+- - 96
+  - The robot is in front of the mug and is moving towards it, likely intending to
+    reach for the spoon inside.
+- - 97
+  - The robot is in front of the spoon, preparing to pick it up.
+- - 98
+  - The robot is in front of the spoon.
+- - 99
+  - The robot is in front of the spoon.
+- - 100
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 101
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 102
+  - The robot is in front of the spoon, which is directly in front of it. It appears
+    to be moving towards the spoon, possibly to pick it up.
+- - 103
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 104
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 105
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 106
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 107
+  - The robot is in front of the spoon, preparing to pick it up.
+- - 108
+  - The robot is in front of the spoon, and it is moving towards the spoon from its
+    current position.
+- - 109
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 110
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    or pick it up.
+- - 111
+  - The robot is in front of the spoon, moving towards it with its arm extended, likely
+    attempting to grasp or pick up the spoon.
+- - 112
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick up the spoon from within the cup.
+- - 113
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up using its gripper mechanism.
+- - 114
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 115
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick up the spoon from inside the cup.
+- - 116
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the spoon inside the cup.
+- - 117
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to grasp or pick up the spoon.
+- - 118
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 119
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the spoon or the cup itself.
+- - 120
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 121
+  - The robot is in front of the cup and is extending its arm towards the spoon, which
+    is directly above the cup.
+- - 122
+  - The robot is in front of the cup and is extending its arm towards the spoon, likely
+    attempting to pick it up.
+- - 123
+  - The robot is in front of the cup and is extending its arm towards the spoon, likely
+    preparing to pick it up.
+- - 124
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick up the spoon from inside the cup.
+- - 125
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to grasp the spoon inside the cup.
+- - 126
+  - The robot is in front of the spoon and is moving towards it, likely preparing
+    to pick it up.
+- - 127
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 128
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 129
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 130
+  - The robot is in front of the cup and appears to be moving towards it to pick up
+    the spoon.
+- - 131
+  - The robot is in front of the spoon and is moving towards it, likely intending
+    to pick it up.
+pickup-spoon-ep4:
+- - 61
+  - The robot is in front of the spoon, and it is moving towards it, likely attempting
+    to grasp or pick up the spoon using its grippers.
+- - 62
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 63
+  - The robot is in front of the spoon, moving towards it, possibly to pick it up.
+- - 64
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick up the spoon using its grippers.
+- - 65
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 66
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 67
+  - The robot is in front of the spoon and is likely using its grippers to pick it
+    up.
+- - 68
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick up the spoon.
+- - 69
+  - The robot is in front of the spoon and appears to be reaching out to grasp it.
+- - 70
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick it up.
+- - 71
+  - The robot is in front of the spoon, reaching down towards it, likely preparing
+    to pick it up.
+- - 72
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick it up.
+- - 73
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to grasp or pick up the spoon.
+- - 74
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick it up.
+- - 75
+  - The robot is in front of the spoon and is moving towards it.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the cup by picking up the spoon.
+- - 77
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the spoon inside the cup.
+- - 78
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to grasp or pick up the spoon.
+- - 79
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 80
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick it up.
+- - 81
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to grasp or pick up the spoon.
+- - 82
+  - The robot is in front of the spoon, and it is moving towards the spoon from an
+    elevated position.
+- - 83
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 84
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick it up.
+- - 85
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 86
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 87
+  - The robot is in front of the spoon, using its gripper to attempt to pick it up
+    from the left side.
+- - 88
+  - The robot is in front of the spoon, reaching down towards it with its gripper
+    mechanism, likely attempting to grasp or manipulate the spoon.
+- - 89
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 90
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 91
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 92
+  - The robot is in front of the spoon, and it is moving towards the spoon from an
+    unspecified direction.
+- - 93
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 94
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick it up.
+- - 95
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 96
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 97
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 98
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 99
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to prepare for picking up the spoon.
+- - 100
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by picking up the spoon.
+- - 101
+  - The robot is in front of the cup and is extending its arm towards the spoon, which
+    is above the cup.
+- - 102
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick up the spoon from inside the cup.
+- - 103
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 104
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    preparing to pick it up using its gripper mechanism.
+- - 105
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 106
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick up the spoon from within the cup.
+- - 107
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to pick up the spoon from inside the cup.
+- - 108
+  - The robot is in front of the spoon, moving towards it, possibly to pick it up.
+- - 109
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick it up.
+- - 110
+  - The robot is in front of the spoon and is moving towards it, likely intending
+    to pick it up.
+- - 111
+  - The robot is in front of the spoon, moving towards it from the right side of the
+    counter.
+pickup-spoon-ep5:
+- - 69
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up.
+- - 70
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    attempting to grasp or pick up the spoon using its grippers.
+- - 71
+  - The robot is in front of the spoon and is moving towards it.
+- - 72
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 73
+  - The robot is in front of the spoon and is moving towards it.
+- - 74
+  - The robot is in front of the spoon, positioned to the right of it, and appears
+    to be moving towards the spoon, likely preparing to pick it up.
+- - 75
+  - The robot is in front of the spoon, moving towards it from the right side, likely
+    preparing to grasp or lift it.
+- - 76
+  - The robot is in front of the spoon and is moving towards it to pick it up.
+- - 77
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    or pick it up.
+- - 78
+  - The robot is in front of the spoon, moving towards it, likely using its grippers
+    to pick it up.
+- - 79
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 80
+  - The robot is in front of the spoon and is extending its arm towards it, likely
+    preparing to pick it up.
+- - 81
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 82
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to grasp or pick it up.
+- - 83
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 84
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 85
+  - The robot is in front of the spoon and is moving towards it.
+- - 86
+  - The robot is in front of the spoon and is moving towards it.
+- - 87
+  - The robot is in front of the spoon and is moving towards it.
+- - 88
+  - The robot is in front of the spoon and is moving towards it.
+- - 89
+  - The robot is in front of the spoon and is moving towards it.
+- - 90
+  - The robot is in front of the spoon and is moving towards it.
+- - 91
+  - The robot is extending its arm towards the spoon, positioned to the right of it,
+    likely preparing to grasp or pick it up.
+- - 92
+  - The robot is in front of the spoon, reaching down towards it, likely preparing
+    to pick it up.
+- - 93
+  - The robot is in front of the spoon, moving towards it with its arm extended, likely
+    preparing to grasp or pick up the spoon.
+- - 94
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 95
+  - The robot is in front of the spoon, moving towards it with its gripper ready to
+    pick it up.
+- - 96
+  - The robot is in front of the spoon, reaching towards it with its arm extended,
+    likely preparing to pick it up.
+- - 97
+  - The robot is in front of the spoon, moving towards it with the intention of picking
+    it up.
+- - 98
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 99
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 100
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 101
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up.
+- - 102
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 103
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 104
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 105
+  - The robot is in front of the spoon and is likely extending its arm to grasp it.
+- - 106
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    preparing to grasp or pick up the spoon.
+- - 107
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 108
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 109
+  - The robot is in front of the spoon, moving towards it with its gripper ready to
+    pick it up.
+- - 110
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick up the spoon from the cup.
+- - 111
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 112
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 113
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the spoon inside the cup.
+- - 114
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with the contents of the cup.
+- - 115
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    or pick it up.
+- - 116
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from within the cup.
+- - 117
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up.
+- - 118
+  - The robot is in front of the spoon, moving towards it from the right side of the
+    image.
+- - 119
+  - The robot is in front of the spoon, likely moving towards it to pick it up. It
+    is positioned to the right of the spoon, indicating it is using its arm to reach
+    for it.
+- - 120
+  - The robot is in front of the spoon, moving its arm towards it as if preparing
+    to pick it up.
+pickup-spoon-ep6:
+- - 42
+  - The robot is in front of the cup and appears to be holding the spoon in its hand.
+- - 43
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to pick up the spoon from inside the cup.
+- - 44
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 45
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to grasp or interact with the spoon inside the cup.
+- - 46
+  - The robot is in front of the cup and is looking at the spoon, which is directly
+    in front of it. It is likely preparing to pick up the spoon.
+- - 47
+  - The robot is in front of the cup and is moving its arm towards it, likely attempting
+    to grasp the spoon inside the cup.
+- - 48
+  - The robot is in front of the cup, extending its arm towards it, likely intending
+    to pick up the spoon from the cup.
+- - 49
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    pick up the spoon from the cup.
+- - 50
+  - The robot is in front of the spoon and is moving towards it.
+- - 51
+  - The robot is in front of the spoon, and it is moving towards the spoon.
+- - 52
+  - The robot is in front of the spoon and is moving towards it.
+- - 53
+  - The robot is in front of the spoon holder and is moving towards it, likely attempting
+    to grasp or lift the spoon.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 55
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    grasp or lift the spoon from the cup.
+- - 56
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 57
+  - The robot is in front of the spoon, and it is moving towards the spoon.
+- - 58
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 59
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 60
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 61
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 62
+  - The robot is in front of the spoon, moving towards it, likely using its gripper
+    to grasp the spoon.
+- - 63
+  - The robot is in front of the cup and appears to be holding the spoon, likely preparing
+    to lift it out of the cup.
+- - 64
+  - The robot is in front of the spoon, and it is moving towards the spoon from an
+    elevated position.
+- - 65
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 66
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 67
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 69
+  - The robot is in front of the spoon and is moving towards it from the top left
+    corner of the image.
+- - 70
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    attempting to grasp or pick up the spoon using its grippers.
+- - 71
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to grasp or pick up the spoon.
+- - 72
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 73
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 75
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick it up.
+- - 76
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 77
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with the spoon inside the cup.
+- - 78
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon from the table.
+- - 79
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 80
+  - The robot is in front of the spoon, moving towards it with its gripper ready to
+    pick it up.
+- - 81
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 82
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 83
+  - The robot is in front of the spoon, moving towards it with its gripper ready to
+    pick it up.
+- - 84
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up using its grippers.
+- - 85
+  - The robot is in front of the spoon, moving towards it with its gripper ready to
+    pick it up.
+- - 86
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 87
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 88
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 89
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick it up.
+- - 90
+  - The robot is in front of the spoon, moving towards it with its gripper ready to
+    pick it up.
+- - 91
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 92
+  - The robot is in front of the spoon and is moving towards it, likely preparing
+    to pick it up using its gripper mechanism.
+- - 93
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up by using its grippers or another mechanism.
+- - 94
+  - The robot is in front of the spoon, moving towards it with its gripper mechanism
+    ready to grasp the spoon.
+- - 95
+  - The robot is positioned to the right of the spoon, moving towards it, possibly
+    preparing to pick it up or interact with it.
+- - 96
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 97
+  - The robot is in front of the spoon, moving towards it with its arm extended.
+- - 98
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 99
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the spoon inside the cup.
+- - 100
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon from the table.
+- - 101
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 102
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 103
+  - The robot is in front of the spoon, and it is moving its arm towards the spoon.
+- - 104
+  - The robot is in front of the cup, reaching towards it, likely intending to pick
+    up the spoon from within the cup.
+- - 105
+  - The robot is in front of the cup and is moving towards it, likely intending to
+    interact with it by picking up the spoon.
+- - 106
+  - The robot is in front of the spoon, reaching towards it with its arm.
+- - 107
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick up the spoon.
+- - 108
+  - The robot is in front of the spoon, as indicated by the "inFrontOf" relation.
+    It is also positioned to the right of the spoon, as shown by the "rightOf" relation.
+    The spoon is directly below the cup, which is on the table. The robot seems to
+    be moving towards the spoon, possibly preparing to pick it up.
+- - 109
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+pickup-spoon-ep7:
+- - 47
+  - The robot is in front of the spoon, preparing to pick it up.
+- - 48
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 49
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up.
+- - 50
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 51
+  - The robot is in front of the spoon and is moving towards it, likely preparing
+    to pick it up using its gripper mechanism.
+- - 52
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to grasp the spoon.
+- - 53
+  - The robot is in front of the spoon, preparing to pick it up.
+- - 54
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 55
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely attempting to grasp or pick up the spoon.
+- - 56
+  - The robot is in front of the spoon, and it is moving towards the spoon, possibly
+    intending to pick it up.
+- - 57
+  - The robot is in front of the spoon, moving towards it, and appears to be holding
+    or preparing to grasp the spoon.
+- - 58
+  - The robot is in front of the spoon, moving towards it, likely attempting to grasp
+    it with its grippers or another mechanism.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it, likely attempting
+    to pick up the spoon from the cup.
+- - 60
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to attempt to pick up the spoon.
+- - 61
+  - The robot is in front of the spoon, moving towards it, and appears to be holding
+    or about to hold the spoon.
+- - 62
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 63
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 64
+  - The robot is in front of the spoon, moving towards it, and appears to be holding
+    or preparing to grasp the spoon.
+- - 65
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up by holding or manipulating it.
+- - 66
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 67
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 68
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 69
+  - The robot is in front of the cup and appears to be reaching towards it, possibly
+    intending to grasp or interact with the spoon inside the cup.
+- - 70
+  - The robot is in front of the spoon, moving towards it, and appears to be holding
+    or manipulating the spoon with its grippers.
+- - 71
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with it by picking up the spoon.
+- - 72
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely attempting to pick up the spoon.
+- - 73
+  - The robot is in front of the cup, likely preparing to interact with it.
+- - 74
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 75
+  - The robot is in front of the spoon, and it is moving towards the spoon from an
+    unspecified direction.
+- - 76
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up using its gripper mechanism.
+- - 77
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to prepare for picking up the spoon.
+- - 78
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to prepare for picking up the spoon.
+- - 79
+  - The robot is in front of the spoon and is likely using its gripper to hold or
+    pick up the spoon from the table.
+- - 80
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 81
+  - The robot is in front of the spoon, moving towards it, and appears to be using
+    its gripper to hold or manipulate the spoon.
+- - 82
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 83
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    intending to pick it up or interact with it.
+- - 84
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    intending to pick it up or interact with it.
+- - 85
+  - The robot is in front of the spoon and is likely attempting to grasp or pick up
+    the spoon using its gripper mechanism.
+- - 86
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 87
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    intending to pick it up or interact with it.
+- - 88
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 89
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 90
+  - The robot is in front of the spoon, extending its arm towards it, likely preparing
+    to pick it up.
+- - 91
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 92
+  - The robot is in front of the spoon, moving towards it with its gripper ready to
+    pick it up.
+- - 93
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 94
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    intending to pick it up or interact with it.
+- - 95
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 96
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the spoon inside the cup.
+- - 97
+  - The robot is in front of the cup, reaching towards it, likely intending to pick
+    up the spoon from within the cup.
+- - 98
+  - The robot is in front of the cup and appears to be reaching towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 99
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 100
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up or interact with it.
+- - 101
+  - The robot is in front of the cup and appears to be reaching towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 102
+  - The robot is in front of the spoon and is moving towards it, likely preparing
+    to pick it up.
+- - 103
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    intending to pick it up or interact with it.
+- - 104
+  - The robot is in front of the spoon and is moving towards it, likely preparing
+    to pick it up.
+pickup-spoon-ep8:
+- - 54
+  - The robot is in front of the spoon and is moving towards it.
+- - 55
+  - The robot is in front of the spoon and is moving towards it.
+- - 56
+  - The robot is in front of the spoon, extending its arm towards it as part of its
+    attempt to pick it up.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the cup by picking up the spoon.
+- - 58
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up by using its grippers or another mechanism.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 60
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    preparing to pick it up using its grippers or another mechanism.
+- - 61
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    likely intending to pick it up.
+- - 62
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up by using its grippers or another mechanism.
+- - 63
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking it up or manipulating it.
+- - 64
+  - The robot is in front of the spoon, possibly preparing to pick it up by using
+    its grippers.
+- - 65
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up by using its grippers or another mechanism.
+- - 66
+  - The robot is in front of the spoon and is moving towards it.
+- - 67
+  - The robot is in front of the spoon and is likely using its gripper to hold or
+    pick up the spoon from below.
+- - 68
+  - The robot is in front of the spoon, moving towards it, possibly to grasp or pick
+    it up.
+- - 69
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick up the spoon.
+- - 70
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up by using its grippers or another mechanism.
+- - 71
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    using its grippers to grasp the spoon.
+- - 72
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    intending to pick it up or interact with it.
+- - 73
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the spoon inside the cup.
+- - 74
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 75
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 76
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 77
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 78
+  - The robot is in front of the spoon, moving towards it with its gripper extended,
+    likely preparing to pick up the spoon.
+- - 79
+  - The robot is in front of the cup and is moving towards the spoon, likely preparing
+    to pick it up.
+- - 80
+  - The robot is in front of the cup and appears to be reaching towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 81
+  - The robot is in front of the spoon, extending its arm towards it as if preparing
+    to pick it up.
+- - 82
+  - The robot is in front of the spoon, moving towards it, possibly to pick it up.
+- - 83
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 84
+  - The robot is in front of the spoon, extending its arm towards it as if preparing
+    to pick it up.
+- - 85
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 86
+  - The robot is in front of the cup and appears to be reaching towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 87
+  - The robot is in front of the cup and appears to be holding or reaching towards
+    the spoon inside the cup.
+- - 88
+  - The robot is in front of the cup and appears to be reaching towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 89
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the spoon inside the cup.
+- - 90
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 91
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 92
+  - The robot is in front of the cup and appears to be looking at the spoon, possibly
+    preparing to interact with it.
+- - 93
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    preparing to pick it up using its grippers.
+- - 94
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up.
+- - 95
+  - The robot is in front of the spoon, moving towards it with its grippers extended,
+    likely preparing to pick up the spoon.
+- - 96
+  - The robot is in front of the spoon, moving towards it, possibly using its grippers
+    to hold or pick up the spoon.
+- - 97
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up by holding or grasping it.
+- - 98
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick up the spoon.
+- - 99
+  - The robot is in front of the spoon, moving towards it, possibly to pick it up.
+- - 100
+  - The robot is in front of the spoon and is likely reaching out to grab it.
+pickup-spoon-ep9:
+- - 29
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the cup.
+- - 30
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 31
+  - The robot is in front of the spoon, moving towards it, likely preparing to pick
+    it up using its grippers or another mechanism.
+- - 32
+  - The robot is in front of the spoon, positioned to the right of it, and appears
+    to be moving towards the spoon, possibly preparing to pick it up.
+- - 33
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    likely intending to pick it up.
+- - 34
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    likely intending to pick it up.
+- - 35
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up by using its grippers or another mechanism.
+- - 36
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with it by picking up the spoon.
+- - 37
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the cup or the spoon inside it.
+- - 38
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with it by picking up the spoon.
+- - 39
+  - The robot is in front of the cup and the spoon, looking at the spoon as it prepares
+    to pick it up.
+- - 40
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    likely intending to pick it up.
+- - 41
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon.
+- - 42
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 43
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 44
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to interact with it by picking up the spoon.
+- - 45
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    likely intending to pick it up.
+- - 46
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to pick it up.
+- - 47
+  - The robot is in front of the spoon, moving its arm towards it, possibly preparing
+    to pick it up.
+- - 48
+  - The robot is in front of the spoon, moving towards it, possibly to pick it up.
+- - 49
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to pick up the spoon from the cup.
+- - 50
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    likely intending to pick it up.
+- - 51
+  - The robot is in front of the cup and the spoon, and it is moving towards the spoon,
+    likely preparing to pick it up.
+- - 52
+  - The robot is in front of the spoon and appears to be moving towards it, likely
+    preparing to interact with it.
+- - 53
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with it.
+- - 54
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the cup by picking it up.
+- - 55
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the cup or its contents.
+- - 56
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    intending to grasp or pick it up.
+- - 57
+  - The robot is in front of the cup and appears to be moving towards it.
+- - 58
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 59
+  - The robot is in front of the cup and appears to be moving towards it, likely preparing
+    to interact with the cup or its contents.
+- - 60
+  - The robot is in front of the cup and appears to be moving towards it, likely intending
+    to interact with the cup by picking up the spoon.
+- - 61
+  - The robot is extending its arm towards the cup, likely preparing to either pick
+    it up or move it closer to the spoon.
+- - 62
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    preparing to interact with the spoon inside the cup.
+- - 63
+  - The robot is in front of the spoon, moving towards it, possibly preparing to pick
+    it up by extending its arm.
+- - 64
+  - The robot is in front of the cup and appears to be reaching towards it, suggesting
+    an intention to interact with the cup, potentially to pick up the spoon inside.
+- - 65
+  - The robot is in front of the spoon and is likely using its grippers to hold or
+    pick up the spoon from the cup.
+- - 66
+  - The robot is in front of the spoon, possibly preparing to pick it up by using
+    its grippers.
+- - 67
+  - The robot is in front of the spoon and appears to be moving towards it, possibly
+    preparing to pick it up.
+- - 68
+  - The robot is in front of the spoon and is moving towards it, likely attempting
+    to grasp or pick up the spoon.
+- - 69
+  - The robot is in front of the spoon and is likely attempting to use its grippers
+    to pick up the spoon from the cup.
+- - 70
+  - The robot is in front of the spoon, moving towards it with its arm extended, likely
+    preparing to grasp or pick up the spoon.

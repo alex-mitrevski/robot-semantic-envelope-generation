@@ -1,0 +1,665 @@
+move-cup:
+  claude:
+    episode_ltl:
+    - "G(holding(robot, cup) -> F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) -> F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "F(holding(robot, cup) \u2227 F(\xACholding(robot, cup)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, somewhere)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    episode_summary:
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding(robot, cup) during the execution of the move task.
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding(robot, cup) during the execution of the task.
+    formula_conversion:
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it will eventually place it down on a
+      surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - The robot will eventually pick up the cup and then subsequently release it.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it somewhere.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+  deepseek:
+    episode_ltl:
+    - "F(holding(robot, cup) \u2227 X(\xACholding(robot, cup)))"
+    - "(on(cup, table) \u2227 (\xACon(cup, shelf) U on(cup, shelf)))"
+    - "F(holding(robot, cup) \u2227 F \xACholding(robot, cup))"
+    - F holding(robot, cup)
+    - "\u25C7 (pushing(robot, cup) \u2228 pulling(robot, cup))"
+    - "(on(cup, table1) \u2227 \xACholding(robot, cup)) U (holding(robot, cup) \u2227\
+      \ (holding(robot, cup) U (\xACholding(robot, cup) \u2227 on(cup, table2))))"
+    - "\u25C7 (holding(robot, cup) \u2227 \u25C7 \xACholding(robot, cup))"
+    - "((leftOf(cup, robot) \u2227 \xACholding(robot, cup)) U ((holding(robot, cup)\
+      \ U (rightOf(cup, robot) \u2227 \xACholding(robot, cup)))))"
+    - "(\xACholding(robot, cup) U holding(robot, cup)) \u2227 (holding(robot, cup)\
+      \ U \xACholding(robot, cup))"
+    - "( leftOf(cup, robot) \u2227 \xACholding(robot, cup) ) \u2192 ( (\xACholding(robot,\
+      \ cup) U holding(robot, cup)) \u2227 (holding(robot, cup) U (\xACholding(robot,\
+      \ cup) \u2227 rightOf(cup, robot) ) ) )"
+    episode_summary:
+    - During the execution, the robot is holding the cup.
+    - The robot is holding the cup.
+    - The robot is holding the cup.
+    - During the execution, holding(robot, cup).
+    - During the execution, the robot is holding the cup.
+    - The robot should be holding the cup.
+    - The robot should be holding the cup during the execution.
+    - The robot is holding the cup.
+    - During the execution, the robot is holding the cup.
+    - The robot is holding the cup.
+    formula_conversion:
+    - Eventually, the robot will hold the cup and then release it in the next step.
+    - The cup starts on the table and is not on the shelf until it eventually is placed
+      on the shelf.
+    - The robot will eventually hold the cup and then later release it.
+    - The robot will eventually hold the cup.
+    - Eventually, the robot will push or pull the cup.
+    - The cup remains on table1 while the robot is not holding it, until the robot
+      picks it up, then holds it continuously until it releases it onto table2.
+    - The robot will eventually hold the cup and then later release it.
+    - The cup is initially to the left of and not held by the robot, and then the
+      robot holds it until it is to the right and released.
+    - The robot will eventually pick up the cup and then later put it down.
+    - If the cup is to the left of the robot and the robot is not holding it, then
+      the robot will eventually hold the cup and continue holding it until it releases
+      the cup when the cup is to the right of the robot.
+  gemma:
+    episode_ltl:
+    - "F(holding(robot, cup) \u2227 F(\xACholding(robot, cup)))"
+    - $\diamond \text{holding(robot, cup)} \land \diamond (\neg \text{holding(robot,
+      cup)} \land \text{on(cup, destination)})$
+    - $\text{F}(\text{holding}(\text{robot}, \text{cup}) \land \text{F}(\neg\text{holding}(\text{robot},
+      \text{cup})))$
+    - $\Diamond \text{holding}(\text{robot}, \text{cup}) \land \Diamond \neg \text{holding}(\text{robot},
+      \text{cup})$
+    - $\text{F}(\text{holding}(\text{robot}, \text{cup}) \land \text{F}(\neg \text{holding}(\text{robot},
+      \text{cup}) \land \text{on}(\text{cup}, \text{target})))$
+    - $\Diamond holding(robot, cup) \land \Diamond \neg holding(robot, cup)$
+    - $\lozenge \text{holding}(\text{robot}, \text{cup}) \land \lozenge \neg \text{holding}(\text{robot},
+      \text{cup})$
+    - $\text{F}(\text{holding}(\text{robot}, \text{cup})) \land \text{G}(\text{holding}(\text{robot},
+      \text{cup}) \rightarrow \text{F}(\neg \text{holding}(\text{robot}, \text{cup})
+      \land \text{on}(\text{cup}, \text{destination})))$
+    - "F(holding(robot, cup) \u2227 F(\xACholding(robot, cup) \u2227 on(cup, destination)))"
+    - $\text{F}(\text{holding}(\text{robot, cup}) \land \text{F}(\neg \text{holding}(\text{robot,
+      cup})))$
+    episode_summary:
+    - The robot should be holding(robot, cup) during the execution of the task.
+    - The robot should be holding the cup.
+    - The robot should be holding(robot, cup).
+    - The robot should be holding(robot, cup).
+    - The robot should be holding the cup.
+    - The robot should be holding(robot, cup) during the execution.
+    - The robot should be holding the cup.
+    - The robot should be holding(robot, cup).
+    - The robot should be holding(robot, cup).
+    - The robot should be holding(robot, cup).
+    formula_conversion:
+    - The robot must pick up the cup and then eventually let go of it.
+    - The robot must eventually pick up the cup and subsequently place it on the destination.
+    - The robot must eventually pick up the cup and then eventually release it.
+    - The robot must eventually pick up the cup and eventually put it down.
+    - The robot must eventually pick up the cup and then subsequently place it on
+      the target.
+    - The robot must eventually pick up the cup and eventually release it.
+    - The robot must pick up the cup and then eventually let go of it.
+    - The robot must eventually pick up the cup and, whenever it is holding the cup,
+      it must eventually place it at the destination.
+    - The robot must eventually pick up the cup and then eventually place it at the
+      destination.
+    - The robot must eventually pick up the cup and then eventually release it.
+pickup-cup:
+  claude:
+    episode_ltl:
+    - F(holding(robot, cup))
+    - "G(\xACholding(robot, cup) \u2192 F(holding(robot, cup)))"
+    - F(holding(robot, cup))
+    - F(holding(robot, cup))
+    - F(holding(robot, cup))
+    - F(holding(robot, cup))
+    - G(F(holding(robot, cup)))
+    - F(holding(robot, cup))
+    - F(holding(robot, cup))
+    - F(holding(robot, cup))
+    episode_summary:
+    - The robot's hand should be **holding(robot, cup)** once the cup has been grasped,
+      with the cup no longer **on(cup, surface)** but remaining secure in the robot's
+      grasp throughout the execution.
+    - The robot's hand should be **holding(robot, cup)** once the cup has been grasped,
+      with the cup no longer **on(cup, surface)** and remaining **nextTo(robot, cup)**
+      throughout the approach and pick motion.
+    - The robot's hand should be **holding(robot, cup)** while the cup is no longer
+      resting on any surface, maintaining a stable grasp throughout the execution.
+    - The robot's hand should be **holding(robot, cup)** once the cup has been grasped,
+      with the cup no longer **on(cup, surface)** and remaining **inFrontOf(cup, robot)**
+      throughout the picking motion.
+    - The robot's hand should be **nextTo(hand, cup)** and then **holding(robot, cup)**
+      once the cup has been grasped, ensuring the cup is securely in the robot's grasp
+      throughout the execution.
+    - The robot's hand should be **holding(robot, cup)** once the pick action is executed,
+      with the cup no longer resting **on(cup, surface)** and remaining **above(cup,
+      surface)** while being lifted.
+    - The robot's hand should be **holding(robot, cup)** once the cup has been grasped,
+      with the cup no longer **on(cup, surface)** and remaining **inFrontOf(cup, robot)**
+      throughout the picking motion.
+    - The robot's hand should be **holding(robot, cup)** during the execution of the
+      pick action.
+    - The robot's hand should be moving toward and making contact with the cup, with
+      the robot holding(robot, cup) as the grasp is secured, ensuring the cup is no
+      longer on(cup, surface) once lifted.
+    - The robot's hand should be **nextTo(robot, cup)** and then **holding(robot,
+      cup)** once the cup has been grasped, ensuring the cup is securely in the robot's
+      grasp throughout the execution.
+    formula_conversion:
+    - Eventually, the robot will be holding the cup.
+    - Whenever the robot is not holding the cup, it must eventually pick it up.
+    - Eventually, the robot will be holding the cup.
+    - Eventually, the robot will be holding the cup.
+    - Eventually, the robot will be holding the cup.
+    - Eventually, the robot will be holding the cup.
+    - The robot must repeatedly and infinitely pick up the cup, ensuring that at every
+      point in time, it will eventually be holding the cup again.
+    - Eventually, the robot will be holding the cup.
+    - Eventually, the robot will be holding the cup.
+    - Eventually, the robot will be holding the cup.
+  deepseek:
+    episode_ltl:
+    - "(\xACholding(robot, cup) U (nextTo(robot, cup) \u2227 X holding(robot, cup)))"
+    - (~holding(robot, cup)) U holding(robot, cup)
+    - F holding(robot, cup)
+    - F(holding(robot, cup))
+    - "\u25C7 holding(robot, cup)"
+    - "(\xACholding(robot, cup)) U holding(robot, cup)"
+    - F(holding(robot, cup))
+    - "(\xACholding(robot, cup) U holding(robot, cup))"
+    - "\u25C7 holding(robot, cup)"
+    - "\u25C7 holding(robot, cup)"
+    episode_summary:
+    - The robot is nextTo the cup and then holds the cup.
+    - The robot is holding the cup.
+    - During execution, the robot should be holding the cup.
+    - The robot is holding the cup.
+    - The robot should be next to the cup.
+    - holding(robot, cup)
+    - holding(robot, cup)
+    - The robot is next to the cup and the cup is on the table.
+    - The robot is holding the cup.
+    - The robot is holding the cup.
+    formula_conversion:
+    - The robot does not hold the cup until it is next to the cup and then holds it
+      in the next step.
+    - The robot eventually holds the cup, and it does not hold the cup before that
+      point.
+    - The robot will eventually hold the cup.
+    - The robot will eventually hold the cup.
+    - The robot will eventually hold the cup.
+    - The robot does not hold the cup until it eventually holds the cup.
+    - The robot will eventually hold the cup.
+    - The robot does not hold the cup until it holds the cup.
+    - The robot will eventually hold the cup.
+    - The robot will eventually hold the cup.
+  gemma:
+    episode_ltl:
+    - $\text{F}(\text{holding}(\text{robot}, \text{cup}))$
+    - F(holding(robot, cup))
+    - F holding(robot, cup)
+    - F(holding(robot, cup))
+    - $\text{F}(\text{holding}(\text{robot}, \text{cup}))$
+    - $\Diamond \text{holding(robot, cup)}$
+    - F(holding(robot, cup))
+    - F(holding(robot, cup))
+    - F(holding(robot, cup))
+    - F(holding(robot, cup))
+    episode_summary:
+    - The robot should be holding(robot, cup).
+    - The robot must be holding(robot, cup).
+    - The robot should be holding(robot, cup).
+    - The robot should be holding(robot, cup).
+    - The robot should not be holding any object and the cup must be on a surface
+      or in a location where it can be accessed.
+    - The robot should be holding(robot, cup).
+    - The robot should be holding(robot, cup).
+    - The robot must be holding(robot, cup).
+    - The robot must be holding(robot, cup).
+    - The robot should not be holding any object and the cup should be on a surface.
+    formula_conversion:
+    - Eventually, the robot will be holding the cup.
+    - Eventually, the robot will be holding the cup.
+    - Eventually, the robot will be holding the cup.
+    - The robot must eventually be holding the cup.
+    - The robot will eventually be holding the cup.
+    - Eventually, the robot will be holding the cup.
+    - Eventually, the robot will be holding the cup.
+    - The robot must eventually hold the cup.
+    - The robot will eventually be holding the cup.
+    - The robot must eventually hold the cup.
+pickup-spoon:
+  claude:
+    episode_ltl:
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - "G(\xACholding(robot, spoon) \u2192 F(holding(robot, spoon)))"
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - "G(\xACholding(robot, spoon) \u2192 F(holding(robot, spoon)))"
+    episode_summary:
+    - The robot's hand should be **nextTo(hand, spoon)** initially, transitioning
+      to **holding(robot, spoon)** once the spoon has been grasped, with **above(hand,
+      surface)** maintained throughout to avoid collisions.
+    - During the execution of 'pick up the spoon', the robot's hand should be nextTo(hand,
+      spoon), then above(spoon, surface) and holding(robot, spoon) should hold as
+      the spoon is lifted.
+    - The robot's hand should be **nextTo(hand, spoon)** initially, transitioning
+      to **holding(robot, spoon)** once the grasp is secured, with **above(hand, spoon)**
+      maintained as the spoon is lifted.
+    - The robot's gripper should be **nextTo(gripper, spoon)** and then **holding(robot,
+      spoon)**, with the spoon no longer **on(spoon, surface)** once it has been lifted.
+    - The robot's hand should be nextTo(hand, spoon) initially, then holding(robot,
+      spoon) once the spoon has been grasped, with the spoon no longer on(spoon, surface)
+      during the lift.
+    - The robot's gripper should be **nextTo(gripper, spoon)** and then **holding(robot,
+      spoon)**, with the spoon no longer **on(spoon, surface)** once lifted.
+    - The robot's hand should be **holding(robot, spoon)** once the action is executed,
+      with the spoon no longer resting **on(spoon, surface)** and remaining **nextTo(robot,
+      spoon)** throughout the picking motion.
+    - The robot's hand should be **nextTo(robot, spoon)** initially, transitioning
+      to **holding(robot, spoon)** once the spoon has been grasped, with the spoon
+      remaining **above(spoon, surface)** throughout the execution.
+    - During the execution of 'pick up the spoon', the robot's hand should be nextTo(hand,
+      spoon), then above(hand, spoon), and finally holding(robot, spoon).
+    - The robot's gripper should be nextTo(gripper, spoon), then above(gripper, spoon),
+      and finally holding(robot, spoon) once the spoon has been grasped.
+    formula_conversion:
+    - Eventually, the robot will be holding the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - Whenever the robot is not holding the spoon, it must eventually pick it up.
+    - Eventually, the robot will be holding the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - Whenever the robot is not holding the spoon, it must eventually pick up the
+      spoon.
+  deepseek:
+    episode_ltl:
+    - "(\xACholding(robot, spoon)) U (holding(robot, spoon))"
+    - "(\xACholding(robot, spoon) U holding(robot, spoon))"
+    - "\xACholding(robot, spoon) U holding(robot, spoon)"
+    - "\xACholding(robot, spoon) U holding(robot, spoon)"
+    - "(\xACholding(robot, spoon) U holding(robot, spoon))"
+    - "\u25C7 holding(robot, spoon)"
+    - "\xACholding(robot, spoon) U holding(robot, spoon)"
+    - "\xACholding(robot, spoon) U holding(robot, spoon)"
+    - "(\xACholding(robot, spoon) U holding(robot, spoon))"
+    - "(\xACholding(robot, spoon) U holding(robot, spoon))"
+    episode_summary:
+    - The spoon is not held by the robot, and it is on some object or in some container.
+    - The robot is holding the spoon.
+    - The robot is next to the spoon and is not holding any object.
+    - The robot should be next to the spoon and not holding it.
+    - The robot should be nextTo the spoon.
+    - The robot is holding the spoon.
+    - The spoon is on the table, the robot is next to it, and the robot is not holding
+      it.
+    - The spoon is on a surface and the robot is next to the spoon.
+    - During the execution, the robot is next to the spoon and not holding it.
+    - The robot is holding the spoon.
+    formula_conversion:
+    - The robot does not hold the spoon until it eventually holds it.
+    - The robot does not hold the spoon until it eventually holds the spoon.
+    - The robot does not hold the spoon until it eventually holds it.
+    - The robot does not hold the spoon until it eventually holds the spoon.
+    - The robot does not hold the spoon until it eventually holds it.
+    - The robot will eventually hold the spoon.
+    - The robot does not hold the spoon until it eventually holds it.
+    - The robot does not hold the spoon until it eventually holds it.
+    - The robot does not hold the spoon until it holds it.
+    - The robot does not hold the spoon until it eventually holds the spoon.
+  gemma:
+    episode_ltl:
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - $\text{F}(\text{holding}(\text{robot}, \text{spoon}))$
+    - F(holding(robot, spoon))
+    - F(holding(robot, spoon))
+    - $\text{F}(\text{holding}(\text{robot}, \text{spoon}))$
+    episode_summary:
+    - The robot should not be holding any object until it is holding(robot, spoon).
+    - The robot should be nextTo(robot, spoon) and eventually holding(robot, spoon).
+    - The robot should be nextTo(robot, spoon) before holding(robot, spoon).
+    - The robot should be nextTo(robot, spoon) before holding(robot, spoon).
+    - The robot should be nextTo(robot, spoon) and eventually holding(robot, spoon).
+    - The robot should be nextTo(robot, spoon) and eventually holding(robot, spoon).
+    - The robot should be nextTo(robot, spoon) before holding(robot, spoon).
+    - The robot should be nextTo(robot, spoon) and eventually holding(robot, spoon).
+    - The robot should not be holding any object until it is holding(robot, spoon).
+    - The robot should not be holding any object until it is holding(robot, spoon).
+    formula_conversion:
+    - The robot will eventually hold the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - The robot must eventually hold the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - The robot must eventually hold the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - Eventually, the robot will be holding the spoon.
+    - The robot will eventually hold the spoon.
+    - Eventually, the robot will be holding the spoon.
+place-cup:
+  claude:
+    episode_ltl:
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    - "G(holding(robot, cup) \u2192 F(\xACholding(robot, cup) \u2227 on(cup, surface)))"
+    episode_summary:
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is released onto the target surface, at which point on(cup,
+      surface) should hold.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is released onto the target surface, at which point on(cup,
+      surface) should hold.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is released onto the target surface, at which point on(cup,
+      surface) should hold.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is released onto the target surface, at which point on(cup,
+      surface) should hold.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is released onto the target surface, at which point on(cup,
+      surface) should hold.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is released, after which on(cup, surface) should hold.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is positioned on the target surface.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is released, at which point on(cup, surface) should hold.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is being positioned, after which on(cup, surface) should
+      hold and holding(robot, cup) should no longer hold.
+    - During the execution of placing the cup, the robot should be holding(robot,
+      cup) until the cup is being positioned, after which on(cup, surface) should
+      hold.
+    formula_conversion:
+    - Whenever the robot is holding the cup, it must eventually place it down on a
+      surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually place it down on a
+      surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it will eventually place the cup down
+      on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+    - Whenever the robot is holding the cup, it must eventually release it and place
+      it on a surface.
+  deepseek:
+    episode_ltl:
+    - "holding(robot, cup) U (\xACholding(robot, cup) \u2227 on(cup, table))"
+    - "(holding(robot, cup) U (\u2203x (on(cup, x) \u2227 \xACholding(robot, cup))))"
+    - "holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot, cup))"
+    - "holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot, cup))"
+    - "(holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot, cup)))"
+    - "(holding(robot, cup) \u2227 \xACon(cup, table)) U (on(cup, table) \u2227 \xAC\
+      holding(robot, cup))"
+    - "(holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot, cup)))"
+    - holding(robot, cup) U on(cup, table)
+    - "(holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot, cup)))"
+    - "holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot, cup))"
+    episode_summary:
+    - The robot is holding the cup.
+    - During the execution, the robot is holding the cup.
+    - The robot is holding the cup.
+    - The robot is holding the cup.
+    - The robot is holding the cup.
+    - The robot is holding the cup.
+    - The robot is holding the cup.
+    - The robot is holding the cup.
+    - holding(robot, cup)
+    - During the execution, the robot is holding the cup.
+    formula_conversion:
+    - The robot holds the cup until it releases it and the cup is on the table.
+    - The robot holds the cup until it places it on some surface and is no longer
+      holding it.
+    - The robot holds the cup until the cup is on the table and the robot is no longer
+      holding it.
+    - The robot holds the cup until it is placed on the table and no longer held.
+    - The robot holds the cup until the cup is on the table and the robot is no longer
+      holding it.
+    - The robot holds the cup and it is not on the table until the cup is on the table
+      and the robot is no longer holding it.
+    - The robot holds the cup until it places it on the table and releases it.
+    - The robot holds the cup until the cup is on the table.
+    - The robot holds the cup until the cup is on the table and the robot is no longer
+      holding it.
+    - The robot holds the cup until it is placed on the table and no longer held.
+  gemma:
+    episode_ltl:
+    - $\neg holding(robot, cup) \land \text{F}(\text{on}(cup, surface))$
+    - $\neg holding(robot, cup) \land \Diamond (\exists s, on(cup, s))$
+    - $\neg holding(robot, cup) \wedge on(cup, surface)$
+    - $\neg holding(robot, cup) \land \Diamond on(cup, surface)$
+    - $\neg holding(robot, cup) \land on(cup, surface)$
+    - $\neg holding(robot, cup) \land \text{on}(cup, surface)$
+    - $\text{holding}(\text{robot}, \text{cup}) \land \text{F} (\neg \text{holding}(\text{robot},
+      \text{cup}) \land \text{on}(\text{cup}, \text{surface}))$
+    - $\neg holding(robot, cup) \wedge on(cup, surface)$
+    - $\diamond \neg \text{holding(robot, cup)}$
+    - "F(\xACholding(robot, cup))"
+    episode_summary:
+    - The robot must be holding the cup until it is on a surface.
+    - The robot must be holding the cup until the cup is on a surface.
+    - The robot must be holding(robot, cup) until the cup is on(cup, surface).
+    - The robot must be holding(robot, cup).
+    - The robot should be holding(robot, cup).
+    - The robot must be holding the cup.
+    - The robot should be holding(robot, cup).
+    - The robot must be holding the cup.
+    - The robot must be holding(robot, cup) until the cup is on(cup, surface) or in(cup,
+      container).
+    - The robot should be holding(robot, cup) until the cup is on(cup, surface).
+    formula_conversion:
+    - The robot is not holding the cup and will eventually place it on the surface.
+    - The robot is not holding the cup, but it must eventually be placed on some surface.
+    - The robot is not holding the cup, and the cup is on the surface.
+    - The robot is not holding the cup, and it will eventually be placed on the surface.
+    - The robot is no longer holding the cup and the cup is on the surface.
+    - The robot is no longer holding the cup, and the cup is on the surface.
+    - The robot is currently holding the cup and must eventually place it on the surface.
+    - The robot is no longer holding the cup, and the cup is on the surface.
+    - Eventually, the robot will no longer be holding the cup.
+    - Eventually, the robot will no longer be holding the cup.
+place-spoon-in-sink:
+  claude:
+    episode_ltl:
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - (holding(robot, spoon)) U (in(spoon, sink))
+    - "G(holding(robot, spoon) \u2192 F(in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    episode_summary:
+    - During execution, the robot should be holding(robot, spoon) until the spoon
+      is placed, and the spoon should end up in(spoon, sink).
+    - During execution, the robot should be holding the spoon until it is placed,
+      and the spoon should end up in the sink.
+    - During execution, the robot should be holding(robot, spoon) until the spoon
+      is placed, at which point in(spoon, sink) should hold.
+    - During the execution, the robot should be holding(robot, spoon) until the spoon
+      is placed, and the spoon should end up in(spoon, sink).
+    - During execution, the robot should be holding(robot, spoon) until the spoon
+      is placed, after which in(spoon, sink) should hold.
+    - During the execution, the robot should be holding the spoon until it is placed,
+      and the spoon should end up in the sink.
+    - During the execution, the robot should be holding the spoon while moving toward
+      the sink, and the spoon should remain in the robot's grasp until it is placed
+      in the sink, at which point holding(robot, spoon) transitions to in(spoon, sink).
+    - The robot should be holding(robot, spoon) until the spoon is placed, at which
+      point in(spoon, sink) should hold.
+    - During the execution, the robot should be holding(robot, spoon) until the spoon
+      is placed, at which point in(spoon, sink) should hold.
+    - During the execution, the robot should be holding the spoon while moving toward
+      the sink, and the spoon should remain in the robot's grasp until it is placed
+      in the sink, at which point holding(robot, spoon) transitions to in(spoon, sink).
+    formula_conversion:
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and no longer be holding it.
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and release it.
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and release it.
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and no longer be holding it.
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and release it.
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and no longer be holding it.
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and no longer be holding it.
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and no longer be holding it.
+    - The robot will continue holding the spoon until the spoon is placed in the sink.
+    - Whenever the robot is holding the spoon, it must eventually place the spoon
+      in the sink and release it.
+  deepseek:
+    episode_ltl:
+    - (holding(robot, spoon) U in(spoon, sink))
+    - holding(spoon, robot) U in(spoon, sink)
+    - (holding(robot, spoon) U in(spoon, sink))
+    - holding(robot, spoon) U in(spoon, sink)
+    - (holding(robot, spoon) U in(spoon, sink))
+    - holding(robot, spoon) U in(spoon, sink)
+    - holding(robot, spoon) U in(spoon, sink)
+    - (holding(robot, spoon) U in(spoon, sink))
+    - (holding(robot, spoon) U in(spoon, sink))
+    - holding(robot, spoon) U in(spoon, sink)
+    episode_summary:
+    - The robot is holding the spoon.
+    - The robot is holding the spoon and the spoon is above the sink.
+    - The robot is holding the spoon.
+    - holding(robot, spoon)
+    - holding(robot, spoon)
+    - Initially, holding(robot, spoon) is true; finally, in(spoon, sink) is true.
+    - The robot is holding the spoon and the spoon is in the sink.
+    - The robot is holding the spoon and the spoon is in the sink.
+    - The robot is holding the spoon.
+    - The robot is holding the spoon.
+    formula_conversion:
+    - The robot holds the spoon until the spoon is in the sink.
+    - The robot holds the spoon until the spoon is in the sink.
+    - The robot holds the spoon until the spoon is in the sink.
+    - The robot holds the spoon until the spoon is in the sink.
+    - The robot holds the spoon until the spoon is in the sink.
+    - The robot holds the spoon until the spoon is in the sink.
+    - The robot holds the spoon until the spoon is in the sink.
+    - The robot holds the spoon until the spoon is in the sink.
+    - The robot holds the spoon until it is in the sink.
+    - The robot holds the spoon until the spoon is in the sink.
+  gemma:
+    episode_ltl:
+    - "F(\xACholding(robot, spoon) \u2227 in(spoon, sink))"
+    - $\neg holding(robot, spoon) \land in(spoon, sink)$
+    - "F(\xACholding(robot, spoon) \u2227 in(spoon, sink))"
+    - $\diamond \text{in}(\text{spoon}, \text{sink}) \wedge \neg \text{holding}(\text{robot},
+      \text{spoon})$
+    - "F (holding(robot, spoon) \u2227 F (in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "F (holding(robot, spoon) \u2227 F (in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "F (holding(robot, spoon) \u2227 F (in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "F (holding(robot, spoon) \u2227 F (in(spoon, sink) \u2227 \xACholding(robot,\
+      \ spoon)))"
+    - "F(holding(robot, spoon) \u2227 F(in(spoon, sink)))"
+    - $\neg \text{holding}(\text{robot}, \text{spoon}) \wedge \text{in}(\text{spoon},
+      \text{sink})$
+    episode_summary:
+    - The robot should be holding(robot, spoon) until the condition in(spoon, sink)
+      is achieved.
+    - The robot must be holding the spoon until the spoon is in the sink.
+    - The robot should be holding the spoon until the spoon is in the sink.
+    - The robot must be holding(robot, spoon) until the spoon is in(spoon, sink).
+    - The robot is holding(robot, spoon) until in(spoon, sink) is achieved.
+    - The robot should be holding the spoon until the spoon is in the sink.
+    - The robot must be holding(robot, spoon) until the condition in(spoon, sink)
+      is achieved.
+    - The robot must be holding(robot, spoon) until the spoon is in(spoon, sink).
+    - The robot should be holding the spoon until the spoon is in the sink.
+    - The robot should be holding the spoon until the spoon is in the sink.
+    formula_conversion:
+    - Eventually, the robot will no longer be holding the spoon and the spoon will
+      be in the sink.
+    - The robot is not holding the spoon and the spoon is in the sink.
+    - Eventually, the robot will no longer be holding the spoon and the spoon will
+      be in the sink.
+    - Eventually, the spoon is in the sink and the robot is no longer holding it.
+    - The robot must eventually hold the spoon and subsequently place it in the sink
+      so that it is no longer holding it.
+    - The robot must eventually hold the spoon and then subsequently place it in the
+      sink so that it is no longer holding it.
+    - The robot must eventually hold the spoon and subsequently place it in the sink
+      such that it is no longer holding it.
+    - The robot must eventually hold the spoon and subsequently place it in the sink
+      such that it is no longer holding it.
+    - Eventually, the robot will be holding the spoon and subsequently place it in
+      the sink.
+    - The robot is not holding the spoon and the spoon is in the sink.

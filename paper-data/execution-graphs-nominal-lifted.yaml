@@ -1,0 +1,361 @@
+move-X1:
+  claude:
+    episode_ltl: '{"states": {"continuously_moving_X1": {"description": "The robot
+      is always either pushing or holding the X1 at every point during execution",
+      "conditions": {"pushing(robot, X1)": true, "holding(robot, X1)": true, "operator":
+      "OR"}, "invariant": true}, "pushing_X1": {"description": "The robot is in contact
+      with the X1 and applying force to push it without grasping", "conditions": {"pushing(robot,
+      X1)": true, "holding(robot, X1)": false}}, "holding_X1": {"description": "The
+      robot has grasped the X1 and is holding it", "conditions": {"pushing(robot,
+      X1)": false, "holding(robot, X1)": true}}, "pushing_and_holding_X1": {"description":
+      "The robot is simultaneously pushing and holding the X1", "conditions": {"pushing(robot,
+      X1)": true, "holding(robot, X1)": true}}}, "transitions": {"pushing_X1": ["pushing_X1",
+      "holding_X1", "pushing_and_holding_X1"], "holding_X1": ["holding_X1", "pushing_X1",
+      "pushing_and_holding_X1"], "pushing_and_holding_X1": ["pushing_and_holding_X1",
+      "pushing_X1", "holding_X1"], "continuously_moving_X1": ["pushing_X1", "holding_X1",
+      "pushing_and_holding_X1"]}}'
+    episode_summary: '{"states": {"idle": {"description": "Initial state before the
+      task begins", "conditions": []}, "pushing_X1": {"description": "Robot is pushing
+      the X1", "conditions": ["pushing(robot, X1)"]}, "holding_X1": {"description":
+      "Robot is holding the X1", "conditions": ["holding(robot, X1)"]}, "task_complete":
+      {"description": "The X1 has been moved to its destination and the task is complete",
+      "conditions": []}}, "transitions": [{"from": "idle", "to": "pushing_X1", "description":
+      "Robot starts pushing the X1"}, {"from": "idle", "to": "holding_X1", "description":
+      "Robot starts holding the X1"}, {"from": "pushing_X1", "to": "holding_X1", "description":
+      "Robot switches from pushing to holding the X1"}, {"from": "holding_X1", "to":
+      "pushing_X1", "description": "Robot switches from holding to pushing the X1"},
+      {"from": "pushing_X1", "to": "task_complete", "description": "Robot finishes
+      moving the X1 while pushing"}, {"from": "holding_X1", "to": "task_complete",
+      "description": "Robot finishes moving the X1 while holding"}]}'
+  deepseek:
+    episode_ltl: '{ "states": { "pushing_X1": { "description": "The robot is pushing
+      the X1", "conditions": { "pushing(robot, X1)": true, "holding(robot, X1)": false
+      } }, "holding_X1": { "description": "The robot is holding the X1", "conditions":
+      { "pushing(robot, X1)": false, "holding(robot, X1)": true } }, "pushing_and_holding_X1":
+      { "description": "The robot is both pushing and holding the X1", "conditions":
+      { "pushing(robot, X1)": true, "holding(robot, X1)": true } } }, "transitions":
+      { "pushing_X1": ["pushing_X1", "holding_X1", "pushing_and_holding_X1"], "holding_X1":
+      ["holding_X1", "pushing_X1", "pushing_and_holding_X1"], "pushing_and_holding_X1":
+      ["pushing_and_holding_X1", "pushing_X1", "holding_X1"] } }'
+    episode_summary: '{"states": {"pushing_X1": {"description": "The robot is pushing
+      the X1", "conditions": {"robot_contact_with_X1": true, "robot_holding_X1": false,
+      "X1_being_pushed": true}}, "holding_X1": {"description": "The robot is holding
+      the X1", "conditions": {"robot_contact_with_X1": true, "robot_holding_X1": true,
+      "X1_being_pushed": false}}, "pushing_and_holding_X1": {"description": "The robot
+      is both pushing and holding the X1", "conditions": {"robot_contact_with_X1":
+      true, "robot_holding_X1": true, "X1_being_pushed": true}}}, "transitions": [{"from":
+      "pushing_X1", "to": "holding_X1", "description": "Robot transitions from pushing
+      to holding the X1"}, {"from": "holding_X1", "to": "pushing_X1", "description":
+      "Robot transitions from holding to pushing the X1"}, {"from": "pushing_X1",
+      "to": "pushing_and_holding_X1", "description": "Robot begins holding the X1
+      while still pushing it"}, {"from": "holding_X1", "to": "pushing_and_holding_X1",
+      "description": "Robot begins pushing the X1 while still holding it"}, {"from":
+      "pushing_and_holding_X1", "to": "pushing_X1", "description": "Robot releases
+      hold but continues pushing the X1"}, {"from": "pushing_and_holding_X1", "to":
+      "holding_X1", "description": "Robot stops pushing but continues holding the
+      X1"}]}'
+  gemma:
+    episode_ltl: '{"states": {"idle": {"description": "Initial state where no interaction
+      with the X1 has started", "conditions": {"pushing(robot, X1)": false, "holding(robot,
+      X1)": false}}, "moving_X1": {"description": "State where the robot is actively
+      moving the X1 either by pushing or holding", "conditions": {"pushing(robot,
+      X1)": true, "holding(robot, X1)": false, "operator": "OR", "alternative_conditions":
+      {"pushing(robot, X1)": false, "holding(robot, X1)": true}}}, "pushing_X1": {"description":
+      "State where the robot is specifically pushing the X1", "conditions": {"pushing(robot,
+      X1)": true, "holding(robot, X1)": false}}, "holding_X1": {"description": "State
+      where the robot is specifically holding the X1", "conditions": {"pushing(robot,
+      X1)": false, "holding(robot, X1)": true}}, "task_complete": {"description":
+      "Final state where the X1 has been successfully moved", "conditions": {"pushing(robot,
+      X1)": false, "holding(robot, X1)": false, "X1_moved": true}}}, "transitions":
+      [{"from": "idle", "to": "pushing_X1", "trigger": "robot initiates push on X1"},
+      {"from": "idle", "to": "holding_X1", "trigger": "robot grasps X1"}, {"from":
+      "pushing_X1", "to": "moving_X1", "trigger": "push action confirmed active"},
+      {"from": "holding_X1", "to": "moving_X1", "trigger": "hold action confirmed
+      active"}, {"from": "pushing_X1", "to": "holding_X1", "trigger": "robot switches
+      from pushing to holding"}, {"from": "holding_X1", "to": "pushing_X1", "trigger":
+      "robot switches from holding to pushing"}, {"from": "moving_X1", "to": "task_complete",
+      "trigger": "X1 reaches target position"}, {"from": "pushing_X1", "to": "task_complete",
+      "trigger": "X1 reaches target position while being pushed"}, {"from": "holding_X1",
+      "to": "task_complete", "trigger": "X1 reaches target position while being held"},
+      {"from": "task_complete", "to": "idle", "trigger": "robot releases X1 and resets"}]}'
+    episode_summary: '{"states": {"idle": {"description": "Initial state before the
+      task begins", "conditions": {"pushing(robot, X1)": false, "holding(robot, X1)":
+      false}}, "moving_X1": {"description": "Robot is actively moving the X1 either
+      by pushing or holding", "conditions": {"pushing(robot, X1)": true, "holding(robot,
+      X1)": true, "operator": "or"}}, "pushing_X1": {"description": "Robot is moving
+      the X1 by pushing it", "conditions": {"pushing(robot, X1)": true, "holding(robot,
+      X1)": false}}, "holding_X1": {"description": "Robot is moving the X1 by holding
+      it", "conditions": {"pushing(robot, X1)": false, "holding(robot, X1)": true}},
+      "task_complete": {"description": "Cup has been moved to target location and
+      robot is no longer pushing or holding", "conditions": {"pushing(robot, X1)":
+      false, "holding(robot, X1)": false}}}, "transitions": [{"from": "idle", "to":
+      "pushing_X1", "trigger": "robot starts pushing X1"}, {"from": "idle", "to":
+      "holding_X1", "trigger": "robot starts holding X1"}, {"from": "pushing_X1",
+      "to": "holding_X1", "trigger": "robot switches from pushing to holding"}, {"from":
+      "holding_X1", "to": "pushing_X1", "trigger": "robot switches from holding to
+      pushing"}, {"from": "pushing_X1", "to": "task_complete", "trigger": "X1 reaches
+      target location and robot stops pushing"}, {"from": "holding_X1", "to": "task_complete",
+      "trigger": "X1 reaches target location and robot releases X1"}, {"from": "task_complete",
+      "to": "idle", "trigger": "task reset or new task begins"}]}'
+pickup-X1:
+  claude:
+    episode_ltl: '{"states": {"initial_state": {"description": "The robot has not
+      yet started moving toward the X1", "conditions": {"inFrontOf(robot, X1)": false,
+      "holding(robot, X1)": false}}, "approaching_X1": {"description": "The robot
+      is moving toward the X1 and is not yet in front of it", "conditions": {"inFrontOf(robot,
+      X1)": false, "holding(robot, X1)": false}}, "in_front_of_X1": {"description":
+      "The robot is in front of the X1 and has not yet picked it up", "conditions":
+      {"inFrontOf(robot, X1)": true, "holding(robot, X1)": false}}, "holding_X1":
+      {"description": "The robot is holding the X1, the goal state has been reached",
+      "conditions": {"inFrontOf(robot, X1)": true, "holding(robot, X1)": true}}},
+      "transitions": [{"from": "initial_state", "to": "approaching_X1", "action":
+      "robot starts moving toward the X1"}, {"from": "approaching_X1", "to": "in_front_of_X1",
+      "action": "robot reaches a position directly in front of the X1"}, {"from":
+      "in_front_of_X1", "to": "holding_X1", "action": "robot picks up the X1"}, {"from":
+      "initial_state", "to": "in_front_of_X1", "action": "robot is already in front
+      of the X1 at start"}, {"from": "approaching_X1", "to": "approaching_X1", "action":
+      "robot continues navigating toward the X1"}]}'
+    episode_summary: '{"states": {"initial_state": {"description": "The robot is in
+      front of the X1, ready to pick it up.", "conditions": {"inFrontOf": {"subject":
+      "robot", "object": "X1"}, "holding": {"subject": "robot", "object": "X1", "value":
+      false}}}, "approaching_state": {"description": "The robot is in front of the
+      X1 and initiating the pick action.", "conditions": {"inFrontOf": {"subject":
+      "robot", "object": "X1", "value": true}, "holding": {"subject": "robot", "object":
+      "X1", "value": false}}}, "grasping_state": {"description": "The robot is in
+      the process of grasping the X1.", "conditions": {"inFrontOf": {"subject": "robot",
+      "object": "X1", "value": true}, "holding": {"subject": "robot", "object": "X1",
+      "value": false}, "graspInitiated": {"subject": "robot", "object": "X1", "value":
+      true}}}, "holding_state": {"description": "The robot is now holding the X1,
+      task complete.", "conditions": {"inFrontOf": {"subject": "robot", "object":
+      "X1", "value": true}, "holding": {"subject": "robot", "object": "X1", "value":
+      true}}}}, "transitions": [{"from": "initial_state", "to": "approaching_state",
+      "trigger": "robot confirmed inFrontOf X1"}, {"from": "approaching_state", "to":
+      "grasping_state", "trigger": "robot initiates grasp on X1"}, {"from": "grasping_state",
+      "to": "holding_state", "trigger": "robot successfully grasps and holds X1"},
+      {"from": "holding_state", "to": "initial_state", "trigger": "task reset or X1
+      released"}]}'
+  deepseek:
+    episode_ltl: '{"states": {"initial_state": {"description": "The robot is not holding
+      the X1 and the X1 is available to be picked", "conditions": {"holding(robot,
+      X1)": false, "X1_accessible": true}}, "picking_state": {"description": "The
+      robot is in the process of reaching for and grasping the X1", "conditions":
+      {"holding(robot, X1)": false, "robot_reaching_for_X1": true, "X1_accessible":
+      true}}, "holding_state": {"description": "The robot is successfully holding
+      the X1", "conditions": {"holding(robot, X1)": true, "X1_accessible": false}}},
+      "transitions": [{"from": "initial_state", "to": "picking_state", "action": "robot
+      initiates pick action toward X1"}, {"from": "picking_state", "to": "holding_state",
+      "action": "robot grasps X1 successfully"}, {"from": "picking_state", "to": "initial_state",
+      "action": "robot fails to grasp X1 and retracts"}, {"from": "holding_state",
+      "to": "initial_state", "action": "robot releases or places down the X1"}]}'
+    episode_summary: '{"states": {"initial_state": {"description": "The robot is not
+      holding the X1 and is not in front of the X1", "robot_holding_X1": false, "robot_in_front_of_X1":
+      false}, "approaching_state": {"description": "The robot is moving towards the
+      X1 but is not yet in front of it", "robot_holding_X1": false, "robot_in_front_of_X1":
+      false}, "ready_to_pick_state": {"description": "The robot is in front of the
+      X1 and is ready to pick it up", "robot_holding_X1": false, "robot_in_front_of_X1":
+      true}, "picking_state": {"description": "The robot is in the process of picking
+      up the X1", "robot_holding_X1": false, "robot_in_front_of_X1": true}, "holding_state":
+      {"description": "The robot is in front of the X1 and is holding the X1", "robot_holding_X1":
+      true, "robot_in_front_of_X1": true}}, "transitions": [{"from": "initial_state",
+      "to": "approaching_state", "action": "start_moving_towards_X1"}, {"from": "approaching_state",
+      "to": "ready_to_pick_state", "action": "arrive_in_front_of_X1"}, {"from": "ready_to_pick_state",
+      "to": "picking_state", "action": "initiate_pick"}, {"from": "picking_state",
+      "to": "holding_state", "action": "grasp_X1"}, {"from": "holding_state", "to":
+      "initial_state", "action": "release_X1"}, {"from": "approaching_state", "to":
+      "initial_state", "action": "abort_approach"}, {"from": "ready_to_pick_state",
+      "to": "approaching_state", "action": "move_away_from_X1"}, {"from": "picking_state",
+      "to": "ready_to_pick_state", "action": "abort_pick"}]}'
+  gemma:
+    episode_ltl: '{"states": {"initial_state": {"description": "The robot has not
+      yet moved towards the X1 and is not holding it", "conditions": {"inFrontOf(robot,
+      X1)": false, "holding(robot, X1)": false}}, "approaching_X1": {"description":
+      "The robot is in the process of moving towards the X1 but has not yet reached
+      it", "conditions": {"inFrontOf(robot, X1)": false, "holding(robot, X1)": false}},
+      "in_front_of_X1": {"description": "The robot is positioned in front of the X1
+      but has not yet picked it up", "conditions": {"inFrontOf(robot, X1)": true,
+      "holding(robot, X1)": false}}, "picking_X1": {"description": "The robot is in
+      the process of picking up the X1 while in front of it", "conditions": {"inFrontOf(robot,
+      X1)": true, "holding(robot, X1)": false}}, "holding_X1": {"description": "The
+      robot is holding the X1 and the task is complete", "conditions": {"inFrontOf(robot,
+      X1)": true, "holding(robot, X1)": true}}}, "transitions": [{"from": "initial_state",
+      "to": "approaching_X1", "action": "robot starts moving towards the X1"}, {"from":
+      "approaching_X1", "to": "in_front_of_X1", "action": "robot reaches the position
+      in front of the X1"}, {"from": "in_front_of_X1", "to": "picking_X1", "action":
+      "robot initiates the picking action"}, {"from": "picking_X1", "to": "holding_X1",
+      "action": "robot successfully grasps and holds the X1"}, {"from": "initial_state",
+      "to": "in_front_of_X1", "action": "robot moves directly to the position in front
+      of the X1"}, {"from": "in_front_of_X1", "to": "holding_X1", "action": "robot
+      picks up the X1 immediately"}]}'
+    episode_summary: '{"states": {"approach_state": {"conditions": ["inFrontOf(robot,
+      X1)"], "description": "The robot is positioned in front of the X1"}, "holding_state":
+      {"conditions": ["inFrontOf(robot, X1)", "holding(robot, X1)"], "description":
+      "The robot is in front of the X1 and holding it"}, "initial_state": {"conditions":
+      [], "description": "The initial state before any action is taken"}, "task_complete_state":
+      {"conditions": ["holding(robot, X1)"], "description": "The robot is holding
+      the X1 and the task is complete"}}, "transitions": [{"from": "initial_state",
+      "to": "approach_state", "action": "move robot in front of X1", "condition":
+      "inFrontOf(robot, X1) becomes true"}, {"from": "approach_state", "to": "holding_state",
+      "action": "robot picks up the X1", "condition": "holding(robot, X1) becomes
+      true while inFrontOf(robot, X1) holds"}, {"from": "holding_state", "to": "task_complete_state",
+      "action": "robot completes pick task", "condition": "holding(robot, X1) remains
+      true"}]}'
+place-X1:
+  claude:
+    episode_ltl: '{"states": {"holding_X1": {"conditions": ["holding(robot, X1)"],
+      "description": "The robot is holding the X1 and has not yet placed it"}, "placed_on_table":
+      {"conditions": ["on(X1, table)", "not holding(robot, X1)"], "description": "The
+      X1 has been placed on the table and the robot is no longer holding it"}, "placed_on_counter":
+      {"conditions": ["on(X1, counter)", "not holding(robot, X1)"], "description":
+      "The X1 has been placed on the counter and the robot is no longer holding it"}},
+      "transitions": [{"from": "holding_X1", "to": "placed_on_table", "action": "place(robot,
+      X1, table)", "description": "The robot places the X1 on the table"}, {"from":
+      "holding_X1", "to": "placed_on_counter", "action": "place(robot, X1, counter)",
+      "description": "The robot places the X1 on the counter"}]}'
+    episode_summary: '{"states": {"initiating_placement": {"conditions": {"holding":
+      [("robot", "X1")], "above": [("X1", "surface")], "inFrontOf": [("robot", "surface")]}},
+      "moving_to_target": {"conditions": {"holding": [("robot", "X1")], "above": [("X1",
+      "surface")], "inFrontOf": [("robot", "surface")]}}, "placing_X1": {"conditions":
+      {"holding": [("robot", "X1")], "above": [("X1", "surface")], "inFrontOf": [("robot",
+      "surface")]}}, "placement_complete": {"conditions": {"holding": [], "above":
+      [], "on": [("X1", "surface")], "inFrontOf": [("robot", "surface")]}}}, "transitions":
+      [{"from": "initiating_placement", "to": "moving_to_target", "condition": "robot
+      begins moving X1 toward target placement location"}, {"from": "moving_to_target",
+      "to": "placing_X1", "condition": "X1 reaches target placement location above
+      surface"}, {"from": "placing_X1", "to": "placement_complete", "condition": "robot
+      releases X1 onto surface"}]}'
+  deepseek:
+    episode_ltl: '{ "holding_X1": { "conditions": { "holding": [["robot", "X1"]] },
+      "description": "The robot is holding the X1 and has not yet placed it" }, "X1_placed_on_table":
+      { "conditions": { "on": [["X1", "table"]], "holding": [] }, "description": "The
+      X1 has been placed on the table" }, "X1_placed_on_counter": { "conditions":
+      { "on": [["X1", "counter"]], "holding": [] }, "description": "The X1 has been
+      placed on the counter" }, "X1_placed_on_blue_surface": { "conditions": { "on":
+      [["X1", "blue_surface"]], "holding": [] }, "description": "The X1 has been placed
+      on the blue surface" }, "X1_placed_on_black_cylinder": { "conditions": { "on":
+      [["X1", "black_cylinder"]], "holding": [] }, "description": "The X1 has been
+      placed on the black cylinder" }, "X1_placed_on_blackCylinder": { "conditions":
+      { "on": [["X1", "blackCylinder"]], "holding": [] }, "description": "The X1 has
+      been placed on the blackCylinder" }, "transitions": { "holding_X1": [ "X1_placed_on_table",
+      "X1_placed_on_counter", "X1_placed_on_blue_surface", "X1_placed_on_black_cylinder",
+      "X1_placed_on_blackCylinder" ], "X1_placed_on_table": [], "X1_placed_on_counter":
+      [], "X1_placed_on_blue_surface": [], "X1_placed_on_black_cylinder": [], "X1_placed_on_blackCylinder":
+      [] } }'
+    episode_summary: '{"states": {"holding_X1": {"description": "The robot is holding
+      the X1.", "conditions": {"robot_holds_X1": true, "X1_placed": false}}}, "transitions":
+      [{"from": "holding_X1", "to": "X1_placed", "action": "place the X1"}]}'
+  gemma:
+    episode_ltl: '{"holding_X1": {"conditions": ["holding(robot, X1)"], "description":
+      "The robot is holding the X1 and has not yet placed it"}, "X1_placed": {"conditions":
+      ["on(X1, surface)"], "description": "The X1 has been placed on the surface and
+      is no longer held by the robot"}, "transitions": [{"from": "holding_X1", "to":
+      "X1_placed", "action": "place(robot, X1, surface)", "description": "The robot
+      places the X1 onto the surface"}]}'
+    episode_summary: '{"states": {"holding_X1": {"conditions": ["holding(robot, X1)",
+      "not on(X1, surface)"], "description": "The robot is holding the X1 and the
+      X1 has not yet been placed on the surface"}, "placing_X1": {"conditions": ["holding(robot,
+      X1)", "on(X1, surface)"], "description": "The robot is in the process of placing
+      the X1 and the X1 is making contact with the surface"}, "X1_placed": {"conditions":
+      ["not holding(robot, X1)", "on(X1, surface)"], "description": "The robot has
+      successfully placed the X1 on the surface and is no longer holding it"}, "task_failed":
+      {"conditions": ["not holding(robot, X1)", "not on(X1, surface)"], "description":
+      "The robot has dropped or released the X1 before it was placed on the surface"}},
+      "transitions": {"holding_X1": {"to_placing_X1": {"trigger": "X1 reaches surface
+      while robot is still holding it", "resulting_state": "placing_X1"}, "to_task_failed":
+      {"trigger": "robot releases X1 before it reaches the surface", "resulting_state":
+      "task_failed"}}, "placing_X1": {"to_X1_placed": {"trigger": "robot releases
+      X1 while it is on the surface", "resulting_state": "X1_placed"}, "to_holding_X1":
+      {"trigger": "robot lifts X1 back up from surface", "resulting_state": "holding_X1"}},
+      "X1_placed": {"terminal": true, "description": "Task successfully completed,
+      no further transitions required"}, "task_failed": {"terminal": true, "description":
+      "Task failed, no further transitions required"}}}'
+place-X1-in-X2:
+  claude:
+    episode_ltl: '{"states": {"ApproachingSink": {"conditions": {"holding(robot, X1)":
+      true, "inFrontOf(robot, X2)": false}, "description": "Robot is holding the X1
+      and moving toward the X2 but has not yet arrived in front of it"}, "InFrontOfSink":
+      {"conditions": {"holding(robot, X1)": true, "inFrontOf(robot, X2)": true, "above(X1,
+      X2)": false, "in(X1, X2)": false}, "description": "Robot is holding the X1 and
+      is in front of the X2 but has not yet positioned the X1 above the X2"}, "SpoonAboveSink":
+      {"conditions": {"holding(robot, X1)": true, "inFrontOf(robot, X2)": true, "above(X1,
+      X2)": true, "in(X1, X2)": false}, "description": "Robot is holding the X1, is
+      in front of the X2, and has positioned the X1 above the X2 ready to release"},
+      "SpoonInSink": {"conditions": {"holding(robot, X1)": false, "inFrontOf(robot,
+      X2)": true, "above(X1, X2)": false, "in(X1, X2)": true}, "description": "The
+      X1 has been released and is now inside the X2, task is complete"}}, "transitions":
+      [{"from": "ApproachingSink", "to": "InFrontOfSink", "trigger": "Robot arrives
+      in front of the X2 while holding the X1"}, {"from": "InFrontOfSink", "to": "SpoonAboveSink",
+      "trigger": "Robot raises and positions the X1 above the X2 while remaining in
+      front of it"}, {"from": "SpoonAboveSink", "to": "SpoonInSink", "trigger": "Robot
+      releases the X1 so it falls into the X2"}, {"from": "ApproachingSink", "to":
+      "SpoonAboveSink", "trigger": "Robot arrives in front of the X2 and immediately
+      positions X1 above it"}, {"from": "InFrontOfSink", "to": "SpoonInSink", "trigger":
+      "Robot directly places X1 into X2 without explicitly passing through above position"}]}'
+    episode_summary: '{ "initial_state": { "name": "holding_X1_approaching_X2", "conditions":
+      [ "holding(robot, X1)", "not inFrontOf(robot, X2)", "not above(X1, X2)" ] },
+      "preparation_state": { "name": "holding_X1_in_front_of_X2", "conditions": [
+      "holding(robot, X1)", "inFrontOf(robot, X2)", "not above(X1, X2)" ] }, "execution_state":
+      { "name": "placing_X1_above_X2", "conditions": [ "holding(robot, X1)", "inFrontOf(robot,
+      X2)", "above(X1, X2)" ] }, "final_state": { "name": "X1_placed_in_X2", "conditions":
+      [ "not holding(robot, X1)", "inFrontOf(robot, X2)", "above(X1, X2)", "in(X1,
+      X2)" ] }, "transitions": [ { "from": "holding_X1_approaching_X2", "to": "holding_X1_in_front_of_X2",
+      "action": "move_to_X2", "preconditions": [ "holding(robot, X1)", "not inFrontOf(robot,
+      X2)" ], "postconditions": [ "holding(robot, X1)", "inFrontOf(robot, X2)" ] },
+      { "from": "holding_X1_in_front_of_X2", "to": "placing_X1_above_X2", "action":
+      "lift_X1_over_X2", "preconditions": [ "holding(robot, X1)", "inFrontOf(robot,
+      X2)", "not above(X1, X2)" ], "postconditions": [ "holding(robot, X1)", "inFrontOf(robot,
+      X2)", "above(X1, X2)" ] }, { "from": "placing_X1_above_X2", "to": "X1_placed_in_X2",
+      "action": "release_X1", "preconditions": [ "holding(robot, X1)", "inFrontOf(robot,
+      X2)", "above(X1, X2)" ], "postconditions": [ "not holding(robot, X1)", "inFrontOf(robot,
+      X2)", "above(X1, X2)", "in(X1, X2)" ] } ] }'
+  deepseek:
+    episode_ltl: '{"states": {"holding_X1": {"description": "Robot is holding the
+      X1 and the X1 has not yet been placed in the X2", "conditions": ["holding(robot,
+      X1)", "not in(X1, X2)"]}, "placing_X1": {"description": "Robot is in the process
+      of moving the X1 toward the X2 while still holding it", "conditions": ["holding(robot,
+      X1)", "near(robot, X2)"]}, "X1_in_X2": {"description": "The X1 has been placed
+      in the X2 and the robot is no longer holding it", "conditions": ["not holding(robot,
+      X1)", "in(X1, X2)"]}}, "transitions": [{"from": "holding_X1", "to": "placing_X1",
+      "action": "robot moves toward X2 while holding X1", "trigger": "near(robot,
+      X2)"}, {"from": "placing_X1", "to": "X1_in_X2", "action": "robot releases X1
+      into X2", "trigger": "release(robot, X1) and in(X1, X2)"}, {"from": "holding_X1",
+      "to": "X1_in_X2", "action": "robot directly places X1 in X2", "trigger": "in(X1,
+      X2) and not holding(robot, X1)"}]}'
+    episode_summary: '{"states": {"initial_state": {"description": "The robot is holding
+      the X1 and is positioned in front of the X2", "conditions": {"robot_holding_X1":
+      true, "robot_in_front_of_X2": true, "X1_in_X2": false}}, "releasing_X1": {"description":
+      "The robot is in the process of releasing the X1 into the X2", "conditions":
+      {"robot_holding_X1": true, "robot_in_front_of_X2": true, "X1_in_X2": false,
+      "robot_releasing_X1": true}}, "final_state": {"description": "The robot has
+      successfully placed the X1 in the X2 and is no longer holding it", "conditions":
+      {"robot_holding_X1": false, "robot_in_front_of_X2": true, "X1_in_X2": true,
+      "robot_releasing_X1": false}}}, "transitions": [{"from": "initial_state", "to":
+      "releasing_X1", "action": "robot_initiates_release", "preconditions": {"robot_holding_X1":
+      true, "robot_in_front_of_X2": true}}, {"from": "releasing_X1", "to": "final_state",
+      "action": "robot_completes_release", "preconditions": {"robot_holding_X1": true,
+      "robot_in_front_of_X2": true, "robot_releasing_X1": true}, "postconditions":
+      {"robot_holding_X1": false, "X1_in_X2": true, "robot_releasing_X1": false}}]}'
+  gemma:
+    episode_ltl: '{ "InitialApproach": { "conditions": { "holding": [("robot", "X1")],
+      "inFrontOf": [("robot", "X2")] } }, "AboveX2": { "conditions": { "holding":
+      [("robot", "X1")], "above": [("X1", "X2")] } }, "SpoonPlaced": { "conditions":
+      { "in": [("X1", "X2")] } }, "transitions": [ {"from": "InitialApproach", "to":
+      "AboveX2"}, {"from": "Aboveink", "to": "SpoonPlaced"} ] }'
+    episode_summary: '{"states": {"initial_state": {"conditions": ["holding(robot,
+      X1)"], "description": "The robot is holding the X1 before any movement begins"},
+      "approaching_X2": {"conditions": ["holding(robot, X1)", "inFrontOf(robot, X2)"],
+      "description": "The robot is holding the X1 and has moved in front of the X2"},
+      "positioning_over_X2": {"conditions": ["holding(robot, X1)", "inFrontOf(robot,
+      X2)", "above(X1, X2)"], "description": "The robot is holding the X1, is in front
+      of the X2, and the X1 is positioned above the X2"}, "releasing_X1": {"conditions":
+      ["inFrontOf(robot, X2)", "above(X1, X2)", "not holding(robot, X1)"], "description":
+      "The robot has released the X1 while it is above the X2"}, "final_state": {"conditions":
+      ["inSink(X1)", "not holding(robot, X1)"], "description": "The X1 has been successfully
+      placed in the X2 and the robot is no longer holding it"}}, "transitions": [{"from":
+      "initial_state", "to": "approaching_X2", "action": "move_to_X2", "description":
+      "The robot moves to be in front of the X2 while holding the X1"}, {"from": "approaching_X2",
+      "to": "positioning_over_X2", "action": "raise_X1_above_X2", "description": "The
+      robot raises the X1 so that it is positioned above the X2"}, {"from": "positioning_over_X2",
+      "to": "releasing_X1", "action": "release_X1", "description": "The robot releases
+      the X1 while it is above the X2"}, {"from": "releasing_X1", "to": "final_state",
+      "action": "X1_lands_in_X2", "description": "The X1 falls and lands in the X2
+      completing the task"}]}'

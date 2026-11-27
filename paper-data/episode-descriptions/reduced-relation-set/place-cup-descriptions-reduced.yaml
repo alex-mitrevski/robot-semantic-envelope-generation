@@ -1,0 +1,1425 @@
+place-cup-ep0:
+- - 89
+  - The robot is likely moving towards the center of the table, possibly to place
+    the cup it is holding down. It may be using its sensors to ensure the cup is positioned
+    correctly relative to other objects on the table.
+- - 90
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 91
+  - The robot is likely moving towards the center of the table, possibly to place
+    the cup it is holding down. It may be considering the placement of the cup relative
+    to other objects on the table, such as the blocks or the small rectangular object.
+- - 92
+  - The robot is holding the cup in its hand, positioned in front of the cup on the
+    table.
+- - 93
+  - The robot is holding the cup and positioning it on the table or another flat surface.
+- - 94
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 95
+  - The robot is holding the cup and moving towards the table, likely preparing to
+    place it down. It is positioned such that it is in front of the cup, indicating
+    it is approaching from the side.
+- - 96
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 97
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 98
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 99
+  - The robot is holding the cup and placing it on the table or another flat surface.
+- - 100
+  - The robot is likely holding the cup and positioning it either on top of another
+    object or onto the table itself.
+- - 101
+  - The robot is holding the cup and moving towards the blue surface, likely preparing
+    to place it down.
+- - 102
+  - The robot is holding the cup and moving towards the blue surface, likely preparing
+    to place it down.
+- - 103
+  - The robot is holding the cup and placing it on the blue surface.
+- - 104
+  - The robot is holding the cup and appears to be placing it onto the table.
+- - 105
+  - The robot is holding the cup and positioning it above the blue surface, likely
+    preparing to place it down or pick it up again.
+- - 106
+  - The robot is holding the cup and positioning it above the counter, likely preparing
+    to place it down.
+- - 107
+  - The robot is holding the cup and appears to be in the process of placing it onto
+    the counter.
+- - 108
+  - The robot is holding the cup and positioning it for placement on the counter or
+    table surface.
+- - 109
+  - The robot is holding the cup and positioning it on the counter or table surface.
+- - 110
+  - The robot is holding the cup and moving towards the counter, likely preparing
+    to place it down.
+- - 111
+  - The robot is holding the cup and moving towards the counter or table surface,
+    likely preparing to place it down.
+- - 112
+  - The robot is holding the cup and moving towards the counter or table surface,
+    likely preparing to place it down.
+- - 113
+  - The robot is holding the cup and moving towards the counter or table surface,
+    likely preparing to place it down.
+- - 114
+  - The robot is holding the cup in its hand and is moving towards the left side of
+    the counter, likely preparing to place the cup there.
+- - 115
+  - The robot is holding the cup and moving towards the left side of the counter,
+    likely preparing to place the cup down or move it closer to the cup already on
+    the counter.
+- - 116
+  - The robot is holding the cup in its hand and is positioned in front of the cup
+    on the table.
+- - 117
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the counter.
+place-cup-ep1:
+- - 66
+  - The robot is holding the cup above the table, preparing to place it down.
+- - 67
+  - The robot is holding the cup and appears to be placing it on the table. The robot's
+    hand is positioned over the cup, and its arm is extended towards the table, indicating
+    movement towards the table.
+- - 68
+  - The robot is holding the cup and appears to be placing it on the table. This can
+    be described as "holding(x, y)" where x is the robot and y is the cup. Additionally,
+    the robot's arm is likely moving towards the table, which can be described as
+    "inFrontOf(x, y)" where x is the robot and y is the table.
+- - 69
+  - The robot is holding a cup and appears to be placing it on the table. The robot's
+    hand is positioned over the cup, suggesting that it is either about to place the
+    cup down or has just picked it up from the table. The robot's arm is extended
+    towards the table, indicating an action related to the placement of the cup.
+- - 70
+  - The robot is holding the cup and appears to be placing it on the counter or table.
+    This can be described using the relation "holding(x, y)" where x is the robot
+    and y is the cup.
+- - 71
+  - The robot is holding the cup and appears to be placing it on the counter or table.
+    The robot's hand is positioned over the cup, suggesting it is either about to
+    place it down or has just picked it up. The robot's arm is extended towards the
+    cup, indicating an action involving the cup.
+- - 72
+  - The robot is holding a cup and appears to be placing it on the table. The robot's
+    arm is positioned above the table, suggesting an intention to place the cup there.
+- - 73
+  - The robot is holding the cup in its gripper and appears to be moving it towards
+    the table. It is likely placing the cup down or moving it closer to another object
+    on the table.
+- - 74
+  - The robot is holding the cup in its gripper and moving it towards the left side
+    of the table.
+- - 75
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the scene, likely preparing to place the cup on the table or another surface.
+- - 76
+  - The robot is holding the cup and appears to be placing it on the table. This can
+    be described as "holding(x, y)" where x is the robot and y is the cup. Additionally,
+    the robot might also be using "on(x, y)" if it is placing the cup on the table.
+- - 77
+  - The robot is holding the cup in its gripper and moving it towards the left side
+    of the table.
+- - 78
+  - The robot is holding the cup in its gripper and moving it towards the left side
+    of the table.
+- - 79
+  - The robot is holding the cup in its gripper and is positioned in front of it on
+    the table. The robot is likely preparing to place the cup on the table or another
+    surface.
+- - 80
+  - The robot is holding the cup in its gripper, positioned in front of the cup it
+    is trying to place. The robot's gripper is oriented towards the cup, indicating
+    it is either about to pick it up or is in the process of placing it.
+- - 81
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the image, likely preparing to place the cup on the table or another surface.
+- - 82
+  - The robot is holding the cup in its hand and is positioned in front of the cup
+    on the table.
+- - 83
+  - The robot is holding the cup in its gripper and is positioned in front of the
+    cup on the table. It is likely preparing to place the cup on the table by moving
+    it from its current position to the table surface.
+- - 84
+  - The robot is holding the cup and moving towards the cup on the table, likely preparing
+    to place it there.
+- - 85
+  - The robot is holding the cup and moving it towards the left side of the table.
+- - 86
+  - The robot is holding the cup and moving it towards the left side of the counter,
+    likely preparing to place it on the counter or near the edge.
+- - 87
+  - The robot is holding the cup and moving towards the left side of the table, likely
+    preparing to place it there.
+- - 88
+  - The robot is holding the cup and moving it towards the left side of the table.
+    It is likely preparing to place the cup on the table or another surface.
+- - 89
+  - The robot is holding the cup in its hand and is positioned above the cup on the
+    table. It appears to be moving towards the cup, possibly to place it down. The
+    robot's action involves holding the cup and positioning itself above the cup on
+    the table.
+- - 90
+  - The robot is holding the cup and appears to be placing it on the counter.
+- - 91
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 92
+  - The robot is holding the cup and moving it towards the left side of the table.
+- - 93
+  - The robot is holding the cup and appears to be in the process of placing it down,
+    possibly by moving towards or positioning itself near the cup.
+- - 94
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 95
+  - The robot is holding the cup and positioning it on the counter, using its arm
+    to adjust its placement.
+- - 96
+  - 'The robot is holding the cup and appears to be placing it onto the counter. This
+    can be described using the relations: holding(cup, robot), above(robot, cup),
+    on(counter, cup)'
+- - 97
+  - The robot is holding the cup and positioning it for placement on the blue surface.
+    It seems to be using its holding capability to ensure the cup is correctly oriented
+    before placing it down.
+- - 98
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 99
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 100
+  - The robot is holding the cup and moving towards the counter or table surface,
+    likely preparing to place it down or adjust its position.
+- - 101
+  - The robot is holding the cup in its hand and moving towards the left side of the
+    counter.
+- - 102
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 103
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 104
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 105
+  - The robot is holding the cup and moving it towards the left side of the counter,
+    possibly preparing to place it down or near the edge.
+- - 106
+  - The robot is holding the cup and positioning it on a surface or another object,
+    likely to ensure it sits correctly or aligns with another item.
+- - 107
+  - The robot is holding the cup and positioning it in front of another object on
+    the counter.
+- - 108
+  - The robot is holding the cup and positioning it for placement on the surface or
+    another object.
+place-cup-ep2:
+- - 50
+  - The robot is holding the cup and is in the process of placing it onto the table.
+    This can be described as "holding(x, y)" where x is the robot and y is the cup.
+- - 51
+  - The robot is in front of the cup, possibly preparing to place it down or having
+    just picked it up from the table.
+- - 52
+  - The robot is holding the cup and positioning it above the existing cup on the
+    counter.
+- - 53
+  - The robot is holding the cup and positioning it in front of the table or another
+    flat surface where it intends to place the cup.
+- - 54
+  - The robot is holding the cup and positioning it above the table, preparing to
+    place it down.
+- - 55
+  - The robot is in front of the cup, possibly preparing to place it down or having
+    just picked it up from the table.
+- - 56
+  - The robot is holding the cup and positioning it in front of the table or another
+    flat surface, likely preparing to place it down.
+- - 57
+  - The robot is holding the cup and positioning it in front of the other objects
+    on the table, possibly preparing to place it down.
+- - 58
+  - The robot is holding the cup and moving it towards the counter or table surface,
+    likely preparing to place it there. It is using its gripper to grasp the cup and
+    guide it into position.
+- - 59
+  - The robot is holding the cup and moving it towards the counter, likely preparing
+    to place it down. It is positioned such that it is in front of the cup it is holding,
+    suggesting it is approaching from the side or back.
+- - 60
+  - The robot is holding the cup and appears to be placing it on the table. This can
+    be described as "holding(x, y)" where x is the robot and y is the cup. Additionally,
+    the robot's position suggests it might also be using "inFrontOf(x, y)" where x
+    is the robot and y is the table, indicating the robot is in front of the table
+    while performing this action.
+- - 61
+  - The robot is holding the cup and positioning it in front of or next to another
+    object, likely preparing to place it down.
+- - 62
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 63
+  - The robot is holding the cup and positioning it, likely preparing to place it
+    down or onto another surface. The exact placement will depend on the robot's programming
+    and the specific task it is performing.
+- - 64
+  - The robot is holding the cup and moving it towards the table, likely preparing
+    to place it down.
+- - 65
+  - The robot is holding the cup and moving towards the table, likely preparing to
+    place it down.
+- - 66
+  - The robot is holding the cup and appears to be placing it on the counter.
+- - 67
+  - The robot is holding the cup and appears to be placing it on the table. This can
+    be described as the robot having "holding" the cup and "inFrontOf" the cup on
+    the table.
+- - 68
+  - The robot is holding the cup and moving it towards the table, preparing to place
+    it down.
+- - 69
+  - The robot is holding the cup and moving it towards the counter, likely placing
+    it there.
+- - 70
+  - The robot is holding a cup in its left hand and appears to be moving towards the
+    left side of the image, possibly preparing to place the cup on the table or another
+    surface.
+- - 71
+  - The robot is holding a cup in its left hand and appears to be moving towards the
+    left side of the table, possibly preparing to place the cup there.
+- - 72
+  - The robot is holding a cup in its left hand and appears to be moving towards the
+    left side of the image, likely preparing to place the cup on the table or another
+    surface.
+- - 73
+  - The robot is holding the cup and appears to be placing it on the counter. This
+    can be described as the robot having the cup in its hand (holding(x, y)) and the
+    cup being placed on the counter (on(x, y)).
+- - 74
+  - The robot is holding the cup in its left hand and appears to be moving towards
+    the left side of the image, possibly preparing to place the cup on the table or
+    another surface.
+- - 75
+  - The robot is holding the cup and is likely in the process of placing it on the
+    table. The robot's hand is positioned over the cup, and its arm is extended towards
+    the table, indicating an action of placing or positioning the cup.
+- - 76
+  - The robot is holding the cup and appears to be placing it on the table. This can
+    be described as the robot having the cup in its hand (holding(x, y)) and positioning
+    it on the table (on(x, y)).
+- - 77
+  - The robot is holding a cup in its right hand and is moving towards the left side
+    of the table where another cup is placed. It seems to be preparing to place the
+    cup it is holding onto the other cup.
+- - 78
+  - The robot is holding the cup and is likely in the process of placing it on the
+    table. This can be described as "holding(x, y)" where x is the robot and y is
+    the cup. The robot's arm is extended towards the table, indicating an action of
+    placing or positioning the cup there.
+- - 79
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the scene, likely preparing to place the cup on the table or another surface.
+- - 80
+  - The robot is holding a cup in its right hand and appears to be moving towards
+    the left side of the image, likely preparing to place the cup on the table or
+    another surface.
+- - 81
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the image, likely preparing to place the cup on the table or another surface.
+- - 82
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the image, likely preparing to place the cup on the table or another surface.
+- - 83
+  - The robot is holding the cup and moving it towards the left side of the table.
+- - 84
+  - The robot is holding the cup and positioning it in front of another object, likely
+    preparing to place it down. This involves the robot using its gripper to ensure
+    the cup is correctly oriented before placing it.
+- - 85
+  - The robot is holding the cup and moving towards the left side of the counter,
+    likely preparing to place the cup there.
+- - 86
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the scene, likely preparing to place the cup on the table or another surface.
+- - 87
+  - The robot is holding the cup in its gripper and is positioned in front of the
+    cup, likely preparing to place it down.
+- - 88
+  - The robot is holding the cup in its right hand and moving it towards the left
+    side of the counter.
+- - 89
+  - The robot is holding the cup and moving towards the counter or table surface,
+    preparing to place the cup down. This involves the robot using its gripper to
+    grasp the cup and then positioning it appropriately on the surface.
+- - 90
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the counter where the cup is placed. It is likely preparing to place the
+    cup on the counter.
+- - 91
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the counter where the cup is placed. It appears to be preparing to place
+    the cup on the counter.
+- - 92
+  - The robot is holding the cup in its gripper and moving it towards the left side
+    of the counter.
+- - 93
+  - The robot is holding the cup and moving it towards the counter, preparing to place
+    it there.
+- - 94
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 95
+  - The robot is holding the cup in its right hand and moving it towards the left
+    side of the counter.
+- - 96
+  - The robot is holding the cup and moving towards the left side of the counter.
+- - 97
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 98
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 99
+  - The robot is likely performing an action such as "holding" the cup and then "inFrontOf"
+    the cup to the desired location where it intends to place the cup.
+- - 100
+  - The robot is holding the cup and moving towards the blue surface, likely aiming
+    to place it there. It is positioned such that it is in front of the cup and appears
+    to be adjusting its grip or positioning to ensure the cup is placed correctly
+    on the surface.
+- - 101
+  - The robot is likely moving towards the cup it is holding, preparing to place it
+    on the counter or table surface.
+- - 102
+  - The robot is holding the cup and moving towards the countertop, likely preparing
+    to place it down.
+- - 103
+  - The robot is holding the cup and moving towards the left side of the counter,
+    possibly preparing to place the cup there.
+- - 104
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 105
+  - The robot is holding the cup in its hand and appears to be positioning itself
+    near the edge of the counter or table, likely preparing to place the cup down.
+- - 106
+  - The robot is holding the cup and moving it towards the counter or table surface,
+    likely preparing to place it down.
+- - 107
+  - The robot is holding the cup in its hand and is positioned in front of the cup
+    on the counter.
+- - 108
+  - The robot is holding the cup in its hand and is positioned in front of the cup
+    on the counter.
+- - 109
+  - The robot is holding the cup in its hand and is positioned in front of the cup
+    on the counter.
+- - 110
+  - The robot is holding the cup in its right hand and appears to be moving towards
+    the left side of the scene, likely preparing to place the cup on the table or
+    another surface.
+place-cup-ep3:
+- - 82
+  - The robot is holding the cup and is likely in the process of placing it on the
+    counter. The robot's hand is positioned over the cup, and its arm is extended
+    towards the counter, indicating an action of placing or positioning the cup.
+- - 83
+  - The robot is holding the cup and appears to be placing it on the table. The robot's
+    arm is above the cup, and its hand is near the bottom of the cup, suggesting it
+    is in the process of placing it down.
+- - 84
+  - The robot is holding the cup and moving it towards the counter, likely placing
+    it there.
+- - 85
+  - The robot is holding a cup and moving it towards the left side of the table.
+- - 86
+  - The robot is likely moving towards the table or another flat surface to place
+    the cup it is holding.
+- - 87
+  - The robot is holding the cup and is in the process of placing it on the counter.
+- - 88
+  - The robot is holding the cup and appears to be placing it on the table. This can
+    be described as "holding" the cup and "on" the table.
+- - 89
+  - The robot is holding the cup and appears to be placing it on the counter.
+- - 90
+  - The robot is holding a cup above a container labeled "b".
+- - 91
+  - The robot is holding a cup in its hand and moving it towards the table or another
+    surface, using the "holding" relation to indicate this action.
+- - 92
+  - The robot is holding the cup and is in the process of placing it on the counter.
+- - 93
+  - The robot is holding the cup and placing it on the counter.
+- - 94
+  - The robot is holding the cup in its left hand and appears to be moving towards
+    the left side of the image, likely preparing to place the cup on the table or
+    another surface.
+- - 95
+  - The robot is holding the cup and appears to be placing it on the table. This can
+    be described as the robot having the cup in its hand (holding(x, y)) and positioning
+    it above the table surface (above(x, y)).
+- - 96
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the scene, likely preparing to place the cup on the table or another surface.
+- - 97
+  - The robot is holding a cup in its right hand and is moving towards the left side
+    of the table, possibly preparing to place the cup there.
+- - 98
+  - The robot is holding a cup in its left hand and is moving towards the cup on the
+    counter. It appears to be preparing to place the cup in front of it or on top
+    of another object.
+- - 99
+  - The robot is holding the cup and appears to be placing it on the table. This can
+    be described as the robot having the cup in its hand (holding(x, y)) and positioning
+    it above the table (above(x, y)).
+- - 100
+  - The robot is holding the cup in its hand and is moving it towards the table, likely
+    preparing to place the cup down. The robot's position and orientation suggest
+    it is facing the table, indicating an intention to place the cup there.
+- - 101
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the scene, likely preparing to place the cup on the table or another surface.
+- - 102
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the table, likely preparing to place the cup there.
+- - 103
+  - The robot is holding the cup in its gripper and appears to be moving towards the
+    cup, likely preparing to place it down or perform some action involving the cup.
+    The robot is positioned in front of the cup.
+- - 104
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the image, likely preparing to place the cup on the table or another surface.
+- - 105
+  - The robot is holding the cup in its gripper and appears to be moving towards the
+    left side of the table, possibly preparing to place the cup there.
+- - 106
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the image, likely preparing to place the cup on the table or another surface.
+- - 107
+  - The robot is holding the cup above the counter, preparing to place it down.
+- - 108
+  - The robot is holding a cup in its right hand and appears to be moving towards
+    the left side of the image, likely preparing to place the cup on the table or
+    another surface.
+- - 109
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the image.
+- - 110
+  - The robot is holding the cup in its right hand and appears to be moving towards
+    the left side of the counter, possibly preparing to place the cup on the counter
+    or near the book.
+- - 111
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 112
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the image, likely preparing to place the cup on the table or another surface.
+- - 113
+  - The robot is holding the cup and moving it towards the left side of the table.
+- - 114
+  - The robot is holding the cup and positioning it for placement on the counter or
+    table surface.
+- - 115
+  - The robot is holding the cup in its right hand and appears to be moving towards
+    the left side of the counter, likely intending to place the cup next to an object
+    on the shelf.
+- - 116
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the counter where the cup is placed.
+- - 117
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the counter where the cup is placed.
+- - 118
+  - The robot is holding the cup and moving towards the left side of the counter,
+    likely intending to place it on the counter or near the stack of books.
+- - 119
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 120
+  - The robot is holding the cup in its hand and is moving towards the left side of
+    the counter, likely preparing to place the cup there.
+- - 121
+  - The robot is holding the cup in its hand and is positioned in front of the cup,
+    likely preparing to place it down or move it to another location.
+- - 122
+  - The robot is holding the cup and moving towards the left side of the counter,
+    likely preparing to place the cup there.
+- - 123
+  - The robot is holding the cup and moving towards the counter, preparing to place
+    it down.
+- - 124
+  - The robot is holding the cup in its hand and is positioned in front of the counter
+    or table where the cup is placed. It appears to be preparing to place the cup
+    down by moving it from its current position to the surface.
+place-cup-ep4:
+- - 74
+  - The robot is holding the cup and positioning it in front of another object, likely
+    preparing to place it down.
+- - 75
+  - The robot is holding the cup and positioning it in front of another object or
+    surface, possibly preparing to place it down.
+- - 76
+  - The robot is holding the cup and positioning it in front of another object or
+    surface, likely preparing to place it down.
+- - 77
+  - The robot is holding the cup and positioning it in front of another object, likely
+    preparing to place it down.
+- - 78
+  - The robot is holding the cup and positioning it in front of another object or
+    surface, possibly preparing to place it down.
+- - 79
+  - The robot is holding the cup and positioning it in front of another object or
+    surface, possibly preparing to place it down.
+- - 80
+  - The robot is holding the cup and positioning it in front of another object, likely
+    preparing to place it down.
+- - 81
+  - The robot is holding the cup and positioning it for placement, possibly onto another
+    surface or object in the scene.
+- - 82
+  - The robot is holding the cup and positioning it in front of or next to another
+    object, likely preparing to place it down.
+- - 83
+  - The robot is holding the cup and positioning it in front of another object on
+    the table.
+- - 84
+  - The robot is holding the cup and appears to be placing it onto the table. This
+    can be described as the robot having the cup in its hand (holding(x, y)) and then
+    moving the cup to the table (on(x, y)).
+- - 85
+  - The robot is holding the cup and positioning it on the table, possibly to align
+    it with other objects or to ensure it is placed correctly for further actions.
+- - 86
+  - The robot is holding the cup and placing it on the counter.
+- - 87
+  - The robot is holding the cup and positioning it on the blue surface, likely aiming
+    to place it in a specific location or onto an empty spot.
+- - 88
+  - The robot is holding the cup and appears to be placing it on the counter.
+- - 89
+  - The robot is holding the cup above the counter, preparing to place it down.
+- - 90
+  - The robot is holding the cup and positioning it in front of another surface or
+    object, likely preparing to place it there.
+- - 91
+  - The robot is holding the cup and is in the process of placing it on the table.
+    This can be described as "holding(x, y)" where x is the robot and y is the cup.
+    The robot's arm is above the cup, indicating it is about to place the cup down.
+- - 92
+  - The robot is holding the cup and is likely in the process of placing it on the
+    table. The robot's arm is above the cup, and its hand is in contact with the cup,
+    indicating an action of either picking up or setting down the cup.
+- - 93
+  - The robot is holding the cup and positioning it in front of another object, likely
+    preparing to place it down.
+- - 94
+  - The robot is holding the cup and positioning it on the table, possibly to align
+    it with other items or to ensure it is placed correctly among other objects.
+- - 95
+  - The robot is holding the cup and moving it towards a target location, likely intending
+    to place it down or align it with another object.
+- - 96
+  - The robot is holding the cup and moving it towards the center of the table, likely
+    placing it in front of or beside another object.
+- - 97
+  - The robot is holding the cup and moving it towards the left side of the table.
+- - 98
+  - The robot is holding the cup and moving it towards the left side of the table.
+- - 99
+  - The robot is holding the cup and positioning it in front of another object, likely
+    preparing to place it down.
+- - 100
+  - The robot is holding the cup and moving it towards the left side of the table.
+- - 101
+  - The robot is holding the cup in its gripper and moving it towards the left side
+    of the table.
+- - 102
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the table, likely preparing to place the cup there.
+- - 103
+  - The robot is holding the cup in its gripper and is positioned in front of the
+    cup it is trying to place. The robot's gripper is likely oriented towards the
+    cup, indicating it is preparing for an action involving the cup.
+- - 104
+  - The robot is holding the cup in its right hand and appears to be moving towards
+    the left side of the image, likely preparing to place the cup on the table or
+    another surface.
+- - 105
+  - The robot is holding the cup and positioning it in front of itself, likely preparing
+    to place it down or adjust its position.
+- - 106
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the table, likely preparing to place the cup there.
+- - 107
+  - The robot is holding the cup and positioning it in front of another object, likely
+    preparing to place it down.
+- - 108
+  - The robot is holding the cup and positioning it in front of another object or
+    surface, likely preparing to place it down.
+- - 109
+  - The robot is holding the cup and appears to be trying to place it in front of
+    it on the blue surface.
+- - 110
+  - The robot is holding the cup and moving towards the left side of the table, likely
+    preparing to place the cup there.
+- - 111
+  - The robot is holding the cup in its right hand and appears to be moving towards
+    the left side of the image, likely preparing to place the cup on the table or
+    another surface.
+- - 112
+  - The robot is holding the cup in its gripper and is moving towards the left side
+    of the image, likely preparing to place the cup on the table or another surface.
+- - 113
+  - The robot is likely moving towards the cup it is holding, possibly using its gripper
+    to grasp it. It may be preparing to place the cup onto another surface or object
+    on the table.
+- - 114
+  - The robot is holding the cup and positioning it for placement, likely by moving
+    it towards a target location such as a surface or another object.
+- - 115
+  - The robot is holding the cup in its gripper and moving it towards the left side
+    of the image, likely preparing to place it on the table or another surface to
+    the left.
+- - 116
+  - The robot is holding the cup in its gripper and moving it towards the left side
+    of the counter.
+- - 117
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 118
+  - The robot is holding the cup in its gripper and moving it towards the left side
+    of the counter.
+- - 119
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the image.
+- - 120
+  - The robot is holding the cup and appears to be placing it on the counter. It is
+    positioned such that it is moving towards the cup, likely using its gripper mechanism
+    to grasp and move the cup.
+- - 121
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the image.
+- - 122
+  - The robot is holding a cup and appears to be placing it on the counter. The robot's
+    hand is positioned over the cup, indicating it is either about to place the cup
+    down or has just picked it up from the counter.
+- - 123
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the counter, likely intending to place the cup in the empty space there.
+- - 124
+  - The robot is holding the cup and appears to be placing it on the counter.
+- - 125
+  - The robot is holding the cup above the counter, preparing to place it down.
+- - 126
+  - The robot is holding the cup in its right hand and is moving it towards the left
+    side of the counter. The robot's arm is extended forward, and the cup is positioned
+    in front of it.
+- - 127
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 128
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 129
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 130
+  - The robot is holding the cup in its right hand and is moving towards the left
+    side of the image.
+- - 131
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 132
+  - The robot is holding a cup and moving towards the left side of the counter, likely
+    preparing to place the cup on the counter or another surface to its left.
+- - 133
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 134
+  - The robot is holding the cup and moving it towards the counter, preparing to place
+    it there.
+- - 135
+  - The robot is holding the cup and moving towards the left side of the counter,
+    possibly to place it there.
+- - 136
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 137
+  - The robot is holding the cup in its hand and is positioned in front of the counter,
+    likely preparing to place the cup on the counter or another surface.
+- - 138
+  - The robot is holding the cup and moving it towards the counter to place it there.
+- - 139
+  - The robot is holding the cup in its hand and is moving towards the left side of
+    the counter.
+- - 140
+  - The robot is holding the cup and moving towards the counter, preparing to place
+    it down.
+place-cup-ep5:
+- - 28
+  - The robot is moving towards the cup, likely attempting to place it. It may be
+    using its sensors or vision system to determine the best position for placing
+    the cup.
+- - 29
+  - The robot is moving towards the cup, likely attempting to place it. It may be
+    using its sensors or vision system to determine the best position for placing
+    the cup, focusing on the cup as it moves.
+- - 30
+  - The robot is holding the cup and moving towards the black cylinder, likely intending
+    to place the cup onto the cylinder.
+- - 31
+  - The robot is holding the cup and placing it on the blue surface.
+- - 32
+  - The robot is holding the cup and appears to be moving towards the table or another
+    surface to place the cup down.
+- - 33
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 34
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 35
+  - The robot is holding the cup and moving towards the black cylinder, possibly preparing
+    to place the cup on top of or beside the cylinder.
+- - 36
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 37
+  - The robot is holding the cup and moving towards the black cylinder, preparing
+    to place the cup on top of it.
+- - 38
+  - The robot is holding the cup and moving towards the black cylinder, possibly preparing
+    to place the cup on top of or beside the cylinder.
+- - 39
+  - The robot is holding the cup and moving it towards the center of the table or
+    another flat surface where it can place the cup.
+- - 40
+  - The robot is likely moving towards the center of the table or countertop, possibly
+    to place the cup it is holding down. It may be using its holding capability to
+    keep the cup steady while positioning it accurately.
+- - 41
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 42
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 43
+  - The robot is holding the cup and moving it towards the table or another surface,
+    likely using its gripper to grasp and position the cup accurately.
+- - 44
+  - The robot is holding the cup and positioning it above the table or another flat
+    surface where it intends to place the cup.
+- - 45
+  - The robot is in front of the black cylinder, possibly preparing to place the cup
+    it is holding onto the cylinder.
+- - 46
+  - The robot is holding the cup and moving it towards a target location, possibly
+    to place it down.
+- - 47
+  - The robot is holding the cup and moving it towards a target location, possibly
+    to place it down.
+- - 48
+  - The robot is holding the cup and positioning it in front of another object or
+    surface, likely preparing to place it there.
+- - 49
+  - The robot is holding the cup and moving it towards the table or another surface,
+    likely to place it down or stack it on top of something else.
+- - 50
+  - The robot is holding the cup and moving it towards the table or another surface,
+    likely using its gripper to grasp and position the cup accurately.
+- - 51
+  - The robot is holding the cup and appears to be moving towards the table, likely
+    preparing to place the cup down.
+- - 52
+  - The robot is holding the cup and positioning itself to place it on the table.
+    It is likely trying to align itself with the cup for placement purposes.
+- - 53
+  - The robot is holding the cup and positioning it above the table or another flat
+    surface where it can be placed.
+- - 54
+  - The robot is holding the cup and positioning it above the table or another flat
+    surface where it can be placed.
+- - 55
+  - The robot is holding the cup and positioning it in front of itself, possibly preparing
+    to place it down on the table or another flat surface.
+- - 56
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 57
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 58
+  - The robot is holding the cup and appears to be moving towards the table or another
+    stable surface to place the cup down.
+- - 59
+  - The robot is holding the cup and moving it towards the black cylinder, likely
+    preparing to place the cup on top of it.
+- - 60
+  - The robot is holding the cup and moving towards it, likely intending to place
+    it down on the table or another surface.
+- - 61
+  - The robot is likely positioned to place the cup it is holding onto another surface
+    or object, possibly moving towards or positioning itself near the cup for placement.
+- - 62
+  - The robot is holding the cup and is likely preparing to place it on the table
+    or another surface.
+- - 63
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it onto the counter or table surface.
+- - 64
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it down or stabilizing it for placement.
+- - 65
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it onto the table or another surface.
+- - 66
+  - The robot is holding the cup and moving towards the counter to place it down.
+- - 67
+  - The robot is likely moving towards the cup, possibly to stabilize it or to ensure
+    proper positioning before placing it down on the counter or table surface.
+- - 68
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it onto the counter or table surface.
+- - 69
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it onto the table or another surface.
+- - 70
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it onto the counter or table surface.
+- - 71
+  - The robot is holding the cup and moving towards it, likely preparing to place
+    it down. It is positioned such that it can reach the cup, indicating it is in
+    front of or next to the cup.
+- - 72
+  - The robot is holding the cup and moving towards the counter, preparing to place
+    it down.
+- - 73
+  - The robot is holding the cup and appears to be placing it on the counter.
+- - 74
+  - The robot is holding the cup and moving it towards the left side of the counter.
+- - 75
+  - The robot is holding the cup and appears to be placing it on the counter or table.
+    It is positioned such that it is moving towards the cup, likely to place it down.
+place-cup-ep6:
+- - 68
+  - The robot is holding the cup and appears to be moving it towards the table, likely
+    preparing to place it there.
+- - 69
+  - The robot is likely in the process of placing the cup it is holding onto the surface.
+    It is positioned in front of the cup, suggesting it is moving towards it, possibly
+    to place it down or adjust its position.
+- - 70
+  - The robot is likely performing an action related to the cup, possibly placing
+    it down or picking it up from the table.
+- - 71
+  - The robot is in front of the cup, possibly preparing to place it down or having
+    just picked it up from the table.
+- - 72
+  - The robot is holding the cup and appears to be moving towards the table, likely
+    preparing to place the cup down or adjust its position.
+- - 73
+  - The robot is holding the cup and positioning it in front of another object, likely
+    preparing to place it down.
+- - 74
+  - The robot is holding the cup and appears to be in the process of placing it onto
+    the table. This can be inferred from the robot's arm position above the cup, indicating
+    either the act of placing the cup down or picking it up.
+- - 75
+  - The robot is holding the cup in its gripper and positioning it for placement.
+    The robot's gripper is above the cup, and its arm is extended towards the cup,
+    suggesting an action involving the cup.
+- - 76
+  - The robot is likely positioned to place the cup it is holding onto another surface
+    or object, possibly by moving towards or positioning itself near the cup.
+- - 77
+  - The robot is holding the cup and appears to be in the process of placing it onto
+    the table. This can be inferred from the robot's arm position above the cup, indicating
+    either the act of placing the cup down or picking it up.
+- - 78
+  - The robot is holding the cup and appears to be placing it onto the surface.
+- - 79
+  - The robot is in front of the cup, possibly preparing to place it down or having
+    just picked it up from the table.
+- - 80
+  - The robot is holding the cup and positioning it for placement on the surface or
+    another object.
+- - 81
+  - The robot is holding the cup and positioning it on the surface, likely using its
+    gripper mechanism to grasp and place the cup accurately.
+- - 82
+  - The robot is moving towards the cup, possibly to place it in front of or beside
+    it. It may be using its sensors to determine the optimal position for the cup.
+- - 83
+  - The robot is holding the cup and moving it towards the blue surface, likely preparing
+    to place it there.
+- - 84
+  - The robot is holding the cup and positioning it for placement on the surface or
+    another object.
+- - 85
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 86
+  - The robot is holding the cup and appears to be placing it onto the table. This
+    can be described as the robot having the holding relation (holding(x, y)) with
+    the cup and the robot being in front of the cup (inFrontOf(x, y)).
+- - 87
+  - The robot is holding the cup and moving towards the blue surface, likely preparing
+    to place the cup down.
+- - 88
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 89
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 90
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface. It is likely using its gripper to grasp the cup and then carefully
+    aligning it before placing it down.
+- - 91
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 92
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 93
+  - The robot is holding the cup and positioning it in front of itself, likely preparing
+    to place it down on the table or another surface.
+- - 94
+  - The robot is holding the cup and moving it towards the table or another surface,
+    likely to place it there or to perform another action involving the cup.
+- - 95
+  - The robot is likely moving towards the cup to place it on another surface or object.
+- - 96
+  - The robot is holding the cup and positioning it for placement, possibly by moving
+    it closer to another surface or object.
+- - 97
+  - The robot is holding the cup and positioning it in front of or on top of another
+    object or surface.
+- - 98
+  - The robot is holding the cup and moving it towards a target location, likely intending
+    to place it down.
+- - 99
+  - The robot is holding the cup and moving it towards the table or another surface,
+    likely to place it there.
+- - 100
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 101
+  - The robot is holding the cup and appears to be moving towards the table, likely
+    preparing to place the cup down. This suggests an action involving the robot's
+    arm reaching out to interact with the cup.
+- - 102
+  - The robot is holding the cup and appears to be moving towards the table, likely
+    preparing to place the cup down. This suggests an action involving the robot's
+    arm positioning itself over the cup, indicating it might be either picking up
+    the cup or positioning it for placement.
+- - 103
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 104
+  - The robot is holding the cup and positioning it in front of another surface or
+    object, likely preparing to place it there.
+- - 105
+  - The robot is likely moving towards the cup, possibly using its gripper mechanism
+    to grasp it, with the intention of placing it onto the table or another surface.
+- - 106
+  - The robot is holding the cup and positioning it in front of a stack of books,
+    likely preparing to place it on top of them.
+- - 107
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 108
+  - The robot is holding the cup and positioning it for placement on the surface or
+    another object.
+- - 109
+  - The robot is holding the cup and positioning it in front of a stack of books,
+    likely preparing to place it on top of them.
+- - 110
+  - The robot is holding the cup and positioning it in front of another object on
+    the table, possibly preparing to place it down.
+- - 111
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 112
+  - The robot is holding the cup and positioning it in front of itself, possibly preparing
+    to place it down on the table or another flat surface.
+- - 113
+  - The robot is likely moving towards the center of the table or another flat surface
+    to place the cup it is holding.
+- - 114
+  - The robot is holding the cup and appears to be in the process of placing it onto
+    the table. This can be inferred from the robot's arm position above the cup and
+    the typical actions robots perform when handling objects.
+- - 115
+  - The robot is holding the cup and appears to be in the process of placing it onto
+    the table. This can be inferred from the robot's arm position above the cup, indicating
+    either the act of placing the cup down or picking it up from the table.
+- - 116
+  - The robot is moving towards the cup, likely intending to place it on the table
+    or another surface.
+- - 117
+  - The robot is holding the cup and moving it towards the table, likely preparing
+    to place it down.
+- - 118
+  - The robot is holding the cup and positioning it towards the center of the workspace,
+    possibly preparing to place it down or onto another object.
+- - 119
+  - The robot is holding the cup and positioning it in front of other objects on the
+    table, possibly preparing to place it down.
+- - 120
+  - The robot is holding the cup and moving it towards the table, likely preparing
+    to place it down.
+- - 121
+  - The robot is in front of the black cup, possibly preparing to place or adjust
+    the cup it is holding.
+- - 122
+  - The robot is holding the cup and moving towards the counter, likely preparing
+    to place it down.
+- - 123
+  - The robot is moving towards the cup, possibly to place it on the counter or table
+    surface.
+- - 124
+  - The robot is in front of the cup you are holding, and it seems to be moving towards
+    the cup, possibly to place it in front of you or another object.
+- - 125
+  - The robot is holding the cup and moving it towards the table or another surface,
+    likely attempting to place it there.
+- - 126
+  - The robot is holding the cup and positioning it in front of it, possibly preparing
+    to place it down.
+- - 127
+  - The robot is holding the cup and positioning it on the counter or table surface,
+    likely using its hand to guide the cup into place.
+- - 128
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it onto the table or another surface.
+- - 129
+  - The robot is holding the cup and moving it towards the counter to place it there.
+- - 130
+  - The robot is holding the cup and appears to be in the process of placing it down,
+    possibly on a surface or another object.
+- - 131
+  - The robot is holding the cup in its hand, positioned in front of the cup on the
+    counter.
+- - 132
+  - The robot is holding the cup in its hand, positioned in front of the cup on the
+    counter.
+place-cup-ep7:
+- - 93
+  - The robot is in front of the cup, possibly preparing to place it down or having
+    just picked it up from the table.
+- - 94
+  - The robot is holding the cup and positioning it above the table or another flat
+    surface where it intends to place the cup.
+- - 95
+  - The robot is holding the cup and positioning it above or beside the target location
+    on the table.
+- - 96
+  - The robot is likely performing a sequence of actions involving the cup, including
+    grasping it, moving it closer to the table, and positioning it for placement.
+    It may also be adjusting its grip or orientation before completing the placement
+    task.
+- - 97
+  - The robot is in front of the black cylinder, possibly preparing to place the cup
+    it is holding onto the cylinder. It seems to be moving towards the cylinder, likely
+    using its gripper to grasp or align the cup for placement.
+- - 98
+  - The robot is in front of the cup, possibly preparing to place it down or having
+    just picked it up from the table.
+- - 99
+  - The robot is holding the cup and appears to be moving towards the table or another
+    surface to place it there. It is likely using its gripper to grasp the cup and
+    then positioning it for placement.
+- - 100
+  - The robot is holding the cup and positioning it in front of or on top of another
+    object or surface.
+- - 101
+  - The robot is holding the cup and positioning it in front of another object on
+    the table, possibly preparing to place it down.
+- - 102
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 103
+  - The robot is holding the cup and positioning it for placement on another surface
+    or object.
+- - 104
+  - The robot is holding the cup and positioning it in front of or next to another
+    object on the table.
+- - 105
+  - The robot is holding the cup and positioning it on the table or another flat surface.
+- - 106
+  - The robot is holding the cup and positioning it above the blue surface, possibly
+    preparing to place it down or having just picked it up from the surface.
+- - 107
+  - The robot is holding the cup and positioning it in front of itself or beside it,
+    possibly preparing to place it down.
+- - 108
+  - The robot is likely trying to place the cup it is holding onto the blue surface.
+    It may be moving towards the cup or adjusting its grip on it to ensure proper
+    placement.
+- - 109
+  - The robot is holding the cup and positioning it above the table, likely preparing
+    to place it down.
+- - 110
+  - The robot is holding the cup and moving it towards the table or another surface
+    where it intends to place the cup.
+- - 111
+  - The robot is holding the cup and positioning it on the blue surface, likely preparing
+    to place it down.
+- - 112
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 113
+  - The robot is holding the cup and moving towards the blue surface, likely preparing
+    to place the cup down.
+- - 114
+  - The robot is likely moving towards the cup, possibly using its gripper to grasp
+    or align it for placement.
+- - 115
+  - The robot is holding the cup and moving towards the counter, likely aiming to
+    place it in front of or beside the existing cup.
+- - 116
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it onto the counter or table surface.
+- - 117
+  - The robot is holding the cup and moving towards the counter, likely preparing
+    to place it down.
+- - 118
+  - The robot is holding the cup and positioning it on the counter or table surface,
+    likely aiming for a specific spot where the cup can be placed.
+- - 119
+  - The robot is holding the cup and positioning it on the counter or table surface,
+    likely using its hand to guide the cup into place.
+- - 120
+  - The robot is likely moving towards an area where it can place the cup it is holding,
+    possibly onto another surface or object.
+- - 121
+  - The robot is holding the cup in its right hand and is positioned above the counter,
+    preparing to place the cup down.
+- - 122
+  - The robot is holding the cup and placing it on the counter.
+place-cup-ep8:
+- - 80
+  - The robot is moving towards the cup, possibly intending to place it on the blue
+    surface.
+- - 81
+  - The robot is holding the cup and moving it towards the table or another surface
+    where it intends to place the cup.
+- - 82
+  - The robot is holding the cup and moving towards the blue surface, likely preparing
+    to place it down.
+- - 83
+  - The robot is holding the cup and positioning it in front of or beside the existing
+    objects on the table.
+- - 84
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 85
+  - The robot is holding the cup and positioning it in front of it, likely preparing
+    to place it down on the table or another flat surface.
+- - 86
+  - The robot is holding the cup and positioning it in front of the table or another
+    surface it is interacting with.
+- - 87
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 88
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 89
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 90
+  - The robot is holding the cup and positioning it in front of the table or another
+    flat surface where it intends to place the cup.
+- - 91
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 92
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 93
+  - The robot is holding the cup and positioning it above the table, preparing to
+    place it down.
+- - 94
+  - The robot is holding the cup and positioning it in front of another object or
+    surface, possibly preparing to place it down.
+- - 95
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 96
+  - The robot is holding the cup and positioning it in front of or next to another
+    object, possibly preparing to place it down.
+- - 97
+  - The robot is holding the cup and positioning it in front of itself, likely preparing
+    to place it down on the table or another surface.
+- - 98
+  - The robot is holding the cup and moving it towards the table or surface in front
+    of it, likely intending to place the cup there.
+- - 99
+  - The robot is holding the cup and positioning it in front of itself or slightly
+    to one side, likely preparing to place it on the table or another surface.
+- - 100
+  - The robot is holding the cup and appears to be in the process of placing it onto
+    the table. It is positioned above the cup, indicating an action of either placing
+    or picking up the cup.
+- - 101
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface. It is likely using its gripper to grasp the cup and then moving
+    it into the correct location.
+- - 102
+  - The robot is holding the cup and appears to be in the process of placing it onto
+    the table. It is positioned above the cup, indicating an action of either placing
+    or picking up the cup.
+- - 103
+  - The robot is holding the cup and moving towards it, likely preparing to place
+    it down on the table or another surface.
+- - 104
+  - The robot is holding the cup and positioning it on the blue surface, likely using
+    its gripper mechanism to grasp and place the cup accurately.
+- - 105
+  - The robot is holding the cup and placing it on the blue surface.
+- - 106
+  - The robot is moving towards the cup, possibly intending to place it on the blue
+    surface.
+- - 107
+  - The robot is moving towards the cup, likely attempting to place it. It is positioned
+    on the right side of the image and is moving towards the center where the cup
+    is located.
+- - 108
+  - The robot is moving towards the cup, likely attempting to place it. It is using
+    its arm to reach for or manipulate the cup, indicating an interaction aimed at
+    positioning the cup in a particular location.
+- - 109
+  - The robot is holding the cup and moving towards it, likely preparing to place
+    it down or perform some action involving the cup.
+- - 110
+  - The robot is holding the cup and moving towards the counter, likely preparing
+    to place it down.
+- - 111
+  - The robot is likely moving towards the cup, possibly to stabilize it or to ensure
+    proper positioning before placing it down.
+- - 112
+  - The robot is holding the cup and moving it towards the table, likely preparing
+    to place it down.
+- - 113
+  - The robot is likely moving towards the cup, possibly using its grippers to grasp
+    it, with the intention of placing it on the table or another surface.
+- - 114
+  - The robot is holding the cup and appears to be placing it onto another surface
+    or object, possibly adjusting its position for better placement.
+- - 115
+  - The robot is in front of the cup, likely trying to place it on the counter.
+- - 116
+  - The robot is holding the cup and moving towards the counter or table surface,
+    likely intending to place it there.
+- - 117
+  - The robot is holding the cup and positioning it for placement, likely to stack
+    or align it with other objects on the counter.
+- - 118
+  - The robot is holding the cup and moving it towards the table, likely preparing
+    to place it down.
+place-cup-ep9:
+- - 54
+  - The robot is holding the cup and moving towards the blue surface, likely preparing
+    to place it there.
+- - 55
+  - The robot is likely moving the cup from its current position to a new location,
+    possibly placing it on the table or adjusting its position for further manipulation.
+- - 56
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface. It is likely using its gripper to grasp the cup and then carefully
+    aligning it before placing it down.
+- - 57
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 58
+  - The robot is holding the cup and moving it towards a target location, likely intending
+    to place it there.
+- - 59
+  - The robot is holding the cup and appears to be moving towards the table or another
+    surface to place it there. It is likely using its gripper to grasp the cup and
+    then positioning it for placement.
+- - 60
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 61
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 62
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 63
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 64
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 65
+  - The robot is holding the cup and moving towards the blue surface, likely preparing
+    to place it there.
+- - 66
+  - The robot is holding the cup in its hand, positioned in front of the cup on the
+    counter.
+- - 67
+  - The robot is holding the cup in its hand, positioned in front of the cup on the
+    counter.
+- - 68
+  - The robot is holding the cup and appears to be in the process of placing it onto
+    the table. This can be described as the robot having "holding" the cup and "inFrontOf"
+    the cup relative to the table.
+- - 69
+  - The robot is holding the cup and positioning it for placement, likely using its
+    gripper mechanism to grasp the cup and then aligning it with another surface or
+    object.
+- - 70
+  - The robot is holding the cup and positioning it for placement, likely above or
+    beside an existing object.
+- - 71
+  - The robot is in front of the black cylinder and appears to be moving towards it,
+    possibly using its gripper to hold the cup and position it on top of the cylinder.
+- - 72
+  - The robot is holding the cup and positioning it for placement on the table or
+    another surface.
+- - 73
+  - The robot is holding the cup and moving towards it, likely preparing to place
+    it down on the table or another surface.
+- - 74
+  - The robot is holding the cup and moving towards the table, likely preparing to
+    place it down.
+- - 75
+  - The robot is holding the cup and positioning it for placement, likely intending
+    to place it in front of itself or beside another object.
+- - 76
+  - The robot is holding the cup and moving towards the table or another flat surface
+    to place it down.
+- - 77
+  - The robot is holding the cup and moving towards the table, likely preparing to
+    place it down.
+- - 78
+  - The robot is holding the cup and moving it towards the table or another surface
+    where it intends to place it.
+- - 79
+  - The robot is holding the cup and placing it on the blue surface.
+- - 80
+  - The robot is holding the cup and moving towards the black cylinder, likely preparing
+    to place the cup on top of it.
+- - 81
+  - The robot is holding the cup and positioning it in front of it, likely preparing
+    to place it on the counter or table surface.
+- - 82
+  - The robot is holding the cup and positioning it for placement on the counter or
+    table surface.
+- - 83
+  - The robot is holding the cup and positioning it for placement on the surface or
+    another object.
+- - 84
+  - The robot is holding the cup and placing it on the blue surface.
+- - 85
+  - The robot is likely moving towards the cup it is holding, preparing to place it
+    on the surface or another object.
+- - 86
+  - The robot is holding the cup and positioning it in front of the counter or table
+    surface, likely preparing to place it down.
+- - 87
+  - The robot is holding the cup and moving it towards the counter or table surface,
+    likely attempting to place it there.
+- - 88
+  - The robot is holding the cup and positioning it for placement on another surface
+    or object.

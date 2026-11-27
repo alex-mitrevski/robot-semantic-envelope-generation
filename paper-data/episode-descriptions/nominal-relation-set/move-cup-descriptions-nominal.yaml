@@ -1,0 +1,922 @@
+move-cup-ep0:
+- - 66
+  - The robot is pushing the cup to the left.
+- - 67
+  - The robot is pushing the cup to the left.
+- - 68
+  - The robot is pushing the cup forward.
+- - 69
+  - The robot is pushing the cup forward with its arm.
+- - 70
+  - The robot is pushing the cup forward.
+- - 71
+  - The robot is pushing the cup forward.
+- - 72
+  - The robot is pushing the cup to the left.
+- - 73
+  - The robot is pushing the cup forward.
+- - 74
+  - The robot is pushing the cup forward.
+- - 75
+  - The robot is pushing the cup forward.
+- - 76
+  - The robot is pushing the cup forward.
+- - 77
+  - The robot is pushing the cup forward.
+- - 78
+  - The robot is pushing the cup forward.
+- - 79
+  - The robot is pushing the cup forward.
+- - 80
+  - The robot is pushing the cup forward.
+- - 81
+  - The robot is pushing the cup forward.
+- - 82
+  - The robot is pushing the cup forward.
+- - 83
+  - The robot is pushing the cup forward.
+- - 84
+  - The robot is pushing the cup forward.
+- - 85
+  - The robot is pushing the cup forward.
+- - 86
+  - The robot is pushing the cup forward.
+- - 87
+  - The robot is pushing the cup forward.
+- - 88
+  - The robot is pushing the cup forward.
+- - 89
+  - The robot is holding the cup and appears to be moving it from one location to
+    another. The robot's hand is positioned over the cup, suggesting that it is either
+    picking up or placing the cup. Given the context, the most likely action is that
+    the robot is moving the cup from its current position to a new location.
+- - 90
+  - The robot is holding the cup and pushing it forward.
+move-cup-ep1:
+- - 37
+  - The robot is pushing the cup forward.
+- - 38
+  - The robot is pushing the cup.
+- - 39
+  - The robot is pushing the cup to the left.
+- - 40
+  - The robot is pushing the cup forward.
+- - 41
+  - The robot is pushing the cup forward.
+- - 42
+  - The robot is pushing the cup forward.
+- - 43
+  - The robot is pushing the cup forward.
+- - 44
+  - The robot is pushing the cup forward.
+- - 45
+  - The robot is pushing the cup forward.
+- - 46
+  - The robot is pushing the cup to the left.
+- - 47
+  - The robot is pushing the cup forward.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is holding the cup.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward with its arm.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is holding the cup with its gripper and is moving it from one location
+    to another.
+- - 59
+  - The robot is pushing the cup forward.
+move-cup-ep10:
+- - 45
+  - The robot is pushing the cup forward.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is holding the cup with its gripper, positioned close to the cup, indicating
+    an attempt to either lift or move the cup.
+- - 48
+  - The robot is pushing the cup to the left.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is pushing the cup forward.
+- - 59
+  - The robot is pushing the cup forward.
+- - 60
+  - The robot is pushing the cup forward.
+- - 61
+  - The robot is holding the cup in its gripper and is in front of the cup.
+- - 62
+  - The robot is pushing the cup forward.
+- - 63
+  - The robot is pushing the cup forward.
+- - 64
+  - The robot is pushing the cup forward.
+- - 65
+  - The robot is pushing the cup forward.
+- - 66
+  - The robot is pushing the cup forward.
+- - 67
+  - The robot is pushing the cup forward.
+- - 68
+  - The robot is pushing the cup forward with its arm.
+- - 69
+  - The robot is holding the cup and appears to be moving it. It is likely lifting
+    or placing the cup, as its hand is positioned over the cup.
+- - 70
+  - The robot is holding the cup and appears to be pushing or pulling it.
+move-cup-ep11:
+- - 28
+  - The robot is pushing the cup forward.
+- - 29
+  - The robot is pushing the cup forward.
+- - 30
+  - The robot is pushing the cup forward.
+- - 31
+  - The robot is pushing the cup forward.
+- - 32
+  - The robot is pushing the cup forward.
+- - 33
+  - The robot is pushing the cup forward.
+- - 34
+  - The robot is pushing the cup forward.
+- - 35
+  - The robot is pushing the cup forward.
+- - 36
+  - The robot is pushing the cup forward.
+- - 37
+  - The robot is pushing the cup forward.
+- - 38
+  - The robot is pushing the cup forward.
+- - 39
+  - The robot is pushing the cup forward.
+- - 40
+  - The robot is pushing the cup forward.
+- - 41
+  - The robot is pushing the cup forward.
+- - 42
+  - The robot is pushing the cup forward.
+- - 43
+  - The robot is pushing the cup forward.
+- - 44
+  - The robot is pushing the cup forward.
+- - 45
+  - The robot is pushing the cup forward.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is pushing the cup.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is holding the cup and appears to be moving it. It is likely lifting
+    or placing the cup, as its hand is positioned over the cup.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is holding the cup with its grippers.
+- - 59
+  - The robot is holding the cup with its gripper and is moving it from one location
+    to another.
+- - 60
+  - holding(cup)
+- - 61
+  - The robot is holding the cup and moving it, likely from one location to another.
+- - 62
+  - The robot is pushing the cup forward.
+- - 63
+  - The robot is holding the cup with its gripper and is moving it from one location
+    to another.
+- - 64
+  - The robot is holding the cup and appears to be exerting force on it, likely attempting
+    to move or manipulate it.
+- - 65
+  - The robot is pushing the cup forward.
+- - 66
+  - The robot is pushing the cup forward.
+- - 67
+  - The robot is holding the cup and pushing it forward.
+- - 68
+  - The robot is pushing the cup forward with its arm.
+move-cup-ep2:
+- - 45
+  - The robot is in front of the cup and appears to be either pushing or pulling it.
+- - 46
+  - The robot is pushing the cup to the left.
+- - 47
+  - The robot is pushing the cup forward.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is holding the cup and pushing it forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - holding(cup, robot)
+- - 59
+  - The robot is pushing the cup forward.
+- - 60
+  - The robot is pushing the cup forward.
+- - 61
+  - The robot is pushing the cup forward.
+- - 62
+  - holding(cup, robot)
+- - 63
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 64
+  - The robot is pushing the cup forward.
+- - 65
+  - The robot is pushing the cup forward.
+- - 66
+  - The robot is holding the cup with its gripper and moving it from one location
+    to another.
+move-cup-ep3:
+- - 33
+  - The robot is pushing the cup forward.
+- - 34
+  - The robot is pushing the cup forward.
+- - 35
+  - The robot is pushing the cup to the left.
+- - 36
+  - The robot is pushing the cup to the left.
+- - 37
+  - The robot is pushing the cup forward.
+- - 38
+  - The robot is pushing the cup forward with its arm.
+- - 39
+  - The robot is pushing the cup to the left.
+- - 40
+  - The robot is pushing the cup forward with its arm.
+- - 41
+  - The robot is pushing the cup forward.
+- - 42
+  - The robot is pushing the cup.
+- - 43
+  - The robot is pushing the cup forward.
+- - 44
+  - The robot is pushing the cup forward.
+- - 45
+  - The robot is pushing the cup forward.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is pushing the cup forward.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is holding the cup in its hand.
+- - 59
+  - The robot is pushing the cup forward.
+move-cup-ep4:
+- - 44
+  - The robot is pushing the cup forward.
+- - 45
+  - The robot is pushing the cup forward.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is pushing the cup forward.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is holding the cup and appears to be moving it from one location to
+    another using its arm.
+- - 59
+  - The robot is pushing the cup forward with its arm.
+- - 60
+  - The robot is holding the cup and moving it from one location to another.
+- - 61
+  - The robot is pushing the cup forward.
+- - 62
+  - The robot is holding the cup in its hand.
+move-cup-ep5:
+- - 40
+  - The robot is pushing the cup forward.
+- - 41
+  - The robot is pushing the cup forward.
+- - 42
+  - The robot is pushing the cup forward.
+- - 43
+  - The robot is pushing the cup forward.
+- - 44
+  - The robot is pushing the cup forward.
+- - 45
+  - The robot is pushing the cup forward.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is pushing the cup forward.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is holding the cup with its gripper and is moving it from one location
+    to another.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is holding the cup with its gripper and moving it from one location
+    to another.
+- - 59
+  - The robot is holding the cup with its gripper.
+move-cup-ep6:
+- - 42
+  - The robot is pushing the cup forward.
+- - 43
+  - The robot is pushing the black mug labeled "lof" forward.
+- - 44
+  - The robot is pushing the black mug labeled "lof" forward.
+- - 45
+  - The robot is pushing the black mug labeled "loaf" forward.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is pushing the cup forward.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the black mug labeled "loaf" forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is pushing the cup forward.
+- - 59
+  - The robot is pushing the cup forward.
+- - 60
+  - The robot is pushing the cup forward.
+- - 61
+  - The robot is pushing the cup forward.
+- - 62
+  - The robot is pushing the black mug forward.
+- - 63
+  - The robot is pushing the cup forward.
+- - 64
+  - The robot is pushing the cup forward.
+- - 65
+  - The robot is pushing the cup forward.
+- - 66
+  - The robot is pushing the cup forward.
+- - 67
+  - The robot is pushing the cup forward.
+- - 68
+  - The robot is pushing the cup forward.
+- - 69
+  - The robot is pushing the cup forward.
+- - 70
+  - The robot is pushing the cup forward.
+- - 71
+  - The robot is pushing the cup forward.
+- - 72
+  - The robot is pushing the cup forward.
+- - 73
+  - The robot is pushing the black mug forward.
+- - 74
+  - The robot is pushing the cup forward.
+- - 75
+  - The robot is pushing the cup forward.
+- - 76
+  - The robot is likely using its mechanical arm to push or pull the cup, as indicated
+    by the positioning and orientation of the arm relative to the cup.
+- - 77
+  - holding(cup)
+- - 78
+  - holding(cup)
+- - 79
+  - The robot is pushing the cup forward.
+- - 80
+  - The robot is pushing the cup forward.
+- - 81
+  - The robot is pushing the cup forward.
+- - 82
+  - The robot is pushing the cup forward.
+- - 83
+  - The robot is pushing the cup forward.
+- - 84
+  - The robot is pushing the cup forward.
+- - 85
+  - The robot is holding the cup and is either pushing or pulling it.
+- - 86
+  - The robot is pushing the cup forward with its arm.
+- - 87
+  - The robot is pushing the cup forward with its arm.
+- - 88
+  - The robot is pushing the cup forward.
+- - 89
+  - The robot is pushing the cup forward.
+- - 90
+  - The robot is pushing the cup forward.
+- - 91
+  - The robot is pushing the cup forward.
+- - 92
+  - The robot is pushing the cup forward with its arm.
+- - 93
+  - The robot is pushing the cup forward.
+- - 94
+  - The robot is pushing the cup forward.
+- - 95
+  - The robot is pushing the cup.
+- - 96
+  - The robot is pushing the cup.
+- - 97
+  - The robot is pushing the cup forward.
+- - 98
+  - The robot is pushing the cup forward.
+- - 99
+  - The robot is pushing the cup forward with its arm.
+- - 100
+  - The robot is holding the cup in its left hand and moving it from one location
+    to another.
+- - 101
+  - The robot is holding the cup with its gripper and is moving it from one location
+    to another.
+- - 102
+  - The robot is holding the cup with its gripper and is moving it from one location
+    to another.
+- - 103
+  - The robot is pushing the cup forward.
+- - 104
+  - The robot is pushing the cup forward.
+- - 105
+  - The robot is pushing the cup forward.
+- - 106
+  - The robot is pushing the cup forward.
+- - 107
+  - The robot is pushing the cup forward.
+- - 108
+  - The robot is holding the cup with its grippers and moving it from one location
+    to another.
+- - 109
+  - The robot is pushing the cup forward.
+- - 110
+  - The robot is holding the cup with its grippers.
+- - 111
+  - The robot is holding the cup and appears to be moving it. It is likely lifting
+    or placing the cup, as its hand is positioned over the cup.
+move-cup-ep7:
+- - 24
+  - The robot is pushing the cup forward.
+- - 25
+  - The robot is pushing the cup forward.
+- - 26
+  - The robot is pushing the cup forward.
+- - 27
+  - The robot is pushing the cup forward.
+- - 28
+  - The robot is pushing the cup forward.
+- - 29
+  - The robot is pushing the cup forward.
+- - 30
+  - The robot is pushing the cup forward.
+- - 31
+  - The robot is pushing the cup forward.
+- - 32
+  - The robot is holding the cup.
+- - 33
+  - The robot is pushing the cup forward.
+- - 34
+  - The robot is pushing the cup forward.
+- - 35
+  - The robot is pushing the cup forward.
+- - 36
+  - The robot is pushing the cup forward.
+- - 37
+  - The robot is pushing the cup forward.
+- - 38
+  - The robot is pushing the cup forward.
+- - 39
+  - The robot is pushing the black mug forward.
+- - 40
+  - The robot is pushing the cup forward.
+- - 41
+  - The robot is pushing the black cup forward.
+- - 42
+  - The robot is pushing the black cup forward.
+- - 43
+  - The robot is pushing the cup forward.
+- - 44
+  - The robot is pushing the cup forward.
+- - 45
+  - The robot is pushing the cup forward.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is pushing the cup forward.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing or pulling the cup using its gripper.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the black mug with its gripper.
+- - 58
+  - The robot is pushing the cup forward.
+- - 59
+  - The robot is pushing the cup forward.
+- - 60
+  - The robot is pushing the cup forward.
+- - 61
+  - The robot is pushing the cup forward.
+- - 62
+  - The robot is pushing the cup forward with its arm.
+- - 63
+  - The robot is pushing the cup forward.
+- - 64
+  - The robot is pushing the cup forward.
+- - 65
+  - The robot is pushing the cup forward with its arm.
+- - 66
+  - The robot is pushing the cup forward.
+- - 67
+  - The robot is pushing the cup forward.
+- - 68
+  - The robot is pushing the cup forward.
+- - 69
+  - The robot is pushing the cup forward.
+- - 70
+  - The robot is pushing the cup forward.
+- - 71
+  - The robot is pushing the cup forward.
+- - 72
+  - The robot is pushing the cup forward.
+- - 73
+  - The robot is pushing the cup forward.
+- - 74
+  - The robot is pushing the cup forward.
+- - 75
+  - The robot is pushing the cup forward.
+- - 76
+  - The robot is pushing the cup forward.
+- - 77
+  - The robot is pushing the cup forward with its arm.
+- - 78
+  - The robot is pushing or pulling the cup.
+- - 79
+  - The robot is pushing the cup forward with its arm.
+- - 80
+  - The robot is pushing or pulling the cup.
+- - 81
+  - The robot is holding the cup and appears to be moving it.
+- - 82
+  - The robot is pushing the cup forward.
+- - 83
+  - The robot is pushing the cup forward.
+- - 84
+  - The robot is pushing the cup forward with its arm.
+- - 85
+  - The robot is pushing or pulling the cup.
+- - 86
+  - The robot is pushing the cup forward.
+- - 87
+  - The robot is pushing the cup forward.
+- - 88
+  - The robot is pushing the cup forward.
+- - 89
+  - The robot is pushing the cup forward.
+- - 90
+  - The robot is pushing the cup forward.
+- - 91
+  - The robot is pushing the cup forward with its arm.
+- - 92
+  - The robot is pushing the cup forward using its grippers.
+- - 93
+  - The robot is pushing the cup forward with its arm.
+- - 94
+  - The robot is pushing the cup forward.
+move-cup-ep8:
+- - 43
+  - The robot is pushing the cup forward.
+- - 44
+  - The robot is pushing the cup forward.
+- - 45
+  - The robot is pushing the cup forward.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is likely pushing or pulling the cup.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the black mug forward.
+- - 50
+  - The robot is pushing the black mug forward.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is pushing the cup forward.
+- - 59
+  - The robot is pushing the cup forward.
+- - 60
+  - The robot is pushing the cup forward.
+- - 61
+  - The robot is holding the cup and moving it from one location to another.
+- - 62
+  - The robot is pushing the cup forward.
+- - 63
+  - The robot is pushing the cup forward.
+- - 64
+  - The robot is pushing the cup forward.
+- - 65
+  - The robot is pushing the cup forward.
+- - 66
+  - The robot is pushing the cup forward.
+- - 67
+  - The robot is pushing the cup forward.
+- - 68
+  - The robot is pushing the cup forward.
+- - 69
+  - The robot is pushing the cup forward.
+- - 70
+  - The robot is pushing the cup forward.
+- - 71
+  - The robot is pushing the cup forward.
+- - 72
+  - The robot is pushing the cup forward.
+- - 73
+  - The robot is pushing the cup forward.
+- - 74
+  - The robot is pushing the cup forward.
+- - 75
+  - The robot is pushing the cup forward.
+- - 76
+  - The robot is pushing the cup forward on the counter.
+- - 77
+  - The robot is pushing the cup forward.
+- - 78
+  - The robot is pushing the cup forward.
+- - 79
+  - holding(cup)
+- - 80
+  - The robot is holding the cup with its mechanical arm.
+- - 81
+  - The robot is holding the black mug and appears to be moving it from its current
+    position.
+- - 82
+  - The robot is holding the cup and appears to be moving it from one location to
+    another. It is likely that the robot is either picking up or placing the cup.
+- - 83
+  - The robot is pushing the cup forward.
+- - 84
+  - The robot is holding the black mug with its gripper.
+- - 85
+  - The robot is holding the cup.
+- - 86
+  - The robot is pushing the cup forward.
+- - 87
+  - The robot is pushing the cup forward.
+- - 88
+  - The robot is pushing the cup forward.
+- - 89
+  - The robot is pushing the cup forward.
+- - 90
+  - The robot is pushing the cup forward.
+- - 91
+  - The robot is pushing the cup forward.
+- - 92
+  - The robot is pushing the cup forward.
+- - 93
+  - The robot is pushing the cup forward.
+- - 94
+  - The robot is pushing the cup forward.
+- - 95
+  - The robot is pushing the cup forward.
+- - 96
+  - The robot is pushing the cup forward with its arm.
+- - 97
+  - The robot is pushing the cup forward.
+- - 98
+  - The robot is pushing the cup forward.
+- - 99
+  - The robot is pushing the cup forward.
+- - 100
+  - The robot is pushing the cup forward.
+- - 101
+  - The robot is pushing the cup.
+- - 102
+  - The robot is pushing the cup.
+- - 103
+  - The robot is pushing the cup forward with its arm.
+- - 104
+  - The robot is pushing the cup.
+- - 105
+  - The robot is pushing the cup forward.
+- - 106
+  - The robot is pushing the cup forward.
+- - 107
+  - The robot is pushing the cup forward.
+- - 108
+  - The robot is pushing the cup forward.
+- - 109
+  - The robot is pushing the cup.
+- - 110
+  - The robot is pushing the cup forward with its arm.
+- - 111
+  - The robot is pushing the cup forward.
+- - 112
+  - The robot is holding the cup with its gripper and appears to be in the process
+    of moving or manipulating the cup.
+- - 113
+  - The robot is holding the cup with its gripper.
+- - 114
+  - The robot is pushing the cup forward with its arm.
+move-cup-ep9:
+- - 44
+  - The robot is pushing the cup forward with its arm.
+- - 45
+  - The robot is pushing the cup.
+- - 46
+  - The robot is pushing the cup forward.
+- - 47
+  - The robot is pushing the cup forward with its front end.
+- - 48
+  - The robot is pushing the cup forward.
+- - 49
+  - The robot is pushing the cup forward.
+- - 50
+  - The robot is pushing the cup forward with its arm.
+- - 51
+  - The robot is pushing the cup forward.
+- - 52
+  - The robot is pushing the cup forward.
+- - 53
+  - The robot is pushing the cup forward.
+- - 54
+  - The robot is pushing the cup forward.
+- - 55
+  - The robot is pushing the cup forward.
+- - 56
+  - The robot is pushing the cup forward.
+- - 57
+  - The robot is pushing the cup forward.
+- - 58
+  - The robot is pushing the cup forward.
+- - 59
+  - The robot is pushing the cup forward.
+- - 60
+  - The robot is pushing the cup forward.
+- - 61
+  - The robot is pushing the cup forward.
+- - 62
+  - The robot is holding the cup with its gripper.
+- - 63
+  - The robot is pushing the cup forward.
+- - 64
+  - The robot is pushing the cup forward.
+- - 65
+  - The robot is holding the cup in its grippers and appears to be moving it from
+    one location to another. The robot's arm is positioned such that it is in front
+    of the cup, suggesting it is either pushing or pulling the cup.
+- - 66
+  - holding(cup)
+- - 67
+  - The robot is pushing the cup forward.
+- - 68
+  - The robot is holding the cup in its gripper and is moving it from one location
+    to another.
+- - 69
+  - The robot is pushing the cup forward with its arm.

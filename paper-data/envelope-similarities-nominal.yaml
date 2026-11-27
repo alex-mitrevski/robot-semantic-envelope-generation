@@ -1,0 +1,50 @@
+move-cup:
+  claude:
+    episode_summary: 0.8664735555648804
+    formula_conversion: 0.9017450213432312
+  deepseek:
+    episode_summary: 0.9058479070663452
+    formula_conversion: 0.7052977681159973
+  gemma:
+    episode_summary: 0.7494945526123047
+    formula_conversion: 0.9428778886795044
+pickup-cup:
+  claude:
+    episode_summary: 0.8681352138519287
+    formula_conversion: 0.9322662949562073
+  deepseek:
+    episode_summary: 0.9170407056808472
+    formula_conversion: 0.8791936635971069
+  gemma:
+    episode_summary: 0.9041048288345337
+    formula_conversion: 0.962579607963562
+pickup-spoon:
+  claude:
+    episode_summary: 0.8557578325271606
+    formula_conversion: 0.8969342708587646
+  deepseek:
+    episode_summary: 0.8795846104621887
+    formula_conversion: 0.8599789142608643
+  gemma:
+    episode_summary: 0.8985472917556763
+    formula_conversion: 0.9115175008773804
+place-cup:
+  claude:
+    episode_summary: 0.8980976343154907
+    formula_conversion: 0.8147786855697632
+  deepseek:
+    episode_summary: 0.8093827962875366
+    formula_conversion: 0.8666112422943115
+  gemma:
+    episode_summary: 0.8815554976463318
+    formula_conversion: 0.9154873490333557
+place-spoon-in-sink:
+  claude:
+    episode_summary: 0.9272093176841736
+    formula_conversion: 0.9564294219017029
+  deepseek:
+    episode_summary: 0.8346545696258545
+    formula_conversion: 0.8326980471611023
+  gemma:
+    episode_summary: 0.7519217729568481
+    formula_conversion: 0.9555566310882568

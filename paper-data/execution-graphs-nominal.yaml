@@ -1,0 +1,467 @@
+move-cup:
+  claude:
+    episode_ltl: '{"states": {"continuously_moving_cup": {"description":
+      "The robot is always either pushing or holding the cup at every point during
+      execution", "conditions": {"pushing(robot, cup)": true, "holding(robot, cup)":
+      true, "operator": "OR"}, "invariant": true}, "pushing_cup": {"description":
+      "The robot is in contact with the cup and applying force to push it without
+      grasping", "conditions": {"pushing(robot, cup)": true, "holding(robot, cup)":
+      false}}, "holding_cup": {"description": "The robot has grasped the cup and is
+      holding it", "conditions": {"pushing(robot, cup)": false, "holding(robot, cup)":
+      true}}, "pushing_and_holding_cup": {"description": "The robot is simultaneously
+      pushing and holding the cup", "conditions": {"pushing(robot, cup)": true, "holding(robot,
+      cup)": true}}}, "transitions": {"pushing_cup": ["pushing_cup", "holding_cup",
+      "pushing_and_holding_cup"], "holding_cup": ["holding_cup", "pushing_cup", "pushing_and_holding_cup"],
+      "pushing_and_holding_cup": ["pushing_and_holding_cup", "pushing_cup", "holding_cup"],
+      "continuously_moving_cup": ["pushing_cup", "holding_cup", "pushing_and_holding_cup"]}}'
+    episode_summary: '{"states": {"idle": {"description": "Initial state
+      before the task begins", "conditions": []}, "pushing_cup": {"description": "Robot
+      is pushing the cup", "conditions": ["pushing(robot, cup)"]}, "holding_cup":
+      {"description": "Robot is holding the cup", "conditions": ["holding(robot, cup)"]},
+      "task_complete": {"description": "The cup has been moved to its destination
+      and the task is complete", "conditions": []}}, "transitions": [{"from": "idle",
+      "to": "pushing_cup", "description": "Robot starts pushing the cup"}, {"from":
+      "idle", "to": "holding_cup", "description": "Robot starts holding the cup"},
+      {"from": "pushing_cup", "to": "holding_cup", "description": "Robot switches
+      from pushing to holding the cup"}, {"from": "holding_cup", "to": "pushing_cup",
+      "description": "Robot switches from holding to pushing the cup"}, {"from": "pushing_cup",
+      "to": "task_complete", "description": "Robot finishes moving the cup while pushing"},
+      {"from": "holding_cup", "to": "task_complete", "description": "Robot finishes
+      moving the cup while holding"}]}'
+  deepseek:
+    episode_ltl: '{ "states": { "pushing_cup": { "description": "The
+      robot is pushing the cup", "conditions": { "pushing(robot, cup)": true, "holding(robot,
+      cup)": false } }, "holding_cup": { "description": "The robot is holding the
+      cup", "conditions": { "pushing(robot, cup)": false, "holding(robot, cup)": true
+      } }, "pushing_and_holding_cup": { "description": "The robot is both pushing
+      and holding the cup", "conditions": { "pushing(robot, cup)": true, "holding(robot,
+      cup)": true } } }, "transitions": { "pushing_cup": ["pushing_cup", "holding_cup",
+      "pushing_and_holding_cup"], "holding_cup": ["holding_cup", "pushing_cup", "pushing_and_holding_cup"],
+      "pushing_and_holding_cup": ["pushing_and_holding_cup", "pushing_cup", "holding_cup"]
+      } }'
+    episode_summary: '{"states": {"pushing_cup": {"description": "The
+      robot is pushing the cup", "conditions": {"robot_contact_with_cup": true, "robot_holding_cup":
+      false, "cup_being_pushed": true}}, "holding_cup": {"description": "The robot
+      is holding the cup", "conditions": {"robot_contact_with_cup": true, "robot_holding_cup":
+      true, "cup_being_pushed": false}}, "pushing_and_holding_cup": {"description":
+      "The robot is both pushing and holding the cup", "conditions": {"robot_contact_with_cup":
+      true, "robot_holding_cup": true, "cup_being_pushed": true}}}, "transitions":
+      [{"from": "pushing_cup", "to": "holding_cup", "description": "Robot transitions
+      from pushing to holding the cup"}, {"from": "holding_cup", "to": "pushing_cup",
+      "description": "Robot transitions from holding to pushing the cup"}, {"from":
+      "pushing_cup", "to": "pushing_and_holding_cup", "description": "Robot begins
+      holding the cup while still pushing it"}, {"from": "holding_cup", "to": "pushing_and_holding_cup",
+      "description": "Robot begins pushing the cup while still holding it"}, {"from":
+      "pushing_and_holding_cup", "to": "pushing_cup", "description": "Robot releases
+      hold but continues pushing the cup"}, {"from": "pushing_and_holding_cup", "to":
+      "holding_cup", "description": "Robot stops pushing but continues holding the
+      cup"}]}'
+  gemma:
+    episode_ltl: '{"states": {"idle": {"description": "Initial state where
+      no interaction with the cup has started", "conditions": {"pushing(robot, cup)":
+      false, "holding(robot, cup)": false}}, "moving_cup": {"description": "State
+      where the robot is actively moving the cup either by pushing or holding", "conditions":
+      {"pushing(robot, cup)": true, "holding(robot, cup)": false, "operator": "OR",
+      "alternative_conditions": {"pushing(robot, cup)": false, "holding(robot, cup)":
+      true}}}, "pushing_cup": {"description": "State where the robot is specifically
+      pushing the cup", "conditions": {"pushing(robot, cup)": true, "holding(robot,
+      cup)": false}}, "holding_cup": {"description": "State where the robot is specifically
+      holding the cup", "conditions": {"pushing(robot, cup)": false, "holding(robot,
+      cup)": true}}, "task_complete": {"description": "Final state where the cup has
+      been successfully moved", "conditions": {"pushing(robot, cup)": false, "holding(robot,
+      cup)": false, "cup_moved": true}}}, "transitions": [{"from": "idle", "to": "pushing_cup",
+      "trigger": "robot initiates push on cup"}, {"from": "idle", "to": "holding_cup",
+      "trigger": "robot grasps cup"}, {"from": "pushing_cup", "to": "moving_cup",
+      "trigger": "push action confirmed active"}, {"from": "holding_cup", "to": "moving_cup",
+      "trigger": "hold action confirmed active"}, {"from": "pushing_cup", "to": "holding_cup",
+      "trigger": "robot switches from pushing to holding"}, {"from": "holding_cup",
+      "to": "pushing_cup", "trigger": "robot switches from holding to pushing"}, {"from":
+      "moving_cup", "to": "task_complete", "trigger": "cup reaches target position"},
+      {"from": "pushing_cup", "to": "task_complete", "trigger": "cup reaches target
+      position while being pushed"}, {"from": "holding_cup", "to": "task_complete",
+      "trigger": "cup reaches target position while being held"}, {"from": "task_complete",
+      "to": "idle", "trigger": "robot releases cup and resets"}]}'
+    episode_summary: '{"states": {"idle": {"description": "Initial state
+      before the task begins", "conditions": {"pushing(robot, cup)": false, "holding(robot,
+      cup)": false}}, "moving_cup": {"description": "Robot is actively moving the
+      cup either by pushing or holding", "conditions": {"pushing(robot, cup)": true,
+      "holding(robot, cup)": true, "operator": "or"}}, "pushing_cup": {"description":
+      "Robot is moving the cup by pushing it", "conditions": {"pushing(robot, cup)":
+      true, "holding(robot, cup)": false}}, "holding_cup": {"description": "Robot
+      is moving the cup by holding it", "conditions": {"pushing(robot, cup)": false,
+      "holding(robot, cup)": true}}, "task_complete": {"description": "Cup has been
+      moved to target location and robot is no longer pushing or holding", "conditions":
+      {"pushing(robot, cup)": false, "holding(robot, cup)": false}}}, "transitions":
+      [{"from": "idle", "to": "pushing_cup", "trigger": "robot starts pushing cup"},
+      {"from": "idle", "to": "holding_cup", "trigger": "robot starts holding cup"},
+      {"from": "pushing_cup", "to": "holding_cup", "trigger": "robot switches from
+      pushing to holding"}, {"from": "holding_cup", "to": "pushing_cup", "trigger":
+      "robot switches from holding to pushing"}, {"from": "pushing_cup", "to": "task_complete",
+      "trigger": "cup reaches target location and robot stops pushing"}, {"from":
+      "holding_cup", "to": "task_complete", "trigger": "cup reaches target location
+      and robot releases cup"}, {"from": "task_complete", "to": "idle", "trigger":
+      "task reset or new task begins"}]}'
+pickup-cup:
+  claude:
+    episode_ltl: '{"states": {"initial_state": {"description": "The robot
+      has not yet started moving toward the cup", "conditions": {"inFrontOf(robot,
+      cup)": false, "holding(robot, cup)": false}}, "approaching_cup": {"description":
+      "The robot is moving toward the cup and is not yet in front of it", "conditions":
+      {"inFrontOf(robot, cup)": false, "holding(robot, cup)": false}}, "in_front_of_cup":
+      {"description": "The robot is in front of the cup and has not yet picked it
+      up", "conditions": {"inFrontOf(robot, cup)": true, "holding(robot, cup)": false}},
+      "holding_cup": {"description": "The robot is holding the cup, the goal state
+      has been reached", "conditions": {"inFrontOf(robot, cup)": true, "holding(robot,
+      cup)": true}}}, "transitions": [{"from": "initial_state", "to": "approaching_cup",
+      "action": "robot starts moving toward the cup"}, {"from": "approaching_cup",
+      "to": "in_front_of_cup", "action": "robot reaches a position directly in front
+      of the cup"}, {"from": "in_front_of_cup", "to": "holding_cup", "action": "robot
+      picks up the cup"}, {"from": "initial_state", "to": "in_front_of_cup", "action":
+      "robot is already in front of the cup at start"}, {"from": "approaching_cup",
+      "to": "approaching_cup", "action": "robot continues navigating toward the cup"}]}'
+    episode_summary: '{"states": {"initial_state": {"description": "The
+      robot is in front of the cup, ready to pick it up.", "conditions": {"inFrontOf":
+      {"subject": "robot", "object": "cup"}, "holding": {"subject": "robot", "object":
+      "cup", "value": false}}}, "approaching_state": {"description": "The robot is
+      in front of the cup and initiating the pick action.", "conditions": {"inFrontOf":
+      {"subject": "robot", "object": "cup", "value": true}, "holding": {"subject":
+      "robot", "object": "cup", "value": false}}}, "grasping_state": {"description":
+      "The robot is in the process of grasping the cup.", "conditions": {"inFrontOf":
+      {"subject": "robot", "object": "cup", "value": true}, "holding": {"subject":
+      "robot", "object": "cup", "value": false}, "graspInitiated": {"subject": "robot",
+      "object": "cup", "value": true}}}, "holding_state": {"description": "The robot
+      is now holding the cup, task complete.", "conditions": {"inFrontOf": {"subject":
+      "robot", "object": "cup", "value": true}, "holding": {"subject": "robot", "object":
+      "cup", "value": true}}}}, "transitions": [{"from": "initial_state", "to": "approaching_state",
+      "trigger": "robot confirmed inFrontOf cup"}, {"from": "approaching_state", "to":
+      "grasping_state", "trigger": "robot initiates grasp on cup"}, {"from": "grasping_state",
+      "to": "holding_state", "trigger": "robot successfully grasps and holds cup"},
+      {"from": "holding_state", "to": "initial_state", "trigger": "task reset or cup
+      released"}]}'
+  deepseek:
+    episode_ltl: '{"states": {"initial_state": {"description": "The robot
+      is not holding the cup and the cup is available to be picked", "conditions":
+      {"holding(robot, cup)": false, "cup_accessible": true}}, "picking_state": {"description":
+      "The robot is in the process of reaching for and grasping the cup", "conditions":
+      {"holding(robot, cup)": false, "robot_reaching_for_cup": true, "cup_accessible":
+      true}}, "holding_state": {"description": "The robot is successfully holding
+      the cup", "conditions": {"holding(robot, cup)": true, "cup_accessible": false}}},
+      "transitions": [{"from": "initial_state", "to": "picking_state", "action": "robot
+      initiates pick action toward cup"}, {"from": "picking_state", "to": "holding_state",
+      "action": "robot grasps cup successfully"}, {"from": "picking_state", "to":
+      "initial_state", "action": "robot fails to grasp cup and retracts"}, {"from":
+      "holding_state", "to": "initial_state", "action": "robot releases or places
+      down the cup"}]}'
+    episode_summary: '{"states": {"initial_state": {"description": "The
+      robot is not holding the cup and is not in front of the cup", "robot_holding_cup":
+      false, "robot_in_front_of_cup": false}, "approaching_state": {"description":
+      "The robot is moving towards the cup but is not yet in front of it", "robot_holding_cup":
+      false, "robot_in_front_of_cup": false}, "ready_to_pick_state": {"description":
+      "The robot is in front of the cup and is ready to pick it up", "robot_holding_cup":
+      false, "robot_in_front_of_cup": true}, "picking_state": {"description": "The
+      robot is in the process of picking up the cup", "robot_holding_cup": false,
+      "robot_in_front_of_cup": true}, "holding_state": {"description": "The robot
+      is in front of the cup and is holding the cup", "robot_holding_cup": true, "robot_in_front_of_cup":
+      true}}, "transitions": [{"from": "initial_state", "to": "approaching_state",
+      "action": "start_moving_towards_cup"}, {"from": "approaching_state", "to": "ready_to_pick_state",
+      "action": "arrive_in_front_of_cup"}, {"from": "ready_to_pick_state", "to": "picking_state",
+      "action": "initiate_pick"}, {"from": "picking_state", "to": "holding_state",
+      "action": "grasp_cup"}, {"from": "holding_state", "to": "initial_state", "action":
+      "release_cup"}, {"from": "approaching_state", "to": "initial_state", "action":
+      "abort_approach"}, {"from": "ready_to_pick_state", "to": "approaching_state",
+      "action": "move_away_from_cup"}, {"from": "picking_state", "to": "ready_to_pick_state",
+      "action": "abort_pick"}]}'
+  gemma:
+    episode_ltl: '{"states": {"initial_state": {"description": "The robot
+      has not yet moved towards the cup and is not holding it", "conditions": {"inFrontOf(robot,
+      cup)": false, "holding(robot, cup)": false}}, "approaching_cup": {"description":
+      "The robot is in the process of moving towards the cup but has not yet reached
+      it", "conditions": {"inFrontOf(robot, cup)": false, "holding(robot, cup)": false}},
+      "in_front_of_cup": {"description": "The robot is positioned in front of the
+      cup but has not yet picked it up", "conditions": {"inFrontOf(robot, cup)": true,
+      "holding(robot, cup)": false}}, "picking_cup": {"description": "The robot is
+      in the process of picking up the cup while in front of it", "conditions": {"inFrontOf(robot,
+      cup)": true, "holding(robot, cup)": false}}, "holding_cup": {"description":
+      "The robot is holding the cup and the task is complete", "conditions": {"inFrontOf(robot,
+      cup)": true, "holding(robot, cup)": true}}}, "transitions": [{"from": "initial_state",
+      "to": "approaching_cup", "action": "robot starts moving towards the cup"}, {"from":
+      "approaching_cup", "to": "in_front_of_cup", "action": "robot reaches the position
+      in front of the cup"}, {"from": "in_front_of_cup", "to": "picking_cup", "action":
+      "robot initiates the picking action"}, {"from": "picking_cup", "to": "holding_cup",
+      "action": "robot successfully grasps and holds the cup"}, {"from": "initial_state",
+      "to": "in_front_of_cup", "action": "robot moves directly to the position in
+      front of the cup"}, {"from": "in_front_of_cup", "to": "holding_cup", "action":
+      "robot picks up the cup immediately"}]}'
+    episode_summary: '{"states": {"approach_state": {"conditions": ["inFrontOf(robot,
+      cup)"], "description": "The robot is positioned in front of the cup"}, "holding_state":
+      {"conditions": ["inFrontOf(robot, cup)", "holding(robot, cup)"], "description":
+      "The robot is in front of the cup and holding it"}, "initial_state": {"conditions":
+      [], "description": "The initial state before any action is taken"}, "task_complete_state":
+      {"conditions": ["holding(robot, cup)"], "description": "The robot is holding
+      the cup and the task is complete"}}, "transitions": [{"from": "initial_state",
+      "to": "approach_state", "action": "move robot in front of cup", "condition":
+      "inFrontOf(robot, cup) becomes true"}, {"from": "approach_state", "to": "holding_state",
+      "action": "robot picks up the cup", "condition": "holding(robot, cup) becomes
+      true while inFrontOf(robot, cup) holds"}, {"from": "holding_state", "to": "task_complete_state",
+      "action": "robot completes pick task", "condition": "holding(robot, cup) remains
+      true"}]}'
+pickup-spoon:
+  claude:
+    episode_ltl: '{"states": {"initial_state": {"description": "The robot
+      has not yet moved towards the spoon", "conditions": {"inFrontOf(robot, spoon)":
+      false, "holding(robot, spoon)": false}}, "in_front_of_spoon": {"description":
+      "The robot is positioned in front of the spoon but has not picked it up yet",
+      "conditions": {"inFrontOf(robot, spoon)": true, "holding(robot, spoon)": false}},
+      "holding_spoon": {"description": "The robot is holding the spoon after having
+      been in front of it", "conditions": {"inFrontOf(robot, spoon)": true, "holding(robot,
+      spoon)": true}}}, "transitions": [{"from": "initial_state", "to": "in_front_of_spoon",
+      "action": "move to spoon", "description": "The robot moves to be in front of
+      the spoon"}, {"from": "in_front_of_spoon", "to": "holding_spoon", "action":
+      "pick up spoon", "description": "The robot picks up the spoon while in front
+      of it"}]}'
+    episode_summary: '{"states": {"initial_state": {"description": "The
+      robot has not yet started the task of picking up the spoon.", "conditions":
+      {"inFrontOf(robot, spoon)": false, "holding(robot, spoon)": false}}, "approaching_spoon":
+      {"description": "The robot is moving towards the spoon to get in front of it.",
+      "conditions": {"inFrontOf(robot, spoon)": false, "holding(robot, spoon)": false}},
+      "in_front_of_spoon": {"description": "The robot is now positioned in front of
+      the spoon, ready to pick it up.", "conditions": {"inFrontOf(robot, spoon)":
+      true, "holding(robot, spoon)": false}}, "picking_up_spoon": {"description":
+      "The robot is in the process of grasping and lifting the spoon.", "conditions":
+      {"inFrontOf(robot, spoon)": true, "holding(robot, spoon)": false}}, "holding_spoon":
+      {"description": "The robot has successfully picked up the spoon and is now holding
+      it.", "conditions": {"inFrontOf(robot, spoon)": true, "holding(robot, spoon)":
+      true}}, "task_complete": {"description": "The task of picking up the spoon is
+      complete. The robot is holding the spoon.", "conditions": {"inFrontOf(robot,
+      spoon)": true, "holding(robot, spoon)": true}}}, "transitions": [{"from": "initial_state",
+      "to": "approaching_spoon", "action": "start moving towards spoon"}, {"from":
+      "approaching_spoon", "to": "in_front_of_spoon", "action": "reach position in
+      front of spoon"}, {"from": "in_front_of_spoon", "to": "picking_up_spoon", "action":
+      "initiate grasping motion"}, {"from": "picking_up_spoon", "to": "holding_spoon",
+      "action": "grasp and lift spoon successfully"}, {"from": "holding_spoon", "to":
+      "task_complete", "action": "confirm spoon is held and task is done"}, {"from":
+      "picking_up_spoon", "to": "in_front_of_spoon", "action": "failed grasp attempt,
+      retry"}, {"from": "approaching_spoon", "to": "initial_state", "action": "abort
+      task and return to initial position"}]}'
+  deepseek:
+    episode_ltl: '{"states": {"approaching_spoon": {"description": "The
+      robot is moving towards the spoon until it is in front of it", "conditions":
+      {"inFrontOf(robot, spoon)": false, "holding(robot, spoon)": false}}, "in_front_of_spoon":
+      {"description": "The robot is in front of the spoon and has not yet picked it
+      up", "conditions": {"inFrontOf(robot, spoon)": true, "holding(robot, spoon)":
+      false}}, "holding_spoon": {"description": "The robot is holding the spoon, task
+      is complete", "conditions": {"inFrontOf(robot, spoon)": true, "holding(robot,
+      spoon)": true}}}, "transitions": [{"from": "approaching_spoon", "to": "in_front_of_spoon",
+      "trigger": "robot reaches a position in front of the spoon"}, {"from": "in_front_of_spoon",
+      "to": "holding_spoon", "trigger": "robot picks up the spoon"}]}'
+    episode_summary: '{"in_front_of_spoon": {"robot_position": "in_front_of_spoon",
+      "robot_holding_spoon": false, "spoon_picked_up": false}, "transitions": [{"from":
+      "in_front_of_spoon", "to": "in_front_of_spoon", "action": "maintain_position"}]}'
+  gemma:
+    episode_ltl: '{"states": {"initial_state": {"description": "The robot
+      has not yet started moving toward the spoon", "conditions": {"inFrontOf(robot,
+      spoon)": false, "holding(robot, spoon)": false}}, "moving_to_spoon": {"description":
+      "The robot is navigating toward the spoon and is not yet in front of it", "conditions":
+      {"inFrontOf(robot, spoon)": false, "holding(robot, spoon)": false}}, "in_front_of_spoon":
+      {"description": "The robot is in front of the spoon and has not yet picked it
+      up", "conditions": {"inFrontOf(robot, spoon)": true, "holding(robot, spoon)":
+      false}}, "holding_spoon": {"description": "The robot has successfully picked
+      up the spoon and is now holding it", "conditions": {"inFrontOf(robot, spoon)":
+      true, "holding(robot, spoon)": true}}}, "transitions": [{"from": "initial_state",
+      "to": "moving_to_spoon", "action": "robot begins navigating toward the spoon"},
+      {"from": "moving_to_spoon", "to": "in_front_of_spoon", "action": "robot reaches
+      a position in front of the spoon"}, {"from": "in_front_of_spoon", "to": "holding_spoon",
+      "action": "robot executes pick up action and grasps the spoon"}, {"from": "initial_state",
+      "to": "in_front_of_spoon", "action": "robot is already in front of the spoon
+      at start"}, {"from": "moving_to_spoon", "to": "moving_to_spoon", "action": "robot
+      continues navigating, inFrontOf condition must eventually become true before
+      holding"}]}'
+    episode_summary: '{"states": {"approaching_spoon": {"description": "The
+      robot is moving towards the spoon and is not yet in front of it", "conditions":
+      {"inFrontOf(robot, spoon)": false, "holding(robot, spoon)": false}, "optional_conditions":
+      {"in(spoon, cup)": "possible", "in(spoon, mug)": "possible"}}, "ready_to_pick":
+      {"description": "The robot is in front of the spoon and ready to pick it up",
+      "conditions": {"inFrontOf(robot, spoon)": true, "holding(robot, spoon)": false},
+      "optional_conditions": {"in(spoon, cup)": "possible", "in(spoon, mug)": "possible"}},
+      "holding_spoon": {"description": "The robot is holding the spoon and the task
+      is complete", "conditions": {"inFrontOf(robot, spoon)": true, "holding(robot,
+      spoon)": true}, "optional_conditions": {"in(spoon, cup)": false, "in(spoon,
+      mug)": false}}}, "transitions": [{"from": "approaching_spoon", "to": "ready_to_pick",
+      "trigger": "robot reaches position inFrontOf(robot, spoon)", "conditions_required":
+      {"inFrontOf(robot, spoon)": true}}, {"from": "ready_to_pick", "to": "holding_spoon",
+      "trigger": "robot executes pick up action", "conditions_required": {"holding(robot,
+      spoon)": true, "in(spoon, cup)": false, "in(spoon, mug)": false}}, {"from":
+      "ready_to_pick", "to": "approaching_spoon", "trigger": "robot moves away from
+      spoon", "conditions_required": {"inFrontOf(robot, spoon)": false}}]}'
+place-cup:
+  claude:
+    episode_ltl: '{"states": {"holding_cup": {"conditions": ["holding(robot,
+      cup)"], "description": "The robot is holding the cup and has not yet placed
+      it"}, "placed_on_table": {"conditions": ["on(cup, table)", "not holding(robot,
+      cup)"], "description": "The cup has been placed on the table and the robot is
+      no longer holding it"}, "placed_on_counter": {"conditions": ["on(cup, counter)",
+      "not holding(robot, cup)"], "description": "The cup has been placed on the counter
+      and the robot is no longer holding it"}}, "transitions": [{"from": "holding_cup",
+      "to": "placed_on_table", "action": "place(robot, cup, table)", "description":
+      "The robot places the cup on the table"}, {"from": "holding_cup", "to": "placed_on_counter",
+      "action": "place(robot, cup, counter)", "description": "The robot places the
+      cup on the counter"}]}'
+    episode_summary: '{"states": {"initiating_placement": {"conditions":
+      {"holding": [("robot", "cup")], "above": [("cup", "surface")], "inFrontOf":
+      [("robot", "surface")]}}, "moving_to_target": {"conditions": {"holding": [("robot",
+      "cup")], "above": [("cup", "surface")], "inFrontOf": [("robot", "surface")]}},
+      "placing_cup": {"conditions": {"holding": [("robot", "cup")], "above": [("cup",
+      "surface")], "inFrontOf": [("robot", "surface")]}}, "placement_complete": {"conditions":
+      {"holding": [], "above": [], "on": [("cup", "surface")], "inFrontOf": [("robot",
+      "surface")]}}}, "transitions": [{"from": "initiating_placement", "to": "moving_to_target",
+      "condition": "robot begins moving cup toward target placement location"}, {"from":
+      "moving_to_target", "to": "placing_cup", "condition": "cup reaches target placement
+      location above surface"}, {"from": "placing_cup", "to": "placement_complete",
+      "condition": "robot releases cup onto surface"}]}'
+  deepseek:
+    episode_ltl: '{ "holding_cup": { "conditions": { "holding": [["robot",
+      "cup"]] }, "description": "The robot is holding the cup and has not yet placed
+      it" }, "cup_placed_on_table": { "conditions": { "on": [["cup", "table"]], "holding":
+      [] }, "description": "The cup has been placed on the table" }, "cup_placed_on_counter":
+      { "conditions": { "on": [["cup", "counter"]], "holding": [] }, "description":
+      "The cup has been placed on the counter" }, "cup_placed_on_blue_surface": {
+      "conditions": { "on": [["cup", "blue_surface"]], "holding": [] }, "description":
+      "The cup has been placed on the blue surface" }, "cup_placed_on_black_cylinder":
+      { "conditions": { "on": [["cup", "black_cylinder"]], "holding": [] }, "description":
+      "The cup has been placed on the black cylinder" }, "cup_placed_on_blackCylinder":
+      { "conditions": { "on": [["cup", "blackCylinder"]], "holding": [] }, "description":
+      "The cup has been placed on the blackCylinder" }, "transitions": { "holding_cup":
+      [ "cup_placed_on_table", "cup_placed_on_counter", "cup_placed_on_blue_surface",
+      "cup_placed_on_black_cylinder", "cup_placed_on_blackCylinder" ], "cup_placed_on_table":
+      [], "cup_placed_on_counter": [], "cup_placed_on_blue_surface": [], "cup_placed_on_black_cylinder":
+      [], "cup_placed_on_blackCylinder": [] } }'
+    episode_summary: '{"states": {"holding_cup": {"description": "The
+      robot is holding the cup.", "conditions": {"robot_holds_cup": true, "cup_placed":
+      false}}}, "transitions": [{"from": "holding_cup", "to": "cup_placed", "action":
+      "place the cup"}]}'
+  gemma:
+    episode_ltl: '{"holding_cup": {"conditions": ["holding(robot, cup)"],
+      "description": "The robot is holding the cup and has not yet placed it"}, "cup_placed":
+      {"conditions": ["on(cup, surface)"], "description": "The cup has been placed
+      on the surface and is no longer held by the robot"}, "transitions": [{"from":
+      "holding_cup", "to": "cup_placed", "action": "place(robot, cup, surface)", "description":
+      "The robot places the cup onto the surface"}]}'
+    episode_summary: '{"states": {"holding_cup": {"conditions": ["holding(robot,
+      cup)", "not on(cup, surface)"], "description": "The robot is holding the cup
+      and the cup has not yet been placed on the surface"}, "placing_cup": {"conditions":
+      ["holding(robot, cup)", "on(cup, surface)"], "description": "The robot is in
+      the process of placing the cup and the cup is making contact with the surface"},
+      "cup_placed": {"conditions": ["not holding(robot, cup)", "on(cup, surface)"],
+      "description": "The robot has successfully placed the cup on the surface and
+      is no longer holding it"}, "task_failed": {"conditions": ["not holding(robot,
+      cup)", "not on(cup, surface)"], "description": "The robot has dropped or released
+      the cup before it was placed on the surface"}}, "transitions": {"holding_cup":
+      {"to_placing_cup": {"trigger": "cup reaches surface while robot is still holding
+      it", "resulting_state": "placing_cup"}, "to_task_failed": {"trigger": "robot
+      releases cup before it reaches the surface", "resulting_state": "task_failed"}},
+      "placing_cup": {"to_cup_placed": {"trigger": "robot releases cup while it is
+      on the surface", "resulting_state": "cup_placed"}, "to_holding_cup": {"trigger":
+      "robot lifts cup back up from surface", "resulting_state": "holding_cup"}},
+      "cup_placed": {"terminal": true, "description": "Task successfully completed,
+      no further transitions required"}, "task_failed": {"terminal": true, "description":
+      "Task failed, no further transitions required"}}}'
+place-spoon-in-sink:
+  claude:
+    episode_ltl: '{"states": {"ApproachingSink": {"conditions": {"holding(robot,
+      spoon)": true, "inFrontOf(robot, sink)": false}, "description": "Robot is holding
+      the spoon and moving toward the sink but has not yet arrived in front of it"},
+      "InFrontOfSink": {"conditions": {"holding(robot, spoon)": true, "inFrontOf(robot,
+      sink)": true, "above(spoon, sink)": false, "in(spoon, sink)": false}, "description":
+      "Robot is holding the spoon and is in front of the sink but has not yet positioned
+      the spoon above the sink"}, "SpoonAboveSink": {"conditions": {"holding(robot,
+      spoon)": true, "inFrontOf(robot, sink)": true, "above(spoon, sink)": true, "in(spoon,
+      sink)": false}, "description": "Robot is holding the spoon, is in front of the
+      sink, and has positioned the spoon above the sink ready to release"}, "SpoonInSink":
+      {"conditions": {"holding(robot, spoon)": false, "inFrontOf(robot, sink)": true,
+      "above(spoon, sink)": false, "in(spoon, sink)": true}, "description": "The spoon
+      has been released and is now inside the sink, task is complete"}}, "transitions":
+      [{"from": "ApproachingSink", "to": "InFrontOfSink", "trigger": "Robot arrives
+      in front of the sink while holding the spoon"}, {"from": "InFrontOfSink", "to":
+      "SpoonAboveSink", "trigger": "Robot raises and positions the spoon above the
+      sink while remaining in front of it"}, {"from": "SpoonAboveSink", "to": "SpoonInSink",
+      "trigger": "Robot releases the spoon so it falls into the sink"}, {"from": "ApproachingSink",
+      "to": "SpoonAboveSink", "trigger": "Robot arrives in front of the sink and immediately
+      positions spoon above it"}, {"from": "InFrontOfSink", "to": "SpoonInSink", "trigger":
+      "Robot directly places spoon into sink without explicitly passing through above
+      position"}]}'
+    episode_summary: '{ "initial_state": { "name": "holding_spoon_approaching_sink",
+      "conditions": [ "holding(robot, spoon)", "not inFrontOf(robot, sink)", "not
+      above(spoon, sink)" ] }, "preparation_state": { "name": "holding_spoon_in_front_of_sink",
+      "conditions": [ "holding(robot, spoon)", "inFrontOf(robot, sink)", "not above(spoon,
+      sink)" ] }, "execution_state": { "name": "placing_spoon_above_sink", "conditions":
+      [ "holding(robot, spoon)", "inFrontOf(robot, sink)", "above(spoon, sink)" ]
+      }, "final_state": { "name": "spoon_placed_in_sink", "conditions": [ "not holding(robot,
+      spoon)", "inFrontOf(robot, sink)", "above(spoon, sink)", "in(spoon, sink)" ]
+      }, "transitions": [ { "from": "holding_spoon_approaching_sink", "to": "holding_spoon_in_front_of_sink",
+      "action": "move_to_sink", "preconditions": [ "holding(robot, spoon)", "not inFrontOf(robot,
+      sink)" ], "postconditions": [ "holding(robot, spoon)", "inFrontOf(robot, sink)"
+      ] }, { "from": "holding_spoon_in_front_of_sink", "to": "placing_spoon_above_sink",
+      "action": "lift_spoon_over_sink", "preconditions": [ "holding(robot, spoon)",
+      "inFrontOf(robot, sink)", "not above(spoon, sink)" ], "postconditions": [ "holding(robot,
+      spoon)", "inFrontOf(robot, sink)", "above(spoon, sink)" ] }, { "from": "placing_spoon_above_sink",
+      "to": "spoon_placed_in_sink", "action": "release_spoon", "preconditions": [
+      "holding(robot, spoon)", "inFrontOf(robot, sink)", "above(spoon, sink)" ], "postconditions":
+      [ "not holding(robot, spoon)", "inFrontOf(robot, sink)", "above(spoon, sink)",
+      "in(spoon, sink)" ] } ] }'
+  deepseek:
+    episode_ltl: '{"states": {"holding_spoon": {"description": "Robot
+      is holding the spoon and the spoon has not yet been placed in the sink", "conditions":
+      ["holding(robot, spoon)", "not in(spoon, sink)"]}, "placing_spoon": {"description":
+      "Robot is in the process of moving the spoon toward the sink while still holding
+      it", "conditions": ["holding(robot, spoon)", "near(robot, sink)"]}, "spoon_in_sink":
+      {"description": "The spoon has been placed in the sink and the robot is no longer
+      holding it", "conditions": ["not holding(robot, spoon)", "in(spoon, sink)"]}},
+      "transitions": [{"from": "holding_spoon", "to": "placing_spoon", "action": "robot
+      moves toward sink while holding spoon", "trigger": "near(robot, sink)"}, {"from":
+      "placing_spoon", "to": "spoon_in_sink", "action": "robot releases spoon into
+      sink", "trigger": "release(robot, spoon) and in(spoon, sink)"}, {"from": "holding_spoon",
+      "to": "spoon_in_sink", "action": "robot directly places spoon in sink", "trigger":
+      "in(spoon, sink) and not holding(robot, spoon)"}]}'
+    episode_summary: '{"states": {"initial_state": {"description": "The
+      robot is holding the spoon and is positioned in front of the sink", "conditions":
+      {"robot_holding_spoon": true, "robot_in_front_of_sink": true, "spoon_in_sink":
+      false}}, "releasing_spoon": {"description": "The robot is in the process of
+      releasing the spoon into the sink", "conditions": {"robot_holding_spoon": true,
+      "robot_in_front_of_sink": true, "spoon_in_sink": false, "robot_releasing_spoon":
+      true}}, "final_state": {"description": "The robot has successfully placed the
+      spoon in the sink and is no longer holding it", "conditions": {"robot_holding_spoon":
+      false, "robot_in_front_of_sink": true, "spoon_in_sink": true, "robot_releasing_spoon":
+      false}}}, "transitions": [{"from": "initial_state", "to": "releasing_spoon",
+      "action": "robot_initiates_release", "preconditions": {"robot_holding_spoon":
+      true, "robot_in_front_of_sink": true}}, {"from": "releasing_spoon", "to": "final_state",
+      "action": "robot_completes_release", "preconditions": {"robot_holding_spoon":
+      true, "robot_in_front_of_sink": true, "robot_releasing_spoon": true}, "postconditions":
+      {"robot_holding_spoon": false, "spoon_in_sink": true, "robot_releasing_spoon":
+      false}}]}'
+  gemma:
+    episode_ltl: '{ "InitialApproach": { "conditions": { "holding": [("robot",
+      "spoon")], "inFrontOf": [("robot", "sink")] } }, "Abovesink": { "conditions":
+      { "holding": [("robot", "spoon")], "above": [("spoon", "sink")] } }, "SpoonPlaced":
+      { "conditions": { "in": [("spoon", "sink")] } }, "transitions": [ {"from": "InitialApproach",
+      "to": "Abovesink"}, {"from": "Aboveink", "to": "SpoonPlaced"} ] }'
+    episode_summary: '{"states": {"initial_state": {"conditions": ["holding(robot,
+      spoon)"], "description": "The robot is holding the spoon before any movement
+      begins"}, "approaching_sink": {"conditions": ["holding(robot, spoon)", "inFrontOf(robot,
+      sink)"], "description": "The robot is holding the spoon and has moved in front
+      of the sink"}, "positioning_over_sink": {"conditions": ["holding(robot, spoon)",
+      "inFrontOf(robot, sink)", "above(spoon, sink)"], "description": "The robot is
+      holding the spoon, is in front of the sink, and the spoon is positioned above
+      the sink"}, "releasing_spoon": {"conditions": ["inFrontOf(robot, sink)", "above(spoon,
+      sink)", "not holding(robot, spoon)"], "description": "The robot has released
+      the spoon while it is above the sink"}, "final_state": {"conditions": ["inSink(spoon)",
+      "not holding(robot, spoon)"], "description": "The spoon has been successfully
+      placed in the sink and the robot is no longer holding it"}}, "transitions":
+      [{"from": "initial_state", "to": "approaching_sink", "action": "move_to_sink",
+      "description": "The robot moves to be in front of the sink while holding the
+      spoon"}, {"from": "approaching_sink", "to": "positioning_over_sink", "action":
+      "raise_spoon_above_sink", "description": "The robot raises the spoon so that
+      it is positioned above the sink"}, {"from": "positioning_over_sink", "to": "releasing_spoon",
+      "action": "release_spoon", "description": "The robot releases the spoon while
+      it is above the sink"}, {"from": "releasing_spoon", "to": "final_state", "action":
+      "spoon_lands_in_sink", "description": "The spoon falls and lands in the sink
+      completing the task"}]}'

@@ -1,0 +1,102 @@
+move-cup:
+  claude:
+    episode_ltl: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+    episode_summary: During the execution of 'move the cup', the robot
+      should be pushing(robot, cup) or holding(robot, cup).
+    formula_conversion: At all times, the robot must either be pushing or holding
+      the cup.
+  deepseek:
+    episode_ltl: "G(pushing(robot, cup) \u2228 holding(robot, cup))"
+    episode_summary: The robot is pushing the cup or holding the cup.
+    formula_conversion: The robot is always either pushing or holding the
+      cup.
+  gemma:
+    episode_ltl: F(pushing(robot, cup) || holding(robot, cup))
+    episode_summary: pushing(robot, cup) or holding(robot, cup)
+    formula_conversion: Eventually, the robot will either push or hold the cup.
+pickup-cup:
+  claude:
+    episode_ltl: F(inFrontOf(robot, cup) U holding(robot, cup))
+    episode_summary: During the execution of 'pick the cup', the robot
+      must be inFrontOf(robot, cup) and eventually holding(robot, cup).
+    formula_conversion: Eventually, the robot will be in front of the cup and
+      will remain in front of it until it is holding the cup.
+  deepseek:
+    episode_ltl: F holding(robot, cup)
+    episode_summary: The robot is in front of the cup and is holding
+      the cup.
+    formula_conversion: The robot will eventually hold the cup.
+  gemma:
+    episode_ltl: "F(inFrontOf(robot, cup)) \u2227 F(holding(robot, cup))"
+    episode_summary: The robot should be inFrontOf(robot, cup) and eventually
+      holding(robot, cup).
+    formula_conversion: The robot must eventually be in front of the cup and
+      eventually be holding the cup.
+pickup-spoon:
+  claude:
+    episode_ltl: "F(inFrontOf(robot, spoon) \u2227 F(holding(robot, spoon)))"
+    episode_summary: During the execution of 'pick up the spoon', the robot
+      should be inFrontOf(robot, spoon) and holding(robot, spoon).
+    formula_conversion: Eventually, the robot will be in front of the spoon,
+      and after that, it will eventually be holding the spoon.
+  deepseek:
+    episode_ltl: (inFrontOf(robot, spoon) U holding(robot, spoon))
+    episode_summary: The robot is in front of the spoon.
+    formula_conversion: The robot stays in front of the spoon until it holds
+      the spoon.
+  gemma:
+    episode_ltl: F (inFrontOf(robot, spoon)) U holding(robot, spoon)
+    episode_summary: The robot must be inFrontOf(robot, spoon), and the
+      spoon may be in(spoon, cup) or in(spoon, mug), until the robot is holding(robot,
+      spoon).
+    formula_conversion: The robot must eventually move in front of the spoon
+      and remain there until it is holding the spoon.
+place-cup:
+  claude:
+    episode_ltl: "holding(robot, cup) U (on(cup, table) \u2228 on(cup,\
+      \ counter))"
+    episode_summary: During the execution of 'place the cup you are holding',
+      the robot should be holding(robot, cup) and the cup should be above(cup, surface),
+      with the robot positioned inFrontOf(robot, surface) while moving the cup toward
+      its target placement location.
+    formula_conversion: The robot continues holding the cup until it is placed
+      on either the table or the counter.
+  deepseek:
+    episode_ltl: "holding(robot, cup) U (on(cup, table) \u2228 on(cup,\
+      \ counter) \u2228 on(cup, blue_surface) \u2228 on(cup, black_cylinder) \u2228\
+      \ on(cup, blackCylinder))"
+    episode_summary: The robot holds the cup.
+    formula_conversion: The robot holds the cup until it is placed on a table,
+      counter, blue surface, black cylinder, or blackCylinder.
+  gemma:
+    episode_ltl: (holding(robot, cup)) U (on(cup, surface))
+    episode_summary: The robot must be holding(robot, cup) until the cup
+      is on(cup, surface).
+    formula_conversion: The robot must continue holding the cup until it is
+      placed on the surface.
+place-spoon-in-sink:
+  claude:
+    episode_ltl: "(holding(robot, spoon) \u2227 inFrontOf(robot, sink))\
+      \ U (holding(robot, spoon) \u2227 above(spoon, sink) \u2227 inFrontOf(robot,\
+      \ sink)) U (in(spoon, sink))"
+    episode_summary: During the execution of placing the spoon in the sink,
+      the robot should be holding(robot, spoon) and inFrontOf(robot, sink), with the
+      spoon above(spoon, sink).
+    formula_conversion: The robot must first be holding the spoon while standing
+      in front of the sink, then continue holding the spoon while positioning it above
+      the sink and remaining in front of it, until finally the spoon is placed inside
+      the sink.
+  deepseek:
+    episode_ltl: (holding(robot, spoon) U in(spoon, sink))
+    episode_summary: The robot is holding the spoon and is in front of
+      the sink.
+    formula_conversion: The robot holds the spoon until it is in the sink.
+  gemma:
+    episode_ltl: "((holding(robot, spoon) \u2227 inFrontOf(robot, sink))\
+      \ \u2B58 (holding(robot, spoon) \u2227 above(spoon, sink)) \u2B58 \u25CA in(spoon,\
+      \ sink))"
+    episode_summary: holding(robot, spoon), inFrontOf(robot, sink), and
+      above(spoon, sink).
+    formula_conversion: While holding the spoon and standing in front of the
+      sink, the robot must maintain its hold on the spoon while moving it above the
+      sink, and eventually place the spoon inside the sink.

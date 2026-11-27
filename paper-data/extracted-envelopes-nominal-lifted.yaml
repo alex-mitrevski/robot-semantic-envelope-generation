@@ -1,0 +1,50 @@
+move-X1:
+  claude:
+    episode_ltl: "G(pushing(robot, X1) \u2228 holding(robot, X1))"
+    episode_summary: During the execution of 'move the X1', the robot should be pushing(robot,
+      X1) or holding(robot, X1).
+  deepseek:
+    episode_ltl: "G(pushing(robot, X1) \u2228 holding(robot, X1))"
+    episode_summary: The robot is pushing the X1 or holding the X1.
+  gemma:
+    episode_ltl: F(pushing(robot, X1) || holding(robot, X1))
+    episode_summary: pushing(robot, X1) or holding(robot, X1)
+pickup-X1:
+  claude:
+    episode_ltl: F(inFrontOf(robot, X1) U holding(robot, X1))
+    episode_summary: During the execution of 'pick the X1', the robot must be inFrontOf(robot,
+      X1) and eventually holding(robot, X1).
+  deepseek:
+    episode_ltl: F holding(robot, X1)
+    episode_summary: The robot is in front of the X1 and is holding the X1.
+  gemma:
+    episode_ltl: "F(inFrontOf(robot, X1)) \u2227 F(holding(robot, X1))"
+    episode_summary: The robot should be inFrontOf(robot, X1) and eventually holding(robot,
+      X1).
+place-X1:
+  claude:
+    episode_ltl: "holding(robot, X1) U (on(X1, table) \u2228 on(X1, counter))"
+    episode_summary: During the execution of 'place the X1 you are holding', the robot
+      should be holding(robot, X1) and the X1 should be above(X1, surface), with the
+      robot positioned inFrontOf(robot, surface) while moving the X1 toward its target
+      placement location.
+  deepseek:
+    episode_ltl: "holding(robot, X1) U (on(X1, table) \u2228 on(X1, counter) \u2228\
+      \ on(X1, blue_surface) \u2228 on(X1, black_cylinder) \u2228 on(X1, blackCylinder))"
+    episode_summary: The robot holds the X1.
+  gemma:
+    episode_ltl: (holding(robot, X1)) U (on(X1, surface))
+    episode_summary: The robot must be holding(robot, X1) until the X1 is on(X1, surface).
+place-X1-in-X2:
+  claude:
+    episode_ltl: "(holding(robot, X1) \u2227 inFrontOf(robot, X2)) U (holding(robot,\
+      \ X1) \u2227 above(X1, X2) \u2227 inFrontOf(robot, X2)) U (in(X1, X2))"
+    episode_summary: During the execution of placing the X1 in the X2, the robot should
+      be holding(robot, X1) and inFrontOf(robot, X2), with the X1 above(X1, X2).
+  deepseek:
+    episode_ltl: (holding(robot, X1) U in(X1, X2))
+    episode_summary: The robot is holding the X1 and is in front of the X2.
+  gemma:
+    episode_ltl: "((holding(robot, X1) \u2227 inFrontOf(robot, X2)) \u2B58 (holding(robot,\
+      \ X1) \u2227 above(X1, X2)) \u2B58 \u25CA in(X1, X2))"
+    episode_summary: holding(robot, X1), inFrontOf(robot, X2), and above(X1, X2).

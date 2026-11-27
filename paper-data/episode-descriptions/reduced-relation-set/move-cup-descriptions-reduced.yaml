@@ -1,0 +1,1182 @@
+move-cup-ep0:
+- - 66
+  - The robot is in front of the cup and is likely moving towards it, possibly to
+    grasp or lift it.
+- - 67
+  - The robot is in front of the cup and is likely moving towards it, possibly to
+    grasp or lift it.
+- - 68
+  - The robot is moving in front of the cup, likely attempting to hold or lift it.
+- - 69
+  - The robot is in front of the cup and is moving towards it, possibly to pick it
+    up or place it elsewhere.
+- - 70
+  - The robot is holding the cup in its hand, positioned in front of it, and appears
+    to be moving towards it from the left side.
+- - 71
+  - The robot is moving in front of the cup, likely attempting to grasp or lift it.
+- - 72
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 73
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or lift it.
+- - 74
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 75
+  - The robot is holding the cup and moving it from an unspecified position to the
+    counter.
+- - 76
+  - The robot is holding the cup in its grippers and moving it forward.
+- - 77
+  - The robot is holding the cup in its hand.
+- - 78
+  - The robot is holding the cup.
+- - 79
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the table.
+- - 80
+  - The robot is holding the cup in its mechanical arm, preparing to move it from
+    its current position on the table.
+- - 81
+  - The robot is holding the cup and moving it from its current position to the counter
+    or table.
+- - 82
+  - The robot is holding the cup in its hand.
+- - 83
+  - The robot is holding the cup and moving it from an unknown initial position to
+    the counter.
+- - 84
+  - The robot is holding the cup in its grasp, which involves the relation "holding(x,
+    y)" where x represents the robot and y represents the cup.
+- - 85
+  - The robot is holding the cup in its hand and moving it forward.
+- - 86
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 87
+  - The robot is holding the cup in its gripper and moving it from one location to
+    another.
+- - 88
+  - The robot is holding the cup in its gripper, with its hand positioned in front
+    of the cup.
+- - 89
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 90
+  - The robot is holding the cup in its gripper.
+move-cup-ep1:
+- - 37
+  - The robot is moving in front of the cup, likely attempting to grasp or lift it.
+- - 38
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 39
+  - The robot is moving in front of the cup, likely attempting to grasp or lift it.
+- - 40
+  - The robot is moving towards the cup, likely intending to either pick it up or
+    move it. It is positioned to the left of the cup, indicating an interaction involving
+    the cup.
+- - 41
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 42
+  - The robot is moving the cup by positioning it in front of or beside another object,
+    possibly using its sensors to determine the most efficient path around obstacles
+    like the mug and the green object.
+- - 43
+  - The robot is holding the cup in its grippers and moving it around the table.
+- - 44
+  - The robot is holding the cup and moving it upward or towards itself.
+- - 45
+  - The robot is holding the cup with its gripper, preparing to either pick it up
+    or place it down.
+- - 46
+  - The robot is moving towards the cup, positioned in front of it, and appears to
+    be in the process of either grasping or lifting it.
+- - 47
+  - The robot is holding the cup in its grasp, preparing to lift it from its current
+    position on the counter.
+- - 48
+  - The robot is holding the cup.
+- - 49
+  - The robot is holding the cup in its hand and is likely moving it by lifting it
+    up or placing it down.
+- - 50
+  - The robot is holding the cup and moving it from its current position to the counter.
+- - 51
+  - The robot is holding the cup.
+- - 52
+  - The robot is holding the cup in its hand, which is in front of the cup.
+- - 53
+  - The robot is holding the cup.
+- - 54
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 55
+  - The robot is holding the cup in its hand.
+- - 56
+  - The robot is holding the cup in its hand.
+- - 57
+  - The robot is holding the cup in its hand, positioned in front of the cup, indicating
+    an action related to moving or manipulating the cup.
+- - 58
+  - The robot is holding the cup in its gripper.
+- - 59
+  - The robot is holding the cup in its hand and is in front of the cup.
+move-cup-ep10:
+- - 45
+  - The robot is holding the cup in its hand.
+- - 46
+  - The robot is holding the cup in its hand.
+- - 47
+  - The robot is holding the cup in its hand.
+- - 48
+  - The robot is moving towards the cup, likely intending to either pick it up or
+    move it. It is positioned to the left of the cup, indicating an interaction involving
+    the cup.
+- - 49
+  - The robot is likely holding the cup in its gripper, positioned to the left of
+    the cup, and appears to be moving towards it, possibly preparing to pick it up
+    or move it.
+- - 50
+  - The robot is in front of the cup and is likely moving towards it, possibly to
+    grasp or lift it.
+- - 51
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or lift it.
+- - 52
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 53
+  - The robot is moving the cup by adjusting its position relative to other objects
+    on the counter. It may be moving the cup closer to or further from the mug, the
+    bottle, and the green object.
+- - 54
+  - The robot is holding the cup in its grippers and is moving it around the counter,
+    potentially adjusting its position relative to other objects such as the mug,
+    the green object, and the black container.
+- - 55
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 56
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 57
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 58
+  - The robot is holding the cup in its mechanical hand or gripper.
+- - 59
+  - The robot is holding the cup in its hand.
+- - 60
+  - The robot is holding the cup in its gripper, which is positioned below the cup,
+    suggesting that the robot is moving the cup upwards.
+- - 61
+  - The robot is holding the cup in its gripper.
+- - 62
+  - The robot is holding the cup in its gripper, positioned in front of the cup, indicating
+    an attempt to move or manipulate the cup.
+- - 63
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    counter.
+- - 64
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 65
+  - The robot is holding the cup and moving it from one location to another.
+- - 66
+  - The robot is holding the cup in its gripper, which is positioned above the cup.
+- - 67
+  - The robot is holding the cup.
+- - 68
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 69
+  - The robot is holding the cup in its gripper, which is positioned directly above
+    the cup.
+- - 70
+  - The robot is holding the cup in its gripper, which is in front of the cup.
+move-cup-ep11:
+- - 28
+  - The robot is likely using its grippers to hold or manipulate the cup, possibly
+    moving it to the left, right, above, below, or in front of another object on the
+    table.
+- - 29
+  - The robot is likely holding the cup in its grippers and moving it towards the
+    mug or the green piece of paper on the table.
+- - 30
+  - The robot is interacting with the cup by moving it in relation to other objects
+    on the table. It may be moving the cup closer to the mug, the toy, or the book,
+    or it could be moving it away from these objects.
+- - 31
+  - The robot is likely using its mechanical arm to adjust the cup's position relative
+    to other objects on the counter. It may be moving the cup closer to or further
+    from another object, such as the mug or the coaster, potentially for alignment
+    or to clear space.
+- - 32
+  - The robot is likely holding the cup and moving it around the counter, possibly
+    adjusting its position relative to other items such as the mug, the green piece
+    of paper, or the blue object.
+- - 33
+  - The robot is moving towards the cup, likely intending to either grasp it or lift
+    it. It is positioned in front of the cup, indicating it is the primary object
+    of its action.
+- - 34
+  - The robot is likely holding the cup and moving it around the counter, possibly
+    adjusting its position relative to other items such as the mug, the phone, or
+    the green object.
+- - 35
+  - The robot is likely holding the cup in its grippers and moving it towards the
+    mug or the phone on the table.
+- - 36
+  - The robot is holding the cup and moving it, possibly lifting it from its current
+    position on the counter.
+- - 37
+  - The robot is holding the cup in its arm and moving it from one location to another.
+- - 38
+  - The robot is likely performing a manipulation task involving the cup, possibly
+    moving it to a different position on the table. It may be lifting, pushing, or
+    repositioning the cup relative to other items such as the mug, green marker, or
+    other objects present on the surface.
+- - 39
+  - The robot is holding the cup and moving it to the left side of the table.
+- - 40
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the target of its action.
+- - 41
+  - The robot is holding the cup with its hand, which is placed near the cup, indicating
+    an action such as picking up or placing the cup.
+- - 42
+  - The robot is likely holding the cup and placing it on a surface or object next
+    to another item on the counter.
+- - 43
+  - The robot is holding the cup.
+- - 44
+  - The robot is holding the cup.
+- - 45
+  - The robot is holding the cup in its arm and moving it, likely to place it in a
+    new position on the counter.
+- - 46
+  - The robot is holding the cup with its hand, which is placed above the cup, indicating
+    an action such as picking up or placing the cup.
+- - 47
+  - The robot is holding the cup in its hand.
+- - 48
+  - The robot is holding the cup with its hand, which is positioned in front of the
+    cup on the counter.
+- - 49
+  - The robot is holding the cup with its hand and moving it forward.
+- - 50
+  - The robot is holding the cup in front of it, likely preparing to move it to a
+    new position on the table.
+- - 51
+  - The robot is holding the cup with its hand, which is positioned in front of the
+    cup.
+- - 52
+  - The robot is holding the cup with its hand, positioned over the counter.
+- - 53
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    counter.
+- - 54
+  - The robot is holding the cup with its hand.
+- - 55
+  - The robot is holding the cup with its hand, positioned in front of the cup on
+    the counter.
+- - 56
+  - The robot is holding the cup in its hand, which is in front of the cup.
+- - 57
+  - The robot is holding the cup in its hand.
+- - 58
+  - The robot is holding the cup in its hand, with its arm positioned in front of
+    the cup.
+- - 59
+  - The robot is holding the cup in its hand, which is in front of the cup.
+- - 60
+  - The robot is holding the cup in its hand and is moving it by lifting it up from
+    the surface.
+- - 61
+  - The robot is holding the cup with its gripper, which is positioned over the cup.
+    The robot's arm is extended towards the cup, indicating active manipulation of
+    the cup.
+- - 62
+  - The robot is holding the cup.
+- - 63
+  - The robot is holding the cup in its gripper.
+- - 64
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 65
+  - The robot is holding the cup in its hand, which is positioned in front of it.
+    The robot is likely using this hand to move the cup.
+- - 66
+  - The robot is holding the cup in its gripper, positioned in front of the cup, indicating
+    an attempt to move or manipulate the cup.
+- - 67
+  - The robot is holding the cup with its grippers, which are positioned in front
+    of the cup.
+- - 68
+  - The robot is holding the cup in its gripper, which is positioned directly above
+    the cup.
+move-cup-ep2:
+- - 45
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or lift it.
+- - 46
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 47
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned to the left of the cup and in front of it.
+- - 48
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the target of its action.
+- - 49
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    table.
+- - 50
+  - The robot is holding the cup in its hand.
+- - 51
+  - The robot is moving towards the cup, positioned in front of it, and appears to
+    be preparing to interact with it by either grasping or lifting it.
+- - 52
+  - The robot is holding the black mug in its left hand and appears to be moving it
+    from one location to another.
+- - 53
+  - The robot is holding the cup and moving it in front of another object on the table,
+    likely to place it in a new position or interact with it in some way.
+- - 54
+  - The robot is holding the cup in its gripper.
+- - 55
+  - The robot is holding the cup with its hand.
+- - 56
+  - The robot is holding the cup in its hand.
+- - 57
+  - The robot is holding the cup in its grippers and moving it around the workspace.
+- - 58
+  - The robot is holding the cup in its gripper.
+- - 59
+  - The robot is holding the cup in its hand.
+- - 60
+  - The robot is holding the cup in its gripper, which is in front of the cup.
+- - 61
+  - The robot is holding the cup in its hand, which is in front of the cup.
+- - 62
+  - The robot is holding the cup in its hand, which is in front of the cup.
+- - 63
+  - The robot is holding the cup in its left hand and moving it towards the left side
+    of the counter.
+- - 64
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 65
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 66
+  - The robot is holding the cup in its gripper, which is positioned over the cup.
+    The robot's arm is extended towards the cup, indicating an attempt to move or
+    lift the cup.
+move-cup-ep3:
+- - 33
+  - The robot is holding the cup.
+- - 34
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 35
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 36
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the primary object of its action.
+- - 37
+  - The robot is holding the cup in its hand, positioned in front of it, and appears
+    to be moving towards it from the left side.
+- - 38
+  - The robot is moving in front of the cup, likely attempting to grasp or lift it.
+- - 39
+  - The robot is moving in front of the cup, likely attempting to hold or lift it.
+- - 40
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or lift it.
+- - 41
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned in front of the cup, suggesting it is the target of its action.
+- - 42
+  - The robot is moving in front of the cup, likely attempting to grasp or lift it.
+- - 43
+  - The robot is holding the cup in front of another object.
+- - 44
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 45
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 46
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned to the left of the cup and in front of it.
+- - 47
+  - The robot is holding the cup and moving it from a higher position to a lower position
+    on the counter or table.
+- - 48
+  - The robot is likely using its mechanical arm to adjust the cup's position, possibly
+    moving it closer to itself or away from other objects on the counter.
+- - 49
+  - The robot is holding the cup.
+- - 50
+  - The robot is holding the cup in its hand and is moving it by lifting it up from
+    the surface.
+- - 51
+  - The robot is holding the cup in its hand, preparing to lift it from the surface.
+- - 52
+  - The robot is holding the cup in its grippers and moving it around the workspace.
+- - 53
+  - The robot is holding the cup and moving it in front of itself.
+- - 54
+  - The robot is holding the cup and moving it from an unknown initial position to
+    the counter.
+- - 55
+  - The robot is holding the cup and moving it in front of itself.
+- - 56
+  - The robot is holding the cup in its hand.
+- - 57
+  - The robot is holding the cup in its hand, which is in front of the cup.
+- - 58
+  - The robot is holding the cup with its grippers, which are in front of the cup.
+- - 59
+  - The robot is holding the cup and moving it from one location to another.
+move-cup-ep4:
+- - 44
+  - The robot is in front of the cup and is likely moving towards it, possibly to
+    grasp or lift it.
+- - 45
+  - The robot is holding the cup in its arm and appears to be moving it upward or
+    towards itself.
+- - 46
+  - The robot is holding the cup and moving it upward or towards itself.
+- - 47
+  - The robot is moving towards the cup, possibly intending to either pick it up or
+    adjust its position relative to the cup. This action involves the robot using
+    its mechanical arm to interact with the cup, which is located on the counter.
+- - 48
+  - The robot is holding the cup in its gripper and moving it from its current position
+    on the counter to a new location.
+- - 49
+  - The robot is holding the cup in its left hand and is moving it in front of itself.
+- - 50
+  - The robot is holding the cup in its grasp, preparing to lift it from its current
+    position on the counter.
+- - 51
+  - The robot is holding the cup.
+- - 52
+  - The robot is holding the cup in its hand.
+- - 53
+  - The robot is holding the cup in its mechanical arm, positioning itself in front
+    of the cup. It seems to be either grasping or lifting the cup, preparing to move
+    it to a new location.
+- - 54
+  - The robot is holding the cup.
+- - 55
+  - The robot is holding the cup in its gripper.
+- - 56
+  - The robot is holding the cup in its hand.
+- - 57
+  - The robot is holding the cup and moving it.
+- - 58
+  - The robot is holding the cup in its hand, and its arm is in front of the cup.
+- - 59
+  - The robot is holding the cup in its hand.
+- - 60
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 61
+  - The robot is holding the cup in its hand.
+- - 62
+  - The robot is holding the cup in its hand, which is in front of the cup.
+move-cup-ep5:
+- - 40
+  - The robot is holding the cup in its hand, positioning it for movement.
+- - 41
+  - The robot is holding the cup in its hand, positioning it for movement.
+- - 42
+  - The robot is holding the cup with its hand.
+- - 43
+  - The robot is holding the cup with its hand, preparing to move or reposition it.
+- - 44
+  - The robot is holding the cup in its hand, as indicated by the close proximity
+    between the robot and the cup, and the orientation suggesting an attempt to move
+    or interact with the cup.
+- - 45
+  - The robot is holding the cup and placing it on the counter in front of itself.
+- - 46
+  - The robot is holding the cup and moving it from one location to another on the
+    counter.
+- - 47
+  - The robot is holding the cup and moving it from its previous position to the counter.
+- - 48
+  - The robot is holding the cup in its hand, preparing to move it from its current
+    position on the counter.
+- - 49
+  - The robot is holding the cup.
+- - 50
+  - The robot is holding the cup in its hand.
+- - 51
+  - The robot is holding the cup in its hand.
+- - 52
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 53
+  - The robot is holding the cup in its gripper, positioned above the cup on the counter.
+- - 54
+  - The robot is holding the cup in its hand and moving it forward.
+- - 55
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 56
+  - The robot is holding the cup with its hand, which is positioned in front of the
+    cup. This indicates that the robot is either picking up or moving the cup.
+- - 57
+  - The robot is holding the cup in its hand.
+- - 58
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 59
+  - The robot is holding the cup in its gripper, which is positioned above the cup.
+move-cup-ep6:
+- - 42
+  - The robot is holding the black mug labeled "lof" with its gripper, positioned
+    in front of the mug, and appears to be preparing to move or lift it.
+- - 43
+  - The robot is holding the black mug labeled "lof" in its grippers, preparing to
+    move it from its current position.
+- - 44
+  - The robot is holding the black mug labeled "lof" in its grippers and is attempting
+    to move it from its current position.
+- - 45
+  - The robot is holding the black mug labeled "loaf" in its grippers, positioned
+    in front of it, and appears to be moving or adjusting the mug's location.
+- - 46
+  - The robot is holding the cup with its gripper, likely preparing to lift or move
+    it.
+- - 47
+  - The robot is holding the cup in front of another object or possibly lifting it
+    slightly.
+- - 48
+  - The robot is holding the cup.
+- - 49
+  - The robot is likely moving the cup by adjusting its position relative to other
+    objects on the table. It may be moving the cup closer to or further from the mug,
+    the book, and the green object.
+- - 50
+  - The robot is likely using its grippers to hold the cup and repositioning it, possibly
+    moving it to the left, right, or adjusting its angle.
+- - 51
+  - The robot is holding the cup.
+- - 52
+  - The robot is holding the black mug labeled "loft" and moving it from its current
+    position to another location on the table.
+- - 53
+  - The robot is holding the cup and moving it.
+- - 54
+  - The robot is holding the cup in its hand.
+- - 55
+  - The robot is likely holding the cup and moving it from one surface to another,
+    possibly placing it on a different surface or adjusting its position relative
+    to other objects on the table.
+- - 56
+  - The robot is holding the cup in its arm and moving it from one position to another
+    on the counter.
+- - 57
+  - The robot is holding the cup.
+- - 58
+  - The robot is holding the cup.
+- - 59
+  - The robot is holding the cup and moving it from its current position (possibly
+    the mug holder) to the counter.
+- - 60
+  - The robot is holding the cup in its hand, positioning it for movement.
+- - 61
+  - The robot is likely holding the cup in its gripper and moving it around the counter,
+    possibly adjusting its position relative to other items such as the mug or the
+    book.
+- - 62
+  - The robot is holding the black mug labeled "koff" with its grippers, likely preparing
+    to move it from its current position.
+- - 63
+  - The robot is holding the cup and moving it from one side of the table to another,
+    possibly adjusting its position or orientation.
+- - 64
+  - The robot is likely holding the cup in its gripper and moving it from one location
+    to another on the table, possibly to the left or right side.
+- - 65
+  - The robot is holding the cup with its hand, positioning itself to move it.
+- - 66
+  - The robot is holding the cup in its hand.
+- - 67
+  - The robot is holding the cup in its hand.
+- - 68
+  - The robot is in front of the black mug and is likely moving towards it, possibly
+    to interact with it.
+- - 69
+  - The robot is holding the cup and moving it from an unknown initial position to
+    the counter.
+- - 70
+  - The robot is holding the cup in its arm and moving it from one location to another,
+    likely placing it on the counter.
+- - 71
+  - The robot is holding the cup with its hand.
+- - 72
+  - The robot is holding the cup with its hand.
+- - 73
+  - The robot is holding the black mug with its arm.
+- - 74
+  - The robot is holding the cup.
+- - 75
+  - The robot is holding the cup in its hand and appears to be moving it from one
+    location to another, likely placing it on the counter or adjusting its position.
+- - 76
+  - The robot is holding the cup in its hand, positioned above the counter.
+- - 77
+  - The robot is holding the cup in its hand.
+- - 78
+  - The robot is holding the cup with its grippers, positioned in front of the cup,
+    likely attempting to move or lift it.
+- - 79
+  - The robot is holding the cup in its grippers and moving it around the workspace.
+- - 80
+  - The robot is holding the cup with its hand.
+- - 81
+  - The robot is holding the cup and moving it from one location to another.
+- - 82
+  - The robot is holding the cup with its grippers, which are positioned in front
+    of the cup.
+- - 83
+  - The robot is holding the cup with its grippers, which are positioned in front
+    of the cup.
+- - 84
+  - The robot is holding the cup.
+- - 85
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 86
+  - The robot is holding the cup.
+- - 87
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 88
+  - The robot is holding the cup and moving it from one location to another.
+- - 89
+  - The robot is moving the cup by adjusting its position relative to other objects
+    on the counter. It may be moving the cup to the left or right using one of its
+    mechanical arms.
+- - 90
+  - The robot is moving the cup by adjusting its position relative to other objects
+    on the counter. It appears to be using its mechanical arm to manipulate the cup,
+    potentially shifting it to the left or right to clear space or align with another
+    object.
+- - 91
+  - The robot is holding the cup with its hand, positioning itself to move it.
+- - 92
+  - The robot is holding the cup with its arm, which is positioned above the cup.
+    This indicates that the robot is either lifting the cup or preparing to move it.
+- - 93
+  - The robot is holding the cup in its gripper, positioned in front of the cup, indicating
+    an attempt to move or manipulate the cup.
+- - 94
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 95
+  - The robot is holding the cup with its hand, positioned in front of the cup on
+    the counter.
+- - 96
+  - The robot is holding the cup in its hand.
+- - 97
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 98
+  - The robot is holding the cup in its hand.
+- - 99
+  - The robot is holding the cup in its hand.
+- - 100
+  - The robot is holding the cup in its left hand and moving it from the left side
+    of the counter to the right side.
+- - 101
+  - The robot is holding the cup in its hand.
+- - 102
+  - The robot is holding the cup in its hand, which is in front of the cup.
+- - 103
+  - The robot is holding the cup in its hand.
+- - 104
+  - The robot is holding the cup in its hand, positioned above the counter.
+- - 105
+  - The robot is holding the cup with its hand, which is positioned in front of the
+    cup and below it.
+- - 106
+  - The robot is holding the cup with its mechanical arm, likely preparing to move
+    it to a new location.
+- - 107
+  - The robot is holding the cup in its left hand, positioned in front of the cup,
+    indicating an attempt to move or lift the cup.
+- - 108
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 109
+  - The robot is holding the cup in its gripper.
+- - 110
+  - The robot is holding the cup in its hand, which is positioned above the cup.
+- - 111
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+move-cup-ep7:
+- - 24
+  - The robot is holding the cup with its gripper, which is positioned above the cup,
+    suggesting an attempt to lift or move the cup.
+- - 25
+  - The robot is holding the cup with its gripper, preparing to move it.
+- - 26
+  - The robot is holding the cup with its gripper, which is positioned above the cup,
+    suggesting an attempt to lift or move it.
+- - 27
+  - The robot is holding the cup and moving it forward.
+- - 28
+  - The robot is holding the cup and moving it from its current position to the table.
+- - 29
+  - The robot is holding the cup in its arm and moving it from one position to another
+    on the table.
+- - 30
+  - The robot is holding the cup with its gripper and moving it forward.
+- - 31
+  - The robot is likely holding the cup and placing it on a surface or another object
+    in front of or beside other items on the table.
+- - 32
+  - The robot is holding the cup with its hand, positioning itself to either lift
+    or move the cup.
+- - 33
+  - The robot is holding the cup with its hand, positioning itself to either lift
+    or move the cup.
+- - 34
+  - The robot is using its mechanical arm to manipulate the cup's position relative
+    to other objects on the table. It appears to be moving the cup closer to or further
+    from another object, potentially for a specific task like placing it on a coaster
+    or adjusting its orientation.
+- - 35
+  - The robot is using its mechanical arm to manipulate the cup's position relative
+    to other objects on the table. It may be moving the cup closer to or further from
+    another object, such as the mug or the book, potentially for alignment or to clear
+    space.
+- - 36
+  - The robot is holding the cup with its gripper, likely preparing to move it. It
+    may be lifting the cup off the table or repositioning it to a new location.
+- - 37
+  - The robot is holding the cup and moving it in front of another object on the table,
+    likely to reposition it for better alignment or to clear space.
+- - 38
+  - The robot is holding the cup in its gripper and appears to be moving it from one
+    location to another on the table. It is likely trying to reposition the cup to
+    facilitate another task or to clear space for further actions.
+- - 39
+  - The robot is holding the black mug and moving it around, likely using its gripper
+    mechanism to lift and place the mug in different positions on the table.
+- - 40
+  - The robot is holding the black cup in its grippers, positioned in front of it,
+    and appears to be moving it towards a new location on the table.
+- - 41
+  - The robot is holding the black mug and moving it around, likely lifting or placing
+    it down.
+- - 42
+  - The robot is holding the black cup in its grippers and moving it from one location
+    to another.
+- - 43
+  - The robot is holding the cup in its arm and moving it from one position to another
+    on the counter.
+- - 44
+  - The robot is holding the black mug with its gripper and appears to be moving it,
+    possibly rotating or repositioning it.
+- - 45
+  - The robot is holding the cup in its hand.
+- - 46
+  - The robot is holding the cup and moving it in front of another object or surface.
+- - 47
+  - The robot is holding the cup in its arm and moving it from one position to another,
+    likely placing it on the counter.
+- - 48
+  - The robot is likely holding the cup and placing it on a new surface or object,
+    possibly using its grippers to manipulate the cup's position.
+- - 49
+  - The robot is holding the cup with its hand, positioning itself to move it.
+- - 50
+  - The robot is holding the cup in front of it, likely preparing to move it to a
+    new position on the table. This action involves the robot's mechanical arm positioning
+    the cup relative to other objects on the table.
+- - 51
+  - The robot is likely holding the cup and moving it from one location to another,
+    possibly placing it on the counter or table.
+- - 52
+  - The robot is holding the cup with its gripper, likely preparing to move it to
+    a new location on the table.
+- - 53
+  - The robot is holding the cup with its hand, positioning itself in front of it.
+    This action suggests the robot is attempting to either pick up or adjust the cup's
+    location.
+- - 54
+  - The robot is holding the cup and moving it from its current position to the counter.
+- - 55
+  - The robot is holding the cup in its grippers and moving it from one location to
+    another.
+- - 56
+  - The robot is holding the cup and moving it from one location to another.
+- - 57
+  - The robot is holding the cup and moving it in front of itself.
+- - 58
+  - The robot is holding the cup with its hand, likely preparing to move it from one
+    location to another.
+- - 59
+  - The robot is holding the cup in its hand and moving it from one location to another,
+    likely placing it on a different surface or adjusting its position.
+- - 60
+  - The robot is holding the cup with its hand, which is positioned in front of the
+    cup.
+- - 61
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 62
+  - The robot is holding the cup in its grippers.
+- - 63
+  - The robot is holding the cup.
+- - 64
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    counter.
+- - 65
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 66
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    counter.
+- - 67
+  - The robot is holding the cup.
+- - 68
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    counter.
+- - 69
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 70
+  - The robot is holding the black mug in its grippers, which are positioned in front
+    of the mug.
+- - 71
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 72
+  - The robot is moving towards the cup, likely intending to hold or lift it.
+- - 73
+  - The robot is holding the cup with its hand and moving it forward.
+- - 74
+  - The robot is holding the cup in front of it and is likely in the process of moving
+    it closer to itself or adjusting its position relative to other objects on the
+    table.
+- - 75
+  - The robot is moving its arm towards the cup, which is located to its left. The
+    robot seems to be preparing to either hold or lift the cup.
+- - 76
+  - The robot is holding the cup and moving it around the counter, potentially changing
+    its position relative to other objects such as the mug and the coffee cup.
+- - 77
+  - The robot is holding the cup with its mechanical arm, indicating an action of
+    either picking up or placing the cup. This suggests the robot is moving the cup
+    between different positions on the counter or table.
+- - 78
+  - The robot is holding the cup in its gripper and appears to be moving it by positioning
+    its arm in front of the cup.
+- - 79
+  - The robot is holding the cup in its gripper, positioned above the cup, and appears
+    to be either moving the cup or preparing to move it.
+- - 80
+  - The robot is holding the cup in its hand.
+- - 81
+  - The robot is holding the cup in its hand, which is in front of the cup.
+- - 82
+  - The robot is holding the cup.
+- - 83
+  - The robot is holding the cup in its hand, which is positioned in front of the
+    cup. This indicates that the robot is either picking up or placing the cup.
+- - 84
+  - The robot is holding the cup in its left hand, with the cup positioned in front
+    of it on the counter.
+- - 85
+  - The robot is holding the cup in its left hand, positioned in front of the cup,
+    indicating an attempt to move or reposition it.
+- - 86
+  - The robot is holding the cup with its hand, positioned in front of the cup on
+    the counter.
+- - 87
+  - The robot is holding the cup and moving it from its current position on the counter
+    to another location.
+- - 88
+  - The robot is holding the cup and moving it from one location to another.
+- - 89
+  - The robot is holding the cup and moving it from one location to another.
+- - 90
+  - The robot is holding the cup in its hand.
+- - 91
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 92
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 93
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 94
+  - The robot is holding the cup in its gripper and is positioned above the cup, likely
+    preparing to move it.
+move-cup-ep8:
+- - 43
+  - The robot is holding the cup with its gripper, positioned in front of the cup,
+    and appears to be moving it from its current location.
+- - 44
+  - The robot is holding the cup and moving it from one location to another on the
+    table.
+- - 45
+  - The robot is holding the cup and placing it on its surface.
+- - 46
+  - The robot is holding the cup with its gripper and is likely in the process of
+    moving or lifting the cup.
+- - 47
+  - The robot is holding the cup in its hand.
+- - 48
+  - The robot is holding the black mug.
+- - 49
+  - The robot is holding the black mug and lifting it slightly off the table.
+- - 50
+  - The robot is holding the black mug with its gripper and moving it from one location
+    to another.
+- - 51
+  - The robot is likely using its mechanical arm to manipulate the cup's position,
+    possibly moving it to the left, right, or behind another object on the table.
+- - 52
+  - The robot is holding the cup and moving it around the table, possibly adjusting
+    its position relative to other objects such as the mug, book, and green piece
+    of paper.
+- - 53
+  - The robot is holding the cup with its hand and appears to be moving it by lifting
+    it slightly.
+- - 54
+  - The robot is holding the cup in its grippers and appears to be moving it from
+    one location to another.
+- - 55
+  - The robot is holding the cup with its hand, positioning itself to move it.
+- - 56
+  - The robot is holding the cup.
+- - 57
+  - The robot is holding the cup in its hand.
+- - 58
+  - The robot is holding the cup in its gripper.
+- - 59
+  - The robot is holding the cup in its hand.
+- - 60
+  - The robot is holding the cup with its hand, which is positioned on the table.
+- - 61
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 62
+  - The robot is holding the cup in its gripper, positioned in front of the cup, likely
+    attempting to either pick it up or place it down.
+- - 63
+  - The robot is holding the cup in its hand.
+- - 64
+  - The robot is holding the cup in its hand.
+- - 65
+  - The robot is holding the cup and moving it from its current position to the counter.
+- - 66
+  - The robot is holding the cup with its gripper and appears to be moving it around
+    the table, potentially rotating or repositioning it.
+- - 67
+  - The robot is using its knowledge of the spatial relationships around the cup to
+    determine its position relative to other objects. It is likely moving towards
+    the cup to either grasp it or adjust its position, given that it is positioned
+    to the right of an adjacent object.
+- - 68
+  - The robot is likely moving the cup by adjusting its position relative to other
+    objects on the shelf. It may be shifting the cup to the left or right, potentially
+    to free up space or to align itself with another object.
+- - 69
+  - The robot is holding the cup and moving it around the table, likely shifting its
+    position relative to other objects such as the mug and the green object.
+- - 70
+  - The robot is holding the cup with its arm, preparing to move it by lifting or
+    pushing it.
+- - 71
+  - The robot is holding the cup and moving it.
+- - 72
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    counter.
+- - 73
+  - The robot is likely holding the cup, as it is positioned to the left of the cup
+    and appears to be moving towards it. This suggests the robot is using its arm
+    or gripper to interact with the cup.
+- - 74
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 75
+  - The robot is holding the cup with its hand.
+- - 76
+  - The robot is holding the cup with its hand, likely preparing to move it from one
+    location to another.
+- - 77
+  - The robot is holding the cup in its arm and moving it from one location to another.
+- - 78
+  - The robot is holding the cup in its grippers, positioned in front of the cup,
+    likely attempting to move or lift it.
+- - 79
+  - The robot is holding the cup in its grippers and moving it towards the left side
+    of the counter.
+- - 80
+  - The robot is holding the cup in its grippers and moving it from one location to
+    another on the counter.
+- - 81
+  - The robot is holding the black mug with its grippers.
+- - 82
+  - The robot is holding the cup in its grippers.
+- - 83
+  - The robot is holding the cup in its grippers.
+- - 84
+  - The robot is holding the black mug with its gripper.
+- - 85
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 86
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 87
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    above the table.
+- - 88
+  - The robot is holding the cup with its mechanical arm.
+- - 89
+  - The robot is holding the cup with its hand, positioning itself to move the cup
+    from its current location on the counter.
+- - 90
+  - The robot is holding the cup in its mechanical arm, preparing to move it from
+    its current position to another location.
+- - 91
+  - The robot is holding the cup with its mechanical arm, positioned above the cup,
+    suggesting an attempt to either lift or move the cup.
+- - 92
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 93
+  - The robot is holding the cup with its hand, which is in front of the cup and positioned
+    on the counter.
+- - 94
+  - The robot is moving towards the cup, possibly intending to pick it up or adjust
+    its position relative to the cup. This can be described using the relations "leftOf,"
+    "inFrontOf," and "holding."
+- - 95
+  - The robot is holding the cup and moving it from one side of the counter to another,
+    possibly to place it closer to itself or to rearrange the items on the counter.
+- - 96
+  - The robot is holding the cup and moving it.
+- - 97
+  - The robot is holding the cup and moving it from its current position to another
+    location.
+- - 98
+  - The robot is holding the cup.
+- - 99
+  - The robot is holding the cup with its hand and moving it forward.
+- - 100
+  - The robot is holding the cup with its hand and moving it slightly.
+- - 101
+  - The robot is holding the cup.
+- - 102
+  - The robot is holding the cup in its hand.
+- - 103
+  - The robot is holding the cup in its hand.
+- - 104
+  - The robot is holding the cup in its left hand, positioned in front of the cup,
+    indicating an attempt to move or lift the cup.
+- - 105
+  - The robot is holding the cup.
+- - 106
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    counter.
+- - 107
+  - The robot is holding the cup in its grippers, positioned in front of the cup,
+    indicating an attempt to move or manipulate the cup.
+- - 108
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned to the left of the cup and in front of it, indicating it is approaching
+    from the left side.
+- - 109
+  - The robot is holding the cup with its hand, which is positioned in front of the
+    cup and below it.
+- - 110
+  - The robot is holding the cup with its grippers, positioned in front of the cup,
+    indicating an attempt to move or manipulate the cup.
+- - 111
+  - The robot is holding the cup in its grippers and moving it from one location to
+    another, possibly picking it up or placing it down.
+- - 112
+  - The robot is holding the cup in its gripper, positioned above the cup, and appears
+    to be either moving the cup or preparing to move it.
+- - 113
+  - The robot is holding the cup in its grippers, which are positioned in front of
+    the cup.
+- - 114
+  - The robot is holding the cup with its grippers, positioned in front of the cup,
+    indicating an attempt to move or manipulate the cup.
+move-cup-ep9:
+- - 44
+  - The robot is moving towards the cup, likely intending to either grasp it or lift
+    it. It is positioned in front of the cup, indicating it is the primary object
+    of its action.
+- - 45
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned to the left of the cup and in front of it.
+- - 46
+  - The robot is moving in front of the cup, likely attempting to grasp or lift it.
+- - 47
+  - The robot is moving towards the cup, likely intending to either grasp it or lift
+    it. Its position indicates it is using its front-facing mechanism for this action.
+- - 48
+  - The robot is moving towards the cup, positioned in front of it, and appears to
+    be in the process of either grasping or lifting it.
+- - 49
+  - The robot is moving towards the cup, likely intending to hold or lift it. It is
+    positioned to the left of the cup and in front of it.
+- - 50
+  - The robot is in front of the cup and appears to be moving towards it, possibly
+    intending to hold or lift it.
+- - 51
+  - The robot is holding the cup.
+- - 52
+  - The robot is holding the cup and moving it from one location to another.
+- - 53
+  - The robot is holding the cup in its gripper.
+- - 54
+  - The robot is holding the cup with its hand, which is in front of the cup on the
+    counter.
+- - 55
+  - The robot is holding the cup and moving it from a higher surface to a lower surface.
+- - 56
+  - The robot is holding the cup in its hand.
+- - 57
+  - The robot is holding the cup.
+- - 58
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 59
+  - The robot is holding the cup.
+- - 60
+  - The robot is holding the cup in its hand and moving it forward.
+- - 61
+  - The robot is holding the cup in its gripper and moving it from one location to
+    another.
+- - 62
+  - The robot is holding the cup in its hand and is moving it by lifting it up from
+    its current position.
+- - 63
+  - The robot is holding the cup with its hand, positioning itself to move the cup
+    from its current location on the counter.
+- - 64
+  - The robot is holding the cup in its hand, with the cup positioned in front of
+    it. The robot's arm is extended towards the cup, indicating an action related
+    to the cup, possibly moving it or preparing to move it.
+- - 65
+  - The robot is holding the cup in its gripper and moving it from one location to
+    another, likely from the counter to a different area of the kitchen.
+- - 66
+  - The robot is holding the cup in its gripper.
+- - 67
+  - The robot is holding the cup in its hand and moving it from one location to another.
+- - 68
+  - The robot is holding the cup in its gripper, which is positioned directly above
+    the cup.
+- - 69
+  - The robot is holding the cup in its hand and moving it forward.

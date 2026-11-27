@@ -1,0 +1,728 @@
+move-cup:
+  claude:
+    move-cup-ep0:
+      episode_ltl: G(holding(robot, cup) U above(cup, table))
+      episode_summary: The robot should be holding(robot, cup) throughout the execution
+        while moving it from its initial position to a new position on the surface.
+      formula_conversion: The robot must continuously hold the cup until it is above
+        the table.
+    move-cup-ep1:
+      episode_ltl: "F(holding(robot, cup) \u2227 F(\xACholding(robot, cup) \u2227\
+        \ leftOf(cup, robot)))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: Eventually, the robot will hold the cup, and after that,
+        it will release it such that the cup ends up to the left of the robot.
+    move-cup-ep10:
+      episode_ltl: G(holding(robot, cup) U leftOf(cup, robot))
+      episode_summary: The robot should be holding(robot, cup) throughout the execution
+        while moving it from its initial position to a new position on the surface.
+      formula_conversion: The robot must always continuously hold the cup until the
+        cup is positioned to the left of the robot.
+    move-cup-ep11:
+      episode_ltl: G(holding(robot, cup) U rightOf(cup, initialPosition))
+      episode_summary: The robot should be holding(robot, cup) throughout the execution
+        while moving it from its initial position to a new position on the surface.
+      formula_conversion: The robot must continuously hold the cup until the cup has
+        been moved to the right of its initial position.
+    move-cup-ep2:
+      episode_ltl: "G(holding(robot, cup) U (leftOf(cup, robot) \u2227 \xACholding(robot,\
+        \ cup)))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must continuously hold the cup until it reaches
+        a state where the cup is to the left of the robot and the robot is no longer
+        holding it.
+    move-cup-ep3:
+      episode_ltl: G(holding(robot, cup) U above(cup, counter))
+      episode_summary: The robot should be holding(robot, cup) throughout the execution
+        while moving it from its initial position to a new position on the surface.
+      formula_conversion: The robot must continuously hold the cup until it is above
+        the counter.
+    move-cup-ep4:
+      episode_ltl: G(holding(robot, cup) U on(cup, counter))
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must continuously hold the cup until it is placed
+        on the counter.
+    move-cup-ep5:
+      episode_ltl: G(holding(robot, cup) U leftOf(cup, robot))
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must continuously hold the cup until the cup is
+        positioned to the left of the robot.
+    move-cup-ep6:
+      episode_ltl: G(holding(robot, cup) U above(robot, cup))
+      episode_summary: The robot should be holding(robot, cup) throughout the execution
+        while moving it from its initial position to a new position on the surface.
+      formula_conversion: The robot must continuously hold the cup until it is above
+        the cup, and this condition must hold globally throughout the entire execution.
+    move-cup-ep7:
+      episode_ltl: G(holding(robot, cup) U above(robot, cup))
+      episode_summary: The robot should be holding(robot, cup) while moving it from
+        its initial position to a new position on the surface.
+      formula_conversion: The robot must continuously hold the cup until it is above
+        the cup, and this condition must hold globally throughout the entire execution.
+    move-cup-ep8:
+      episode_ltl: G(holding(robot, cup) U leftOf(cup, robot))
+      episode_summary: The robot should be holding(robot, cup) while moving it from
+        its initial position to the final position on the surface.
+      formula_conversion: At all times, the robot must continue holding the cup until
+        the cup is positioned to the left of the robot.
+    move-cup-ep9:
+      episode_ltl: "G(holding(robot, cup) U (leftOf(cup, robot) \u2227 \xACholding(robot,\
+        \ cup)))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must continuously hold the cup until it reaches
+        a state where the cup is to the left of the robot and the robot is no longer
+        holding it.
+  gemma:
+    move-cup-ep0:
+      episode_ltl: $\neg\text{holding}(\text{robot}, \text{cup}) \mathcal{U} \text{holding}(\text{robot},
+        \text{cup})$
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must not be holding the cup until the moment it
+        begins holding the cup.
+    move-cup-ep1:
+      episode_ltl: "(\xACholding(robot, cup)) U (holding(robot, cup))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must not hold the cup until the moment it successfully
+        picks it up.
+    move-cup-ep10:
+      episode_ltl: "(\xACholding(robot, cup)) \u2227 F(holding(robot, cup))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot is not currently holding the cup but will hold
+        it at some point in the future.
+    move-cup-ep11:
+      episode_ltl: $\lozenge \text{holding(robot, cup)}$
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must eventually hold the cup.
+    move-cup-ep2:
+      episode_ltl: "(\xACholding(robot, cup)) \u2227 F(holding(robot, cup))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot is not currently holding the cup but will hold
+        it at some point in the future.
+    move-cup-ep3:
+      episode_ltl: (holding(robot, cup))
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot is holding the cup.
+    move-cup-ep4:
+      episode_ltl: (nextTo(robot, cup)) U (holding(robot, cup))
+      episode_summary: The robot should be holding(robot, cup) during the execution.
+      formula_conversion: The robot must remain next to the cup until it is holding
+        it.
+    move-cup-ep5:
+      episode_ltl: "(\xACholding(robot, cup)) \u2227 F(holding(robot, cup))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot is not currently holding the cup but will hold
+        it at some point in the future.
+    move-cup-ep6:
+      episode_ltl: "(\xACholding(robot, cup)) \u2227 \u25CA(holding(robot, cup))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot is not currently holding the cup but will hold
+        it at some point in the future.
+    move-cup-ep7:
+      episode_ltl: (nextTo(robot, cup)) -> (nextTo(robot, cup))
+      episode_summary: holding(robot, cup)
+      formula_conversion: If the robot is next to the cup, then it is next to the
+        cup.
+    move-cup-ep8:
+      episode_ltl: (holding(robot, cup))
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot is holding the cup.
+    move-cup-ep9:
+      episode_ltl: $\neg holding(robot, cup) \land \diamond holding(robot, cup)$
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot is not currently holding the cup but will eventually
+        hold it.
+pickup-cup:
+  claude:
+    pickup-cup-ep0:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **above(robot, cup)** and transitioning
+        to **holding(robot, cup)** while remaining **rightOf(robot, puzzle)** throughout
+        the execution.
+      formula_conversion: The robot must repeatedly and infinitely often end up holding
+        the cup, meaning it will keep picking up the cup again and again forever.
+    pickup-cup-ep1:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **nextTo(robot, cup)** and then **holding(robot,
+        cup)** while remaining **above(robot, table)** throughout the execution.
+      formula_conversion: The robot must repeatedly and perpetually pick up the cup,
+        ensuring that at infinitely many points in time it is holding the cup.
+    pickup-cup-ep10:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **rightOf(robot, cup)** and **nextTo(robot,
+        cup)** while approaching, and ultimately **holding(robot, cup)** by the end
+        of the execution.
+      formula_conversion: The robot must repeatedly and indefinitely pick up the cup,
+        meaning it will always eventually end up holding the cup at some point in
+        the future.
+    pickup-cup-ep11:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **above(robot, cup)** and **holding(robot,
+        cup)** by the end of the execution.
+      formula_conversion: The robot must repeatedly and infinitely often end up holding
+        the cup, ensuring that at all times, it will eventually pick up the cup again.
+    pickup-cup-ep12:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **rightOf(robot, cup)** and **above(robot,
+        cup)** while approaching, and transition to **holding(robot, cup)** by the
+        end of the execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the cup, ensuring that at all times in the future there will always be
+        a moment when the robot is holding the cup.
+    pickup-cup-ep13:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot's gripper should be **above(robot, cup)** and then
+        **holding(robot, cup)** while remaining **rightOf(robot, books)** throughout
+        the execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the cup, ensuring that at all times it will eventually be holding the
+        cup again.
+    pickup-cup-ep14:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be above(robot, cup) and transitioning to
+        holding(robot, cup) while remaining above(robot, table) throughout the execution.
+      formula_conversion: The robot must repeatedly and continuously pick up the cup,
+        ensuring that it is always eventually holding the cup at some point in the
+        future, forever.
+    pickup-cup-ep2:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **nextTo(robot, cup)** initially, and transition
+        to **holding(robot, cup)** by the end of the execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the cup, ensuring that at all times in the future, there will always
+        be a moment when it is holding the cup.
+    pickup-cup-ep3:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **above(robot, cup)** and then **holding(robot,
+        cup)** by the end of the execution.
+      formula_conversion: The robot must repeatedly and indefinitely pick up the cup,
+        ensuring that at all times it will eventually be holding the cup again.
+    pickup-cup-ep4:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **holding(robot, cup)** by the final observation,
+        with the robot's gripper positioned **above(robot, cup)** during the approach
+        and successfully grasping the cup, while the cup remains **nextTo(cup, board)**
+        throughout the execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the cup, ensuring that at all times, it will eventually be holding the
+        cup again.
+    pickup-cup-ep5:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **nextTo(robot, cup)** initially, and transition
+        to **holding(robot, cup)** by the end of the execution, while remaining **rightOf(robot,
+        cup)** throughout the approach.
+      formula_conversion: The robot must repeatedly and infinitely pick up the cup,
+        ensuring that at all times in the future there will always eventually be a
+        moment when the robot is holding the cup.
+    pickup-cup-ep6:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **above(robot, cup)** and transitioning
+        to **holding(robot, cup)** while remaining **nextTo(robot, cup)** throughout
+        the execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the cup, ensuring that at all times it will eventually be holding the
+        cup again.
+    pickup-cup-ep7:
+      episode_ltl: F(holding(robot, cup))
+      episode_summary: The robot should be **nextTo(robot, cup)** and then **holding(robot,
+        cup)** while remaining **above(robot, table)** throughout the execution.
+      formula_conversion: Eventually, the robot will be holding the cup.
+    pickup-cup-ep8:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot's arm should be **rightOf(robot, cup)** initially,
+        transitioning to **holding(robot, cup)** as the robot picks up the cup from
+        the surface.
+      formula_conversion: The robot must repeatedly and infinitely often end up holding
+        the cup, meaning it will always eventually pick up the cup again no matter
+        what happens.
+    pickup-cup-ep9:
+      episode_ltl: G(F(holding(robot, cup)))
+      episode_summary: The robot should be **above(robot, cup)** and then **holding(robot,
+        cup)** while remaining **nextTo(robot, cup)** throughout the execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the cup, ensuring that at all times in the future, there will always
+        be a moment when the robot is holding the cup.
+  gemma:
+    pickup-cup-ep0:
+      episode_ltl: $\neg \text{holding(robot, cup)} \mathcal{U} \text{holding(robot,
+        cup)}$
+      episode_summary: The robot should be holding(robot, cup) in the final state.
+      formula_conversion: The robot must not be holding the cup until it eventually
+        picks it up.
+    pickup-cup-ep1:
+      episode_ltl: $\neg holding(robot, cup) \mathcal{U} holding(robot, cup)$
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot does not hold the cup until it eventually picks
+        it up.
+    pickup-cup-ep10:
+      episode_ltl: eventually(holding(robot, cup))
+      episode_summary: The robot is holding(robot, cup).
+      formula_conversion: The robot must eventually hold the cup.
+    pickup-cup-ep11:
+      episode_ltl: F(holding(robot, cup))
+      episode_summary: holding(robot, cup)
+      formula_conversion: Eventually, the robot will be holding the cup.
+    pickup-cup-ep12:
+      episode_ltl: $\neg\text{holding}(\text{robot}, \text{cup}) \mathcal{U} \text{holding}(\text{robot},
+        \text{cup})$
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must not be holding the cup until the moment it
+        successfully picks it up.
+    pickup-cup-ep13:
+      episode_ltl: $\neg \text{holding}(\text{robot}, \text{cup}) \mathcal{U} \text{holding}(\text{robot},
+        \text{cup})$
+      episode_summary: The robot should be holding(robot, cup).
+      formula_conversion: The robot must not be holding the cup until the moment it
+        successfully picks it up.
+    pickup-cup-ep14:
+      episode_ltl: "(\xACholding(robot, cup)) U (holding(robot, cup))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must not be holding the cup until it eventually
+        picks it up.
+    pickup-cup-ep2:
+      episode_ltl: eventually(holding(robot, cup))
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must eventually be holding the cup.
+    pickup-cup-ep3:
+      episode_ltl: F (holding(robot, cup))
+      episode_summary: The robot should end up holding(robot, cup).
+      formula_conversion: The robot will eventually hold the cup.
+    pickup-cup-ep4:
+      episode_ltl: $\neg\text{holding}(\text{robot}, \text{cup}) \mathcal{U} \text{holding}(\text{robot},
+        \text{cup})$
+      episode_summary: The robot should be holding(robot, cup).
+      formula_conversion: The robot must not be holding the cup until the moment it
+        successfully picks it up.
+    pickup-cup-ep5:
+      episode_ltl: eventually(holding(robot, cup))
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must eventually hold the cup.
+    pickup-cup-ep6:
+      episode_ltl: $\neg \text{holding}(\text{robot}, \text{cup}) \mathcal{U} \text{holding}(\text{robot},
+        \text{cup})$
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must not hold the cup until it eventually holds
+        the cup.
+    pickup-cup-ep7:
+      episode_ltl: eventually(holding(robot, cup))
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must eventually be holding the cup.
+    pickup-cup-ep8:
+      episode_ltl: $\neg holding(robot, cup) \mathcal{U} holding(robot, cup)$
+      episode_summary: holding(robot, cup)
+      formula_conversion: The robot must not hold the cup until the moment it successfully
+        picks it up.
+    pickup-cup-ep9:
+      episode_ltl: $\neg \text{holding}(\text{robot}, \text{cup}) \mathcal{U} \text{holding}(\text{robot},
+        \text{cup})$
+      episode_summary: The robot should end up holding(robot, cup).
+      formula_conversion: The robot must not be holding the cup until it eventually
+        picks it up.
+pickup-spoon:
+  claude:
+    pickup-spoon-ep0:
+      episode_ltl: G(F(holding(robot, spoon)))
+      episode_summary: The robot should be **holding(robot, spoon)** by the final
+        observation, with the robot positioned **above(robot, spoon)** during the
+        picking motion, while remaining **nextTo(robot, mug)** throughout the execution.
+      formula_conversion: The robot must repeatedly and infinitely often end up holding
+        the spoon, meaning it will keep picking up the spoon again and again forever.
+    pickup-spoon-ep1:
+      episode_ltl: G(F(holding(robot, spoon)))
+      episode_summary: The robot should be **holding(robot, spoon)** in the final
+        observation, with the robot positioned **above(robot, cup)** and **rightOf(robot,
+        box)** throughout the execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the spoon, ensuring that at all times it will eventually be holding the
+        spoon again.
+    pickup-spoon-ep2:
+      episode_ltl: G(F(holding(robot, spoon)))
+      episode_summary: The robot should be **holding(robot, spoon)** in the final
+        observation, with the robot's gripper **above(robot, table)** and **rightOf(robot,
+        cup)** while retrieving the spoon from its initial position next to the cup.
+      formula_conversion: The robot must repeatedly and infinitely often end up holding
+        the spoon, meaning it will keep picking up the spoon again and again forever.
+    pickup-spoon-ep3:
+      episode_ltl: G(F(holding(robot, spoon)))
+      episode_summary: The robot should be **holding(robot, spoon)** in the final
+        observation, with the robot positioned **above(robot, table)** and **rightOf(robot,
+        cup)** throughout the execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the spoon, ensuring that at all times it will eventually be holding the
+        spoon again.
+    pickup-spoon-ep4:
+      episode_ltl: G(F(holding(robot, spoon)))
+      episode_summary: The robot should be holding the spoon, with the robot positioned
+        above and nextTo the spoon during the picking execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the spoon, ensuring that at all times there will always be a future moment
+        when it is holding the spoon.
+    pickup-spoon-ep5:
+      episode_ltl: G(F(holding(robot, spoon)))
+      episode_summary: The robot should be holding(robot, spoon) by the final observation,
+        with the robot positioned rightOf(robot, cup) while retrieving the spoon from
+        the surface it was resting on.
+      formula_conversion: The robot must repeatedly and always eventually pick up
+        and hold the spoon, doing so infinitely often throughout its execution.
+    pickup-spoon-ep6:
+      episode_ltl: G(F(holding(robot, spoon)))
+      episode_summary: The robot should be **rightOf(robot, cup)** and **holding(robot,
+        spoon)** by the end of the execution, while remaining **above(robot, surface)**
+        throughout the task.
+      formula_conversion: The robot must repeatedly and infinitely often end up holding
+        the spoon, meaning it will pick up the spoon again and again without ever
+        stopping to do so permanently.
+    pickup-spoon-ep7:
+      episode_ltl: G(finally(holding(robot, spoon)))
+      episode_summary: The robot should be **nextTo(robot, cup)** and transitioning
+        to **holding(robot, spoon)** while remaining **above(robot, surface)** throughout
+        the execution.
+      formula_conversion: At all times, the robot must eventually end up holding the
+        spoon.
+    pickup-spoon-ep8:
+      episode_ltl: F(holding(robot, spoon))
+      episode_summary: The robot should be **holding(robot, spoon)** in the final
+        observation, with the robot positioned **nextTo(robot, cup)** throughout the
+        execution.
+      formula_conversion: Eventually, the robot will be holding the spoon.
+    pickup-spoon-ep9:
+      episode_ltl: G(F(holding(robot, spoon)))
+      episode_summary: The robot should be **rightOf(robot, cup)** and **above(robot,
+        table)** while transitioning to **holding(robot, spoon)** by the end of the
+        execution.
+      formula_conversion: The robot must repeatedly and infinitely often pick up and
+        hold the spoon, meaning it will always eventually return to holding the spoon
+        at some point in the future.
+  gemma:
+    pickup-spoon-ep0:
+      episode_ltl: $\neg \text{holding}(\text{robot}, \text{spoon}) \mathcal{U} \text{holding}(\text{robot},
+        \text{spoon})$
+      episode_summary: The robot should end up holding(robot, spoon).
+      formula_conversion: The robot must not be holding the spoon until the moment
+        it successfully picks it up.
+    pickup-spoon-ep1:
+      episode_ltl: "(\xACholding(robot, spoon)) \u2227 F(holding(robot, spoon))"
+      episode_summary: The robot should end up holding(robot, spoon).
+      formula_conversion: The robot is not currently holding the spoon but will eventually
+        pick it up.
+    pickup-spoon-ep2:
+      episode_ltl: $\neg \text{holding}(\text{robot}, \text{spoon}) \mathcal{U} \text{holding}(\text{robot},
+        \text{spoon})$
+      episode_summary: The robot should end up holding(robot, spoon).
+      formula_conversion: The robot must not be holding the spoon until the moment
+        it successfully picks it up.
+    pickup-spoon-ep3:
+      episode_ltl: $\neg \text{holding(robot, spoon)} \mathcal{U} \text{holding(robot,
+        spoon)}$
+      episode_summary: The robot should be holding(robot, spoon).
+      formula_conversion: The robot must not be holding the spoon until the moment
+        it successfully picks it up.
+    pickup-spoon-ep4:
+      episode_ltl: $\neg holding(robot, spoon) \mathcal{U} holding(robot, spoon)$
+      episode_summary: The robot should end up holding(robot, spoon).
+      formula_conversion: The robot must not hold the spoon until it eventually picks
+        it up.
+    pickup-spoon-ep5:
+      episode_ltl: $\neg holding(robot, spoon) \mathcal{U} holding(robot, spoon)$
+      episode_summary: The robot should end up holding(robot, spoon).
+      formula_conversion: The robot must not be holding the spoon until the moment
+        it successfully picks it up.
+    pickup-spoon-ep6:
+      episode_ltl: $\neg \text{holding}(\text{robot}, \text{spoon}) \land \text{F}(\text{holding}(\text{robot},
+        \text{spoon}))$
+      episode_summary: holding(robot, spoon)
+      formula_conversion: The robot is not currently holding the spoon but will eventually
+        hold it.
+    pickup-spoon-ep7:
+      episode_ltl: "(\xACholding(robot, spoon)) \u2227 F(holding(robot, spoon))"
+      episode_summary: The robot should end up holding(robot, spoon).
+      formula_conversion: The robot is not currently holding the spoon but will eventually
+        hold it.
+    pickup-spoon-ep8:
+      episode_ltl: $\neg holding(robot, spoon) \mathcal{U} holding(robot, spoon)$
+      episode_summary: holding(robot, spoon)
+      formula_conversion: The robot must not be holding the spoon until it eventually
+        picks it up.
+    pickup-spoon-ep9:
+      episode_ltl: $\neg holding(robot, spoon) \mathcal{U} holding(robot, spoon)$
+      episode_summary: holding(robot, spoon)
+      formula_conversion: The robot must not hold the spoon until the moment it successfully
+        picks it up.
+place-cup:
+  claude:
+    place-cup-ep0:
+      episode_ltl: "G(holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot,\
+        \ cup)))"
+      episode_summary: holding(robot, cup)
+      formula_conversion: At all times, the robot must continue holding the cup until
+        it is successfully placed on the table and no longer being held.
+    place-cup-ep1:
+      episode_ltl: "G(holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot,\
+        \ cup)))"
+      episode_summary: The robot should be holding(robot, cup) throughout the execution
+        until the cup is placed on the surface, while remaining above(robot, cup)
+        and nextTo(robot, table) during the entire motion.
+      formula_conversion: The robot must continuously hold the cup until it is successfully
+        placed on the table and no longer being held.
+    place-cup-ep2:
+      episode_ltl: G(holding(robot, cup) U on(cup, shelf))
+      episode_summary: The robot should be holding(robot, cup) at the start of the
+        execution, and the robot should be above(robot, table) while placing the cup
+        nextTo(cup, books) on(cup, table).
+      formula_conversion: The robot must continuously hold the cup until it is successfully
+        placed on the shelf.
+    place-cup-ep3:
+      episode_ltl: "G(holding(robot, cup) U (on(cup, table) \u2227 \xACholding(robot,\
+        \ cup)))"
+      episode_summary: The robot should be **holding(robot, cup)** while moving it,
+        with the cup transitioning from **above(cup, table)** to **on(cup, table)**,
+        and the robot remaining **above(robot, table)** throughout the execution.
+      formula_conversion: The robot must continuously hold the cup until it is successfully
+        placed on the table and no longer being held.
+    place-cup-ep4:
+      episode_ltl: "G(holding(robot, cup) U on(cup, table)) \u2227 F(\xACholding(robot,\
+        \ cup) \u2227 on(cup, table))"
+      episode_summary: The robot should be holding(robot, cup) at the start and transition
+        to placing the cup such that on(cup, table) holds, while the robot remains
+        above(robot, cup) and nextTo(robot, cup) throughout the execution.
+      formula_conversion: The robot continuously holds the cup until it is placed
+        on the table, and it is guaranteed that eventually the robot will no longer
+        be holding the cup and the cup will be on the table.
+    place-cup-ep5:
+      episode_ltl: G(holding(robot, cup) U on(cup, shelf))
+      episode_summary: During the execution, the robot should be holding(robot, cup)
+        while moving it to place it on the counter, with the robot being above(robot,
+        counter) and nextTo(robot, cup) throughout the task.
+      formula_conversion: The robot must continuously hold the cup until it is successfully
+        placed on the shelf.
+    place-cup-ep6:
+      episode_ltl: G(holding(robot, cup) U on(cup, shelf))
+      episode_summary: The robot should be holding(robot, cup) while moving it, and
+        the cup should remain above(cup, table) throughout the execution until it
+        is placed on(cup, table).
+      formula_conversion: The robot must continuously hold the cup until it is successfully
+        placed on the shelf.
+    place-cup-ep7:
+      episode_ltl: G(holding(robot, cup) U on(cup, table))
+      episode_summary: During the execution, the robot should be holding(robot, cup)
+        while moving it to place it on the surface, with the robot's arm above(robot,
+        table) and nextTo(robot, cup) throughout the motion.
+      formula_conversion: The robot must continuously hold the cup until it is placed
+        on the table.
+    place-cup-ep8:
+      episode_ltl: G(holding(robot, cup) U on(cup, table))
+      episode_summary: The robot should be holding(robot, cup) during the execution
+        until it places the cup on the surface, while being above(robot, cup) and
+        nextTo(robot, cup) throughout the movement.
+      formula_conversion: The robot must continuously hold the cup until it is placed
+        on the table.
+    place-cup-ep9:
+      episode_ltl: G(holding(robot, cup) U on(cup, table))
+      episode_summary: During the execution, the robot should be **holding(robot,
+        cup)** while moving it, and the robot's arm should be **above(robot, surface)**
+        until the cup is placed **on(cup, surface)** next to the cylindrical object,
+        with the robot remaining **nextTo(robot, cup)** throughout the task.
+      formula_conversion: The robot must continuously hold the cup until it is placed
+        on the table.
+  gemma:
+    place-cup-ep0:
+      episode_ltl: holding(robot, cup) & F(!holding(robot, cup) & on(cup, table))
+      episode_summary: The robot should be holding(robot, cup) until the cup is on(cup,
+        table).
+      formula_conversion: The robot is currently holding the cup and must eventually
+        place it on the table.
+    place-cup-ep1:
+      episode_ltl: holding(robot, cup) U !holding(robot, cup)
+      episode_summary: The robot should be holding(robot, cup) until the cup is on(cup,
+        table).
+      formula_conversion: The robot must continue holding the cup until it is no longer
+        holding it.
+    place-cup-ep2:
+      episode_ltl: "holding(robot, cup) U (!holding(robot, cup) \u2227 on(cup, table))"
+      episode_summary: The robot should be holding(robot, cup) until the cup is on(cup,
+        table).
+      formula_conversion: The robot must continue holding the cup until it is no longer
+        holding it and the cup is on the table.
+    place-cup-ep3:
+      episode_ltl: holding(robot, cup) && F(!holding(robot, cup))
+      episode_summary: The robot should be holding(robot, cup) until the cup is on(cup,
+        surface).
+      formula_conversion: The robot is currently holding the cup and will eventually
+        release it.
+    place-cup-ep4:
+      episode_ltl: holding(robot, cup) & F(!holding(robot, cup) & on(cup, table))
+      episode_summary: The robot should be holding(robot, cup) until it is on(cup,
+        table).
+      formula_conversion: The robot is currently holding the cup and must eventually
+        place it on the table.
+    place-cup-ep5:
+      episode_ltl: holding(robot, cup) && F(!holding(robot, cup) && on(cup, table))
+      episode_summary: holding(robot, cup) should hold until on(cup, surface) is achieved.
+      formula_conversion: The robot is currently holding the cup and must eventually
+        place it on the table.
+    place-cup-ep6:
+      episode_ltl: "holding(robot, cup) U (!holding(robot, cup) \u2227 on(cup, table))"
+      episode_summary: The robot should be holding(robot, cup) until it is on(cup,
+        table).
+      formula_conversion: The robot must continue holding the cup until it is no longer
+        holding it and the cup is on the table.
+    place-cup-ep7:
+      episode_ltl: holding(robot, cup) && <> !holding(robot, cup)
+      episode_summary: The robot should be holding the cup until it is on the table.
+      formula_conversion: The robot is currently holding the cup and must eventually
+        release it.
+    place-cup-ep8:
+      episode_ltl: holding(robot, cup) & F(!holding(robot, cup) & on(cup, table))
+      episode_summary: The robot should be holding(robot, cup) until the cup is on(cup,
+        table).
+      formula_conversion: The robot is currently holding the cup and must eventually
+        place it on the table.
+    place-cup-ep9:
+      episode_ltl: $\diamond \neg holding(robot, cup)$
+      episode_summary: The robot should be holding(robot, cup) until the cup is on(cup,
+        table).
+      formula_conversion: Eventually, the robot will no longer be holding the cup.
+place-spoon-in-sink:
+  claude:
+    place-spoon-ep0:
+      episode_ltl: "(holding(robot, spoon) U in(spoon, sink)) \u2227 F(\xACholding(robot,\
+        \ spoon) \u2227 in(spoon, sink))"
+      episode_summary: The robot should be holding(robot, spoon) while positioned
+        above(robot, sink) throughout the execution until the spoon is released into
+        the sink.
+      formula_conversion: The robot continuously holds the spoon until it is in the
+        sink, and eventually the robot is no longer holding the spoon and the spoon
+        is in the sink.
+    place-spoon-ep1:
+      episode_ltl: "(holding(robot, spoon) U in(spoon, sink)) \u2227 F(\xACholding(robot,\
+        \ spoon) \u2227 in(spoon, sink))"
+      episode_summary: The robot should be holding(robot, spoon) while positioned
+        above(robot, sink) until the spoon is released into the sink.
+      formula_conversion: The robot continues holding the spoon until it is in the
+        sink, and eventually the robot is no longer holding the spoon and the spoon
+        is in the sink.
+    place-spoon-ep2:
+      episode_ltl: "G(holding(robot, spoon) U in(spoon, sink)) \u2227 F(\xACholding(robot,\
+        \ spoon) \u2227 in(spoon, sink))"
+      episode_summary: The robot should be **holding(robot, spoon)** while positioned
+        **above(robot, sink)** and **nextTo(robot, sink)** throughout the execution
+        until the spoon is released **in(spoon, sink)**.
+      formula_conversion: The robot continuously holds the spoon until it is in the
+        sink, and eventually the robot releases the spoon with the spoon ending up
+        in the sink.
+    place-spoon-ep3:
+      episode_ltl: "G(holding(robot, spoon) U in(spoon, sink)) \u2227 F(\xACholding(robot,\
+        \ spoon) \u2227 in(spoon, sink))"
+      episode_summary: The robot should be holding(robot, spoon) while positioned
+        nextTo(robot, sink) and above(robot, sink) throughout the execution until
+        the spoon is released into the sink.
+      formula_conversion: The robot continuously holds the spoon until it is placed
+        in the sink, and it is guaranteed that eventually the robot will no longer
+        be holding the spoon and the spoon will be in the sink.
+    place-spoon-ep4:
+      episode_ltl: G(holding(robot, spoon) U in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) while positioned
+        nextTo(robot, sink) and above(robot, sink) during the execution until the
+        spoon is released in(spoon, sink).
+      formula_conversion: At all times, the robot must continue holding the spoon
+        until it is placed in the sink.
+    place-spoon-ep5:
+      episode_ltl: G(holding(robot, spoon) U in(spoon, sink))
+      episode_summary: The robot should be **holding(robot, spoon)** while positioned
+        **nextTo(robot, sink)** and **above(robot, sink)** during the execution until
+        the spoon is released into the sink.
+      formula_conversion: At all times, the robot must continue holding the spoon
+        until the spoon is in the sink.
+    place-spoon-ep6:
+      episode_ltl: "G(holding(robot, spoon) U in(spoon, sink)) \u2227 F(\xACholding(robot,\
+        \ spoon) \u2227 in(spoon, sink))"
+      episode_summary: The robot should be holding(robot, spoon) while positioned
+        above(robot, sink) until the spoon is released into the sink.
+      formula_conversion: The robot continuously holds the spoon until it is placed
+        in the sink, and it is guaranteed that eventually the robot will no longer
+        be holding the spoon and the spoon will be in the sink.
+    place-spoon-ep7:
+      episode_ltl: "G(holding(robot, spoon) U in(spoon, sink)) \u2227 F(\xACholding(robot,\
+        \ spoon) \u2227 in(spoon, sink))"
+      episode_summary: The robot should be holding(robot, spoon) while positioned
+        nextTo(robot, sink) throughout the execution until the spoon is placed in(spoon,
+        sink).
+      formula_conversion: The robot continuously holds the spoon until it is placed
+        in the sink, and it is guaranteed that eventually the robot will no longer
+        be holding the spoon and the spoon will be in the sink.
+    place-spoon-ep8:
+      episode_ltl: G(holding(robot, spoon) U in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) while positioned
+        above(robot, sink) throughout the execution until the spoon is placed in(spoon,
+        sink).
+      formula_conversion: At all times, the robot must continue holding the spoon
+        until the spoon is in the sink.
+    place-spoon-ep9:
+      episode_ltl: "G(holding(robot, spoon) U in(spoon, sink)) \u2227 F(\xACholding(robot,\
+        \ spoon) \u2227 in(spoon, sink))"
+      episode_summary: The robot should be **holding(robot, spoon)** while being **above(robot,
+        sink)** and **nextTo(robot, sink)** throughout the execution until the spoon
+        is released into the sink.
+      formula_conversion: The robot continuously holds the spoon until it is in the
+        sink, and eventually the robot is no longer holding the spoon and the spoon
+        is in the sink.
+  gemma:
+    place-spoon-ep0:
+      episode_ltl: holding(robot, spoon) & F(in(spoon, sink))
+      episode_summary: holding(robot, spoon) should hold until in(spoon, sink) is
+        achieved.
+      formula_conversion: The robot is currently holding the spoon and must eventually
+        place it in the sink.
+    place-spoon-ep1:
+      episode_ltl: "holding(robot, spoon) \u2227 \u25CAin(spoon, sink)"
+      episode_summary: The robot should be holding(robot, spoon) until the spoon is
+        in(spoon, sink).
+      formula_conversion: The robot is holding the spoon and must eventually place
+        it in the sink.
+    place-spoon-ep2:
+      episode_ltl: holding(robot, spoon) & F(in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) until the spoon is
+        in(spoon, sink).
+      formula_conversion: The robot is currently holding the spoon and must eventually
+        place it in the sink.
+    place-spoon-ep3:
+      episode_ltl: holding(robot, spoon) && F(in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) until the spoon is
+        in(spoon, sink).
+      formula_conversion: The robot is currently holding the spoon and must eventually
+        place it in the sink.
+    place-spoon-ep4:
+      episode_ltl: holding(robot, spoon) & F(in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) until the spoon is
+        in(spoon, sink).
+      formula_conversion: The robot is currently holding the spoon and must eventually
+        place it in the sink.
+    place-spoon-ep5:
+      episode_ltl: holding(robot, spoon) & F(!holding(robot, spoon) & in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) until the spoon is
+        in(spoon, sink).
+      formula_conversion: The robot is currently holding the spoon and must eventually
+        place it in the sink.
+    place-spoon-ep6:
+      episode_ltl: (holding(robot, spoon)) U (in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) until the spoon is
+        in(spoon, sink).
+      formula_conversion: The robot must continue holding the spoon until it is placed
+        in the sink.
+    place-spoon-ep7:
+      episode_ltl: holding(robot, spoon) && F(in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) until the spoon is
+        in(spoon, sink).
+      formula_conversion: The robot is currently holding the spoon and must eventually
+        place it in the sink.
+    place-spoon-ep8:
+      episode_ltl: holding(robot, spoon) & F(in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) until in(spoon, sink)
+        is achieved.
+      formula_conversion: The robot starts by holding the spoon and must eventually
+        place it in the sink.
+    place-spoon-ep9:
+      episode_ltl: holding(robot, spoon) && F(in(spoon, sink))
+      episode_summary: The robot should be holding(robot, spoon) until the spoon is
+        in(spoon, sink).
+      formula_conversion: The robot is currently holding the spoon and must eventually
+        place it in the sink.

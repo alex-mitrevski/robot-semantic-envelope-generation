@@ -1,0 +1,8 @@
+termcolor
+PyYAML
+argparse
+numpy
+torch
+opencv-python
+beautifulsoup4
+transformers

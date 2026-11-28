@@ -25,8 +25,8 @@ if __name__ == '__main__':
                                                      summary_type=summary_type,
                                                      graphs_file_path=args.result_file)
 
-                print('Created lifted versions of the envelope and execution graph')
                 if skill_name in SKILLS_TO_GENERALISE:
+                    print('Creating lifted versions of the envelope and execution graph')
                     skill_interface.lift_envelope_and_monitoring_graph(skill_envelope_file_path=args.skill_envelopes_file,
                                                                     graphs_file_path=args.result_file,
                                                                     model_name=model_name,

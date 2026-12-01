@@ -121,6 +121,6 @@ If you find this work useful, please cite it as follows:
     title = {From Robot Execution Traces to Monitoring Graphs: Combining VLMs and LLMs for Interpretable Skill Monitoring},
     journal = {CoRR},
     year = {2026},
-    url = {arxiv link will be added soon}
+    url = {https://arxiv.org/abs/2611.39018}
 }
 ```
